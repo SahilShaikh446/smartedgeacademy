@@ -59,7 +59,7 @@ export function SmartEdgeLocationContact() {
                       Campus Address:
                     </strong>
                     <span className="leading-relaxed">
-                      1st Floor, Laxmi Ajit Complex, Mubeen Master Road, Near Shiv Mandir, Opp. Curewell Pharmacy, Gauripada, Samad Nagar, Bhiwandi, Maharashtra 421305, India.
+                      1st Floor, Laxmi Ajit Complex, Mubeen Master Rd, near Shiv Mandir, opp. Curewell Pharmacy, Gauripada, Bhiwandi, Maharashtra 421305
                     </span>
                   </div>
                 </div>
@@ -101,6 +101,23 @@ export function SmartEdgeLocationContact() {
                 </div>
 
                 <div className="flex items-center gap-3">
+                  <div className="flex size-9 shrink-0 items-center justify-center rounded-xl bg-blue-50 dark:bg-blue-950 text-[#087BDF]">
+                    <Mail className="size-4" />
+                  </div>
+                  <div>
+                    <strong className="block text-slate-900 dark:text-white font-semibold">
+                      Contact Email:
+                    </strong>
+                    <a
+                      href={`mailto:${siteConfig.contact.email}`}
+                      className="text-[#087BDF] dark:text-cyan-400 font-bold hover:underline"
+                    >
+                      {siteConfig.contact.email}
+                    </a>
+                  </div>
+                </div>
+
+                <div className="flex items-center gap-3">
                   <div className="flex size-9 shrink-0 items-center justify-center rounded-xl bg-amber-50 dark:bg-amber-950 text-amber-600">
                     <Clock className="size-4" />
                   </div>
@@ -108,7 +125,7 @@ export function SmartEdgeLocationContact() {
                     <strong className="block text-slate-900 dark:text-white font-semibold">
                       Center Hours:
                     </strong>
-                    <span>Monday – Sunday: 8:00 AM – 9:00 PM</span>
+                    <span>{siteConfig.contact.hours}</span>
                   </div>
                 </div>
               </div>
@@ -168,7 +185,7 @@ export function SmartEdgeLocationContact() {
                 <div className="flex items-start gap-2">
                   <Bus className="size-3.5 text-sky-600 shrink-0 mt-0.5" />
                   <span>
-                    <strong>Local Landmark:</strong> Near Shiv Mandir, directly Opposite Curewell Pharmacy on Mubeen Master Road.
+                    <strong>Local Landmark:</strong> near Shiv Mandir, directly opp. Curewell Pharmacy on Mubeen Master Rd.
                   </span>
                 </div>
               </div>
@@ -196,7 +213,7 @@ export function SmartEdgeLocationContact() {
                   <span>Verified Google Business Location</span>
                 </div>
                 <p className="text-[11px] text-slate-600 dark:text-slate-300">
-                  Laxmi Ajit Complex, Mubeen Master Rd, Gauripada, Samad Nagar, Bhiwandi 421305
+                  1st Floor, Laxmi Ajit Complex, Mubeen Master Rd, near Shiv Mandir, opp. Curewell Pharmacy, Gauripada, Bhiwandi, Maharashtra 421305
                 </p>
                 <div className="mt-2">
                   <a

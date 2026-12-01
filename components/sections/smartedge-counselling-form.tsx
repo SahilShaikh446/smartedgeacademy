@@ -46,10 +46,10 @@ export function SmartEdgeCounsellingForm() {
   ]
 
   const learningModes = [
-    "Classroom Training (Bhiwandi Campus - Weekday Batches)",
-    "Weekend Intensive Batch (Working Professionals & College)",
-    "Morning Batch (8:00 AM - 11:00 AM)",
-    "Evening Batch (5:00 PM - 8:00 PM)",
+    "Classroom Training (Bhiwandi Campus - Mon to Sat Batches)",
+    "Saturday Intensive Batch (Working Professionals & College)",
+    "Morning Batch (9:00 AM - 12:00 PM)",
+    "Evening Batch (4:00 PM - 7:00 PM)",
     "Online Live Interactive Training",
   ]
 

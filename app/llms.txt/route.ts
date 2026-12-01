@@ -43,8 +43,10 @@ ${coursesList}
 - **Working Professionals** wanting to upgrade to AI-powered tooling, full-stack development, or business workflow automation.
 
 ## Campus Address & Admissions Contact
-- **Address**: 1st Floor, Laxmi Ajit Complex, Mubeen Master Road, Near Shiv Mandir, Opp. Curewell Pharmacy, Gauripada, Samad Nagar, Bhiwandi, Maharashtra 421305, India.
-- **Phone / WhatsApp**: +91 9820624436
+- **Address**: ${siteConfig.contact.fullAddress}
+- **Center Hours**: ${siteConfig.contact.hours}
+- **Phone / WhatsApp**: ${siteConfig.contact.phone}
+- **Email**: ${siteConfig.contact.email}
 - **Website**: https://academy.smartedgegroup.in/
 - **Free Career Counselling**: https://academy.smartedgegroup.in/career-counselling
 `

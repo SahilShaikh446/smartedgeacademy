@@ -81,8 +81,8 @@ export default function BlogPage() {
       a: "Typical computer classes teach basic operational software with rote book learning. SmartEdge Academy is an engineering accelerator: students work in active coding labs, build cloud applications, integrate AI, receive ATS resumes, and participate in 1-on-1 mock interviews with working software engineers.",
     },
     {
-      q: "Does SmartEdge Academy offer weekend batches for working professionals?",
-      a: "Yes. We offer weekend intensive batches (Saturday and Sunday) as well as morning and evening weekday batches tailored for working professionals and college students.",
+      q: "Does SmartEdge Academy offer flexible batches for working professionals?",
+      a: "Yes. We offer flexible morning and evening weekday batches as well as Saturday intensive sessions (Mon to Sat, 09:00 AM to 07:00 PM) tailored for working professionals and college students.",
     },
   ]
 

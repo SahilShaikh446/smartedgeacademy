@@ -76,8 +76,10 @@ ${fullCoursesDocumentation}
 ---
 
 ## 6. Campus & Contact Information
-- **Campus Address**: 1st Floor, Laxmi Ajit Complex, Mubeen Master Road, Near Shiv Mandir, Opp. Curewell Pharmacy, Gauripada, Samad Nagar, Bhiwandi, Maharashtra 421305, India.
-- **Phone**: +91 9820624436
+- **Campus Address**: ${siteConfig.contact.fullAddress}
+- **Center Hours**: ${siteConfig.contact.hours}
+- **Phone**: ${siteConfig.contact.phone}
+- **Email**: ${siteConfig.contact.email}
 - **WhatsApp**: https://wa.me/919820624436
 - **Website**: https://academy.smartedgegroup.in/
 - **Free Career Counselling URL**: https://academy.smartedgegroup.in/career-counselling

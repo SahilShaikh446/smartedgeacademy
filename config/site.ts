@@ -21,29 +21,32 @@ export const siteConfig = {
     phone: "+91 9820624436",
     displayPhone: "+91 98206 24436",
     whatsappPhone: "919820624436",
-    email: "admissions@smartedgegroup.in",
+    email: "info@smartedgegroup.in",
+    hours: "Mon to Sat: 09:00 AM – 07:00 PM",
     location: "Bhiwandi, Maharashtra, India",
     address: {
       streetAddress:
-        "1st Floor, Laxmi Ajit Complex, Mubeen Master Road, Near Shiv Mandir, Opp. Curewell Pharmacy, Gauripada, Samad Nagar",
+        "1st Floor, Laxmi Ajit Complex, Mubeen Master Rd, near Shiv Mandir, opp. Curewell Pharmacy, Gauripada",
       addressLocality: "Bhiwandi",
       addressRegion: "Maharashtra",
       postalCode: "421305",
       addressCountry: "IN",
     },
     fullAddress:
-      "1st Floor, Laxmi Ajit Complex, Mubeen Master Road, Near Shiv Mandir, Opp. Curewell Pharmacy, Gauripada, Samad Nagar, Bhiwandi, Maharashtra 421305, India",
+      "1st Floor, Laxmi Ajit Complex, Mubeen Master Rd, near Shiv Mandir, opp. Curewell Pharmacy, Gauripada, Bhiwandi, Maharashtra 421305",
     googleMapsEmbedUrl:
       "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3765.8647898511746!2d73.05389!3d19.28827!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7bd05697a5555%3A0x7d6a5c179c55bdf7!2sLaxmi%20Ajit%20Complex%2C%20Mubeen%20Master%20Rd%2C%20Gauripada%2C%20Bhiwandi%2C%20Maharashtra%20421305!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin",
     googleMapsDirectionsUrl:
-      "https://maps.google.com/?q=Laxmi+Ajit+Complex+Mubeen+Master+Road+Gauripada+Bhiwandi+Maharashtra+421305",
+      "https://maps.google.com/?q=1st+Floor,+Laxmi+Ajit+Complex,+Mubeen+Master+Rd,+near+Shiv+Mandir,+opp.+Curewell+Pharmacy,+Gauripada,+Bhiwandi,+Maharashtra+421305",
+    mapShareUrl:
+      "https://maps.google.com/?q=1st+Floor,+Laxmi+Ajit+Complex,+Mubeen+Master+Rd,+near+Shiv+Mandir,+opp.+Curewell+Pharmacy,+Gauripada,+Bhiwandi,+Maharashtra+421305",
     website: "https://academy.smartedgegroup.in",
   },
   links: {
     whatsapp:
       "https://wa.me/919820624436?text=Hello%20SmartEdge%20Academy%2C%20I%20would%20like%20to%20enquire%20about%20your%20courses%20and%20book%20a%20Free%20Career%20Counselling%20session.",
     phone: "tel:+919820624436",
-    email: "mailto:admissions@smartedgegroup.in",
+    email: "mailto:info@smartedgegroup.in",
     website: "https://academy.smartedgegroup.in",
     twitter: "https://twitter.com/smartedgegroup",
     github: "https://github.com/smartedgegroup",
@@ -102,9 +105,10 @@ export const siteConfig = {
     motto: "DON'T JUST GET A DEGREE. GET JOB-READY WITH AI.",
     headquarters: "Bhiwandi, Maharashtra, India",
     address:
-      "1st Floor, Laxmi Ajit Complex, Mubeen Master Road, Near Shiv Mandir, Opp. Curewell Pharmacy, Gauripada, Samad Nagar, Bhiwandi, Maharashtra 421305, India",
+      "1st Floor, Laxmi Ajit Complex, Mubeen Master Rd, near Shiv Mandir, opp. Curewell Pharmacy, Gauripada, Bhiwandi, Maharashtra 421305",
     contactPhone: "+91 9820624436",
-    contactEmail: "admissions@smartedgegroup.in",
+    contactEmail: "info@smartedgegroup.in",
+    centerHours: "Mon to Sat: 09:00 AM – 07:00 PM",
     website: "https://academy.smartedgegroup.in",
     jobAssistancePolicy:
       "100% Job Assistance support services including resume creation, portfolio reviews, mock interviews, and active company interview coordination.",

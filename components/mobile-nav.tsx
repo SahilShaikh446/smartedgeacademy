@@ -129,7 +129,7 @@ export function MobileNav({ className }: { className?: string }) {
             <div className="flex items-start gap-2">
               <MapPin className="size-3.5 text-[#087BDF] shrink-0 mt-0.5" />
               <span className="text-[11px] leading-tight">
-                1st Floor, Laxmi Ajit Complex, Near Shiv Mandir, Mubeen Master Rd, Opp. Curewell Pharmacy, Gauripada, Samad Nagar, Bhiwandi 421305
+                1st Floor, Laxmi Ajit Complex, Mubeen Master Rd, near Shiv Mandir, opp. Curewell Pharmacy, Gauripada, Bhiwandi, Maharashtra 421305
               </span>
             </div>
           </div>

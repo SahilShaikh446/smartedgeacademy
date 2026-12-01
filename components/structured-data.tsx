@@ -43,10 +43,9 @@ export function StructuredData() {
           "Thursday",
           "Friday",
           "Saturday",
-          "Sunday",
         ],
         opens: "09:00",
-        closes: "20:00",
+        closes: "19:00",
       },
     ],
     contactPoint: [
@@ -136,7 +135,7 @@ export function StructuredData() {
         name: "Where is the SmartEdge Academy campus located?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "SmartEdge Academy is located at 1st Floor, Laxmi Ajit Complex, Mubeen Master Road, Near Shiv Mandir, Opp. Curewell Pharmacy, Gauripada, Samad Nagar, Bhiwandi, Maharashtra 421305, India. You can call or WhatsApp us directly at +91 9820624436.",
+          text: "SmartEdge Academy is located at 1st Floor, Laxmi Ajit Complex, Mubeen Master Rd, near Shiv Mandir, opp. Curewell Pharmacy, Gauripada, Bhiwandi, Maharashtra 421305. You can visit us Mon to Sat (09:00 AM to 07:00 PM), call or WhatsApp +91 9820624436, or email info@smartedgegroup.in.",
         },
       },
       {

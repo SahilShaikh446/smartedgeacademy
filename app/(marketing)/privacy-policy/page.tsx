@@ -89,10 +89,10 @@ export default function PrivacyPolicyPage() {
             <div className="rounded-xl border border-border/60 bg-card p-4 mt-2">
               <div className="font-bold text-slate-900 dark:text-white">SmartEdge Academy</div>
               <div className="text-xs text-slate-500 mt-1">
-                1st Floor, Laxmi Ajit Complex, Mubeen Master Road, Gauripada, Bhiwandi, Maharashtra 421305
+                1st Floor, Laxmi Ajit Complex, Mubeen Master Rd, near Shiv Mandir, opp. Curewell Pharmacy, Gauripada, Bhiwandi, Maharashtra 421305
               </div>
               <div className="text-xs text-slate-500 mt-1">
-                Phone: +91 9820624436 | Email: admissions@smartedgegroup.in
+                Phone: +91 9820624436 | Email: info@smartedgegroup.in | Mon to Sat: 09:00 AM – 07:00 PM
               </div>
             </div>
           </section>

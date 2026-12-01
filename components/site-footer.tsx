@@ -65,6 +65,9 @@ export function SiteFooter() {
                   {siteConfig.contact.email}
                 </a>
               </div>
+              <div className="text-[11px] text-slate-400 pl-6">
+                {siteConfig.contact.hours}
+              </div>
             </div>
           </div>
 
