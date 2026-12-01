@@ -49,6 +49,10 @@ ${coursesList}
 - **Email**: ${siteConfig.contact.email}
 - **Website**: https://academy.smartedgegroup.in/
 - **Free Career Counselling**: https://academy.smartedgegroup.in/career-counselling
+- **Instagram**: ${siteConfig.links.instagram}
+- **Facebook**: ${siteConfig.links.facebook}
+- **LinkedIn**: ${siteConfig.links.linkedin}
+- **X (Twitter)**: ${siteConfig.links.twitter}
 `
 
   return new NextResponse(markdown, {

@@ -133,7 +133,7 @@ export function constructMetadata({
       title,
       description,
       images: [image],
-      creator: "@smartedgegroup",
+      creator: "@smartedgeacadem",
     },
     alternates: {
       canonical: pageUrl,

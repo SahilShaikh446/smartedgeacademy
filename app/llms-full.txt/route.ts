@@ -83,6 +83,10 @@ ${fullCoursesDocumentation}
 - **WhatsApp**: https://wa.me/919820624436
 - **Website**: https://academy.smartedgegroup.in/
 - **Free Career Counselling URL**: https://academy.smartedgegroup.in/career-counselling
+- **Instagram**: ${siteConfig.links.instagram}
+- **Facebook**: ${siteConfig.links.facebook}
+- **LinkedIn**: ${siteConfig.links.linkedin}
+- **X (Twitter)**: ${siteConfig.links.twitter}
 `
 
   return new NextResponse(fullMarkdown, {

@@ -4,6 +4,7 @@ import { Phone, Mail, MapPin, Globe, Sparkles, MessageCircle, ExternalLink, Shie
 import { siteConfig } from "@/config/site"
 import { SmartEdgeLogo } from "@/components/smartedge-logo"
 import { popularCourses } from "@/config/courses"
+import { Icons } from "@/components/icons"
 
 export function SiteFooter() {
   const currentYear = new Date().getFullYear()
@@ -68,6 +69,50 @@ export function SiteFooter() {
               <div className="text-[11px] text-slate-400 pl-6">
                 {siteConfig.contact.hours}
               </div>
+            </div>
+
+            {/* Social Media Links */}
+            <div className="mt-6 flex items-center gap-2.5">
+              <a
+                href={siteConfig.links.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="SmartEdge Academy on Instagram"
+                title="Follow us on Instagram"
+                className="flex size-9 items-center justify-center rounded-xl border border-white/15 bg-white/5 text-slate-200 hover:bg-gradient-to-tr hover:from-amber-500 hover:via-pink-500 hover:to-purple-600 hover:text-white hover:border-transparent transition-all"
+              >
+                <Icons.instagram className="size-4" />
+              </a>
+              <a
+                href={siteConfig.links.facebook}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="SmartEdge Academy on Facebook"
+                title="Follow us on Facebook"
+                className="flex size-9 items-center justify-center rounded-xl border border-white/15 bg-white/5 text-slate-200 hover:bg-[#1877F2] hover:text-white hover:border-transparent transition-all"
+              >
+                <Icons.facebook className="size-4" />
+              </a>
+              <a
+                href={siteConfig.links.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="SmartEdge Academy on LinkedIn"
+                title="Follow us on LinkedIn"
+                className="flex size-9 items-center justify-center rounded-xl border border-white/15 bg-white/5 text-slate-200 hover:bg-[#0A66C2] hover:text-white hover:border-transparent transition-all"
+              >
+                <Icons.linkedin className="size-4" />
+              </a>
+              <a
+                href={siteConfig.links.twitter}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="SmartEdge Academy on X (Twitter)"
+                title="Follow us on X (Twitter)"
+                className="flex size-9 items-center justify-center rounded-xl border border-white/15 bg-white/5 text-slate-200 hover:bg-black hover:text-white hover:border-white/30 transition-all"
+              >
+                <Icons.twitterX className="size-4" />
+              </a>
             </div>
           </div>
 

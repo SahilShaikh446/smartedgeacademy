@@ -61,6 +61,10 @@ export function StructuredData() {
     sameAs: [
       siteConfig.url,
       siteConfig.links.whatsapp,
+      siteConfig.links.instagram,
+      siteConfig.links.facebook,
+      siteConfig.links.linkedin,
+      siteConfig.links.twitter,
     ],
   }
 

@@ -17,6 +17,7 @@ import {
 } from "lucide-react"
 
 import { siteConfig } from "@/config/site"
+import { Icons } from "@/components/icons"
 
 export function SmartEdgeLocationContact() {
   return (
@@ -159,6 +160,55 @@ export function SmartEdgeLocationContact() {
                   <Navigation className="size-4 mb-1 text-[#FFD928]" />
                   <span>Directions</span>
                 </a>
+              </div>
+
+              {/* Follow Us on Social Media */}
+              <div className="mt-4 pt-4 border-t border-border/50 flex items-center justify-between gap-3">
+                <span className="text-xs font-bold text-slate-700 dark:text-slate-300">
+                  Follow Us:
+                </span>
+                <div className="flex items-center gap-2">
+                  <a
+                    href={siteConfig.links.instagram}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram"
+                    title="Instagram"
+                    className="flex size-8 items-center justify-center rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-pink-600 hover:text-white hover:border-transparent transition-all"
+                  >
+                    <Icons.instagram className="size-4" />
+                  </a>
+                  <a
+                    href={siteConfig.links.facebook}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Facebook"
+                    title="Facebook"
+                    className="flex size-8 items-center justify-center rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-[#1877F2] hover:text-white hover:border-transparent transition-all"
+                  >
+                    <Icons.facebook className="size-4" />
+                  </a>
+                  <a
+                    href={siteConfig.links.linkedin}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn"
+                    title="LinkedIn"
+                    className="flex size-8 items-center justify-center rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-[#0A66C2] hover:text-white hover:border-transparent transition-all"
+                  >
+                    <Icons.linkedin className="size-4" />
+                  </a>
+                  <a
+                    href={siteConfig.links.twitter}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="X (Twitter)"
+                    title="X (Twitter)"
+                    className="flex size-8 items-center justify-center rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-950 hover:text-white hover:border-transparent transition-all"
+                  >
+                    <Icons.twitterX className="size-4" />
+                  </a>
+                </div>
               </div>
             </div>
 

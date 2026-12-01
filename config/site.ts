@@ -48,9 +48,11 @@ export const siteConfig = {
     phone: "tel:+919820624436",
     email: "mailto:info@smartedgegroup.in",
     website: "https://academy.smartedgegroup.in",
-    twitter: "https://twitter.com/smartedgegroup",
+    instagram: "https://www.instagram.com/smartedgeacademy.in/",
+    facebook: "https://www.facebook.com/people/SmartEdge-Academy/61594725958295/",
+    linkedin: "https://www.linkedin.com/company/smartedge-academy/",
+    twitter: "https://x.com/smartedgeacadem",
     github: "https://github.com/smartedgegroup",
-    linkedin: "https://linkedin.com/company/smartedgegroup",
   },
   brandColors: {
     primaryNavy: "#062B67",
