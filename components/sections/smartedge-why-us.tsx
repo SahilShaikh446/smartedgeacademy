@@ -1,7 +1,6 @@
 "use client"
 
 import React from "react"
-import Link from "next/link"
 import {
   Code2,
   BookOpen,
@@ -13,11 +12,9 @@ import {
   Compass,
   Award,
   Sparkles,
-  ArrowRight,
   CheckCircle2,
 } from "lucide-react"
 
-import { siteConfig } from "@/config/site"
 import { NumberTicker } from "@/registry/magicui/number-ticker"
 import { BorderBeam } from "@/registry/magicui/border-beam"
 
@@ -28,7 +25,7 @@ export function SmartEdgeWhyUs() {
       icon: Code2,
       color: "from-blue-600 to-sky-500",
       description:
-        "70% of learning happens through live coding in terminal labs. You write, debug, and ship software rather than memorizing slides.",
+        "70% of learning happens through live coding in AC computer labs in Gauripada. You write, debug, and deploy software rather than memorizing theory.",
       valueProp: "Build code muscle memory from day one.",
     },
     {
@@ -36,7 +33,7 @@ export function SmartEdgeWhyUs() {
       icon: BookOpen,
       color: "from-sky-500 to-cyan-500",
       description:
-        "Designed alongside technical hiring leads to match the frameworks and libraries currently demanded in Maharashtra's tech job market.",
+        "Designed alongside technical hiring leads to match the frameworks and AI tools currently demanded across Bhiwandi, Thane, and Mumbai tech teams.",
       valueProp: "Zero outdated academic fluff.",
     },
     {
@@ -52,7 +49,7 @@ export function SmartEdgeWhyUs() {
       icon: BrainCircuit,
       color: "from-indigo-600 to-purple-600",
       description:
-        "Integrate ChatGPT, Gemini, Antigravity, and n8n workflows directly into your daily developer tooling for 10x coding productivity.",
+        "Integrate ChatGPT, Google Gemini, Antigravity, and n8n workflows directly into your daily developer tooling for 10x productivity.",
       valueProp: "Stay ahead of industry automation trends.",
     },
     {
@@ -68,72 +65,83 @@ export function SmartEdgeWhyUs() {
       icon: UserCheck,
       color: "from-rose-600 to-amber-600",
       description:
-        "Comprehensive training in Data Structures, Algorithms, System Architecture, and HR behavioural scenarios with targeted answer frameworks.",
+        "Comprehensive training in Data Structures, SQL, System Design, Digital Marketing metrics, and HR behavioural scenarios.",
       valueProp: "Walk into technical interviews with total clarity.",
     },
     {
-      title: "Mock Interviews",
+      title: "1-on-1 Mock Interviews",
       icon: Users,
       color: "from-amber-500 to-yellow-500",
       description:
         "1-on-1 simulated interviews with senior software developers providing detailed scorecards, code quality feedback, and communication tips.",
-      valueProp: "Identify and fix weaknesses before real company rounds.",
+      valueProp: "Fix weaknesses before real company rounds.",
     },
     {
-      title: "Career Guidance",
+      title: "Affordable Career Guidance",
       icon: Compass,
       color: "from-emerald-600 to-teal-600",
       description:
-        "Personalized mentoring to help 12th pass, BSc, BCA, BCom, and engineering graduates choose the right role and negotiate fair compensation.",
-      valueProp: "Clear long-term roadmap tailored to your strengths.",
+        "Accessible fees starting from ₹5,000/- with 1, 2 & 3-month fast-track or career batches tailored for 12th pass, BCom, BSc, BCA & engineering students.",
+      valueProp: "Quality tech education without Mumbai commute.",
     },
     {
       title: "100% Job Assistance*",
       icon: Award,
       color: "from-blue-700 to-[#062B67]",
       description:
-        "Dedicated placement coordinators share your verified portfolio with actively hiring tech firms and coordinate direct interview opportunities.",
-      valueProp: "End-to-end support until you land your tech role.",
+        "Dedicated placement coordinators share your verified portfolio with actively hiring firms across Bhiwandi, Thane & Mumbai and coordinate direct interviews.",
+      valueProp: "End-to-end support until you land your role.",
       highlight: true,
     },
   ]
 
+  // Static crawlable SSR metrics (never initialize at 0)
   const metrics = [
     {
+      prefix: "",
       value: 21,
       suffix: "+",
       label: "In-Demand Courses",
       sublabel: "IT & AI specialized programs",
     },
     {
+      prefix: "",
       value: 100,
       suffix: "%",
-      label: "Job Assistance Support*",
+      label: "Job Assistance*",
       sublabel: "Resume, mocks & referrals",
     },
     {
+      prefix: "",
       value: 6,
-      suffix: "",
+      suffix: "+",
       label: "Live Project Tracks",
       sublabel: "Full stack, BI, AI & workflows",
     },
     {
+      prefix: "",
       value: 1,
       suffix: "-on-1",
       label: "Mock Interviews",
       sublabel: "With senior tech mentors",
+    },
+    {
+      prefix: "₹",
+      value: 5000,
+      suffix: "/-",
+      label: "Starting Fees",
+      sublabel: "1, 2 & 3-month flexible batches",
     },
   ]
 
   return (
     <section id="why-us" className="py-16 md:py-24 bg-white dark:bg-slate-950 border-b border-border/50">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl">
-        
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="inline-flex items-center gap-2 rounded-full border border-sky-600/20 bg-sky-100/70 dark:bg-sky-950 px-4 py-1.5 text-xs font-bold text-[#087BDF] dark:text-cyan-300 mb-3">
             <Sparkles className="size-3.5 text-[#FFD928]" />
-            <span>Why SmartEdge Academy?</span>
+            <span>Why SmartEdge Academy Bhiwandi?</span>
           </div>
 
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-[#062B67] dark:text-white tracking-tight">
@@ -145,7 +153,7 @@ export function SmartEdgeWhyUs() {
           </h2>
 
           <p className="mt-4 text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
-            We don&apos;t just teach syntax—we transform students and degree holders into job-ready software developers, data analysts, and AI automation experts through rigorous hands-on practice.
+            We don&apos;t just teach syntax—we transform students and degree holders into job-ready software developers, data analysts, digital marketers, and AI automation experts through offline lab practice.
           </p>
         </div>
 
@@ -220,19 +228,25 @@ export function SmartEdgeWhyUs() {
           })}
         </div>
 
-        {/* Genuine Metrics Bar with Number Ticker */}
+        {/* SSR-Safe Metrics Bar (Zero-bug fixed: renders target numbers immediately) */}
         <div className="mt-14 rounded-3xl border border-slate-200 dark:border-slate-800 bg-gradient-to-r from-sky-50 via-white to-sky-50/50 dark:from-slate-900 dark:via-slate-900 dark:to-slate-950 p-6 sm:p-10 shadow-sm">
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 text-center divide-y lg:divide-y-0 lg:divide-x divide-slate-200 dark:divide-slate-800">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6 text-center divide-y sm:divide-y-0 lg:divide-x divide-slate-200 dark:divide-slate-800">
             {metrics.map((m, i) => (
-              <div key={i} className={`pt-4 lg:pt-0 ${i !== 0 ? "lg:pl-6" : ""}`}>
-                <div className="text-3xl sm:text-5xl font-black text-[#062B67] dark:text-white tracking-tight flex items-center justify-center">
+              <div
+                key={m.label}
+                className={`pt-4 sm:pt-0 ${i !== 0 ? "lg:pl-4" : ""} ${
+                  i === metrics.length - 1 ? "col-span-2 sm:col-span-1" : ""
+                }`}
+              >
+                <div className="text-2xl sm:text-4xl font-black text-[#062B67] dark:text-white tracking-tight flex items-center justify-center">
+                  {m.prefix && <span className="text-[#087BDF]">{m.prefix}</span>}
                   <NumberTicker value={m.value} className="text-[#062B67] dark:text-white" />
                   <span className="text-[#087BDF]">{m.suffix}</span>
                 </div>
                 <div className="mt-2 text-xs sm:text-sm font-bold uppercase tracking-wider text-slate-800 dark:text-slate-200">
                   {m.label}
                 </div>
-                <div className="text-xs text-muted-foreground mt-0.5">
+                <div className="text-[11px] text-muted-foreground mt-0.5">
                   {m.sublabel}
                 </div>
               </div>
@@ -241,11 +255,10 @@ export function SmartEdgeWhyUs() {
 
           <div className="mt-6 pt-4 border-t border-slate-200/80 dark:border-slate-800 text-center">
             <p className="text-[11px] text-slate-500 dark:text-slate-400">
-              *100% Job Assistance Support Disclosure: SmartEdge Academy provides complete career guidance, resume development, mock interviews, and active company interview coordination to help students get hired.
+              *100% Job Assistance After Course Completion: SmartEdge Academy provides complete career guidance, ATS resume development, 1-on-1 mock interviews, and active employer referral coordination across Bhiwandi, Thane, and Mumbai.
             </p>
           </div>
         </div>
-
       </div>
     </section>
   )

@@ -1,7 +1,8 @@
 import type { MetadataRoute } from "next"
 
 import { siteConfig } from "@/config/site"
-import { COURSES } from "@/config/courses"
+import { SEO_COURSE_SLUGS } from "@/config/courses"
+import { LOCAL_AREAS } from "@/config/locations"
 
 export const dynamic = "force-static"
 
@@ -56,7 +57,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${domain}/contact`,
       lastModified: currentDate,
       changeFrequency: "monthly",
-      priority: 0.8,
+      priority: 0.85,
+    },
+    {
+      url: `${domain}/llms.txt`,
+      lastModified: currentDate,
+      changeFrequency: "weekly",
+      priority: 0.7,
     },
     {
       url: `${domain}/privacy-policy`,
@@ -72,13 +79,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ]
 
-  // Dynamic Course Pages
-  const coursePages: MetadataRoute.Sitemap = COURSES.map((course) => ({
-    url: `${domain}/courses/${course.slug}`,
+  // Dynamic & Bhiwandi-Targeted SEO Course Pages
+  const coursePages: MetadataRoute.Sitemap = SEO_COURSE_SLUGS.map((slug) => ({
+    url: `${domain}/courses/${slug}`,
     lastModified: currentDate,
     changeFrequency: "weekly",
     priority: 0.9,
   }))
 
-  return [...staticPages, ...coursePages]
+  // Hyper-Local Bhiwandi Area & Commute Pages
+  const locationPages: MetadataRoute.Sitemap = LOCAL_AREAS.map((area) => ({
+    url: `${domain}/locations/${area.slug}`,
+    lastModified: currentDate,
+    changeFrequency: "monthly",
+    priority: 0.85,
+  }))
+
+  return [...staticPages, ...coursePages, ...locationPages]
 }

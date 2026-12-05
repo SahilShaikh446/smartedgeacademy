@@ -7,16 +7,15 @@ import {
   ArrowRight,
   Phone,
   Sparkles,
-  CheckCircle2,
   GraduationCap,
-  Briefcase,
-  Users,
-  ShieldCheck,
-  TrendingUp,
   MessageCircle,
-  Code2,
   BrainCircuit,
   Award,
+  IndianRupee,
+  Clock,
+  Laptop,
+  CalendarCheck,
+  FileDown,
 } from "lucide-react"
 
 import { siteConfig } from "@/config/site"
@@ -26,6 +25,10 @@ import { ShimmerButton } from "@/registry/magicui/shimmer-button"
 import { Particles } from "@/registry/magicui/particles"
 
 export function SmartEdgeHero() {
+  const syllabusWhatsAppUrl = `https://wa.me/${siteConfig.contact.whatsappPhone}?text=${encodeURIComponent(
+    "Hello SmartEdge Academy Bhiwandi, please share the Course Syllabus & Fee Structure (starting from ₹5,000/-) and upcoming batch timings."
+  )}`
+
   return (
     <section
       id="hero"
@@ -34,7 +37,7 @@ export function SmartEdgeHero() {
       {/* Background Animated Particles */}
       <Particles
         className="absolute inset-0 -z-10"
-        quantity={60}
+        quantity={55}
         color="#087BDF"
         size={0.6}
         staticity={25}
@@ -42,19 +45,17 @@ export function SmartEdgeHero() {
 
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
-          
           {/* Left Column: Hero Text & CTAs */}
           <div className="lg:col-span-7 flex flex-col items-start text-left">
-            
             {/* Pill: Institute Identity */}
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#087BDF]/30 bg-sky-50 dark:bg-sky-950/70 px-4 py-1.5 text-xs font-bold text-[#062B67] dark:text-cyan-300 shadow-xs mb-5 backdrop-blur-xs">
+            <div className="inline-flex items-center gap-2 rounded-full border border-[#087BDF]/30 bg-sky-50 dark:bg-sky-950/70 px-4 py-1.5 text-xs font-bold text-[#062B67] dark:text-cyan-300 shadow-xs mb-4 backdrop-blur-xs">
               <span className="flex size-2 rounded-full bg-[#087BDF] animate-pulse" />
               <span className="font-extrabold tracking-wide uppercase">
-                SmartEdge Academy
+                SmartEdge Academy • Gauripada, Bhiwandi
               </span>
-              <span className="text-muted-foreground">•</span>
-              <span className="text-[#087BDF] dark:text-[#00D5F5] font-semibold">
-                AI-Powered Career &amp; Job Skills Academy
+              <span className="text-muted-foreground hidden sm:inline">•</span>
+              <span className="text-[#087BDF] dark:text-[#00D5F5] font-semibold hidden sm:inline">
+                421305 &amp; 421302
               </span>
             </div>
 
@@ -67,7 +68,7 @@ export function SmartEdgeHero() {
             </h1>
 
             {/* Rotating Words */}
-            <div className="mt-4 flex flex-wrap items-center gap-2 text-lg sm:text-2xl font-black text-slate-800 dark:text-slate-200">
+            <div className="mt-3 flex flex-wrap items-center gap-2 text-lg sm:text-2xl font-black text-slate-800 dark:text-slate-200">
               <span>SmartEdge Academy helps you:</span>
               <div className="overflow-hidden py-1">
                 <WordRotate
@@ -77,86 +78,96 @@ export function SmartEdgeHero() {
               </div>
             </div>
 
-            {/* Supporting Text */}
-            <div className="mt-5 space-y-2 text-sm sm:text-base md:text-lg text-slate-600 dark:text-slate-300 leading-relaxed font-normal">
-              <p>
-                <strong className="text-slate-900 dark:text-white font-semibold">
-                  Completed your degree but still struggling to get a job?
-                </strong>{" "}
-                Want to switch your career into high-paying IT &amp; AI fields?
-              </p>
-              <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base">
-                Upgrade your skills, build real-world projects, prepare for interviews, and become industry-ready with SmartEdge Academy in Bhiwandi.
-              </p>
-            </div>
+            {/* Above-the-Fold 4 SXO Highlights */}
+            <div className="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-2.5 w-full">
+              <div className="flex items-center gap-2.5 rounded-xl border border-[#FFD928]/70 bg-[#FFD928]/15 dark:bg-[#FFD928]/10 px-3.5 py-2.5">
+                <IndianRupee className="size-4 text-[#062B67] dark:text-[#FFD928] shrink-0" />
+                <span className="text-xs sm:text-sm font-black text-[#062B67] dark:text-[#FFD928]">
+                  Courses Starting from ₹5,000/-
+                </span>
+              </div>
 
-            {/* Highlight Banner: 100% Job Assistance */}
-            <div className="mt-6 w-full rounded-2xl border-2 border-[#FFD928] bg-gradient-to-r from-[#FFD928]/15 via-white to-sky-50/50 dark:from-[#FFD928]/10 dark:via-slate-900 dark:to-slate-900 p-4 sm:p-5 shadow-sm relative overflow-hidden">
-              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                <div className="flex items-center gap-3">
-                  <div className="flex size-11 items-center justify-center rounded-xl bg-[#062B67] text-[#FFD928] font-black shadow-xs shrink-0">
-                    <Sparkles className="size-6 text-[#FFD928]" />
-                  </div>
-                  <div>
-                    <div className="flex items-center gap-2">
-                      <span className="text-xl sm:text-2xl font-black text-[#062B67] dark:text-[#FFD928] tracking-tight">
-                        100% JOB ASSISTANCE*
-                      </span>
-                    </div>
-                    <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 font-medium">
-                      Career guidance and support services to help you get hired.
-                    </p>
-                  </div>
-                </div>
+              <div className="flex items-center gap-2.5 rounded-xl border border-[#087BDF]/30 bg-sky-50/90 dark:bg-sky-950/50 px-3.5 py-2.5">
+                <Clock className="size-4 text-[#087BDF] dark:text-cyan-400 shrink-0" />
+                <span className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white">
+                  1, 2 &amp; 3-Month Fast-Track &amp; Career Programs
+                </span>
+              </div>
 
-                <div className="text-[11px] font-bold text-slate-500 dark:text-slate-400 self-end sm:self-center">
-                  *Terms &amp; eligibility apply
-                </div>
+              <div className="flex items-center gap-2.5 rounded-xl border border-emerald-500/30 bg-emerald-50/80 dark:bg-emerald-950/40 px-3.5 py-2.5">
+                <Sparkles className="size-4 text-emerald-600 dark:text-emerald-400 shrink-0" />
+                <span className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white">
+                  100% Job Assistance After Course Completion*
+                </span>
+              </div>
+
+              <div className="flex items-center gap-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-3.5 py-2.5">
+                <Laptop className="size-4 text-[#087BDF] shrink-0" />
+                <span className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white">
+                  Offline Practical Lab Training in Bhiwandi (Gauripada)
+                </span>
               </div>
             </div>
 
-            {/* Stream Eligibility Callout from Poster */}
-            <div className="mt-4 flex items-center gap-2.5 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-300 bg-sky-100/60 dark:bg-sky-950/40 rounded-xl px-4 py-2 border border-sky-200 dark:border-sky-800">
+            {/* Stream Eligibility Callout */}
+            <div className="mt-4 flex items-center gap-2.5 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-300 bg-sky-100/60 dark:bg-sky-950/40 rounded-xl px-4 py-2 border border-sky-200 dark:border-sky-800 w-full">
               <GraduationCap className="size-4 text-[#087BDF] shrink-0" />
               <span>
-                <strong>Courses for IT &amp; Non-IT Students:</strong> 12th Pass, BSc, BCA, BCom, MCom, Engineering or Any Stream.
+                <strong>Open to IT &amp; Non-IT Students:</strong> 12th Pass, BSc, BCA, BCom, MCom, Engineering or Any Stream.
               </span>
             </div>
 
-            {/* Action Buttons */}
-            <div className="mt-7 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 w-full sm:w-auto">
+            {/* Primary Action Buttons */}
+            <div className="mt-6 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto">
               <Link href="/courses">
                 <ShimmerButton
                   shimmerColor="#FFD928"
                   background="linear-gradient(135deg, #062B67 0%, #087BDF 100%)"
-                  className="px-8 py-3.5 text-base font-bold text-white shadow-lg shadow-[#062B67]/25 w-full sm:w-auto"
+                  className="px-7 py-3.5 text-sm sm:text-base font-bold text-white shadow-lg shadow-[#062B67]/25 w-full sm:w-auto"
                 >
-                  <span>Explore Courses</span>
+                  <span>Explore Courses &amp; Fees</span>
                   <ArrowRight className="size-4 ml-2" />
                 </ShimmerButton>
               </Link>
 
-              <Link
-                href="/career-counselling"
-                className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-[#062B67] dark:border-cyan-400 bg-white hover:bg-slate-50 dark:bg-slate-900 dark:hover:bg-slate-800 px-7 py-3 text-base font-bold text-[#062B67] dark:text-white shadow-sm transition-all hover:scale-[1.02] active:scale-[0.98]"
-              >
-                <Sparkles className="size-4 text-[#087BDF] dark:text-cyan-400" />
-                <span>Free Career Counselling</span>
-              </Link>
-
               <a
-                href={siteConfig.links.whatsapp}
+                href={syllabusWhatsAppUrl}
                 target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white px-5 py-3 text-sm font-bold shadow-xs transition-colors"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white px-5 py-3 text-xs sm:text-sm font-bold shadow-xs transition-colors"
               >
-                <MessageCircle className="size-4" />
-                <span>WhatsApp Us</span>
+                <FileDown className="size-4" />
+                <span>Download Syllabus &amp; Fee Structure on WhatsApp</span>
               </a>
             </div>
 
+            {/* Compact Micro-CTA Card: Book Free Demo Class & Campus Tour */}
+            <div className="mt-5 w-full rounded-2xl border-2 border-[#FFD928] bg-gradient-to-r from-[#062B67] to-[#031B43] text-white p-4 shadow-md flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+              <div className="flex items-center gap-3">
+                <div className="flex size-10 items-center justify-center rounded-xl bg-[#FFD928] text-[#062B67] shrink-0">
+                  <CalendarCheck className="size-5" />
+                </div>
+                <div>
+                  <div className="text-sm font-black text-[#FFD928]">
+                    Book Free Demo Class &amp; Campus Tour
+                  </div>
+                  <div className="text-[11px] sm:text-xs text-slate-200">
+                    Visit Laxmi Ajit Complex, Gauripada (Mon–Sat: 09:00 AM – 07:00 PM)
+                  </div>
+                </div>
+              </div>
+
+              <Link
+                href="/career-counselling"
+                className="shrink-0 w-full sm:w-auto inline-flex items-center justify-center gap-1.5 rounded-full bg-[#FFD928] hover:bg-yellow-300 text-[#062B67] px-4 py-2 text-xs font-black transition-colors"
+              >
+                <span>Book Free Demo</span>
+                <ArrowRight className="size-3.5" />
+              </Link>
+            </div>
+
             {/* Brand Promise Ribbon */}
-            <div className="mt-8 flex flex-wrap items-center gap-2 sm:gap-4 text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+            <div className="mt-6 flex flex-wrap items-center gap-2 sm:gap-4 text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
               <span className="text-[#062B67] dark:text-sky-300">SKILLS</span>
               <span>|</span>
               <span className="text-[#087BDF] dark:text-cyan-300">KNOWLEDGE</span>
@@ -165,14 +176,11 @@ export function SmartEdgeHero() {
               <span>|</span>
               <span className="text-amber-600 dark:text-amber-400">A BRIGHTER YOU</span>
             </div>
-
           </div>
 
           {/* Right Column: Visual Featuring Admission Flex Poster & Animated Cards */}
           <div className="lg:col-span-5 flex flex-col items-center">
             <div className="relative w-full max-w-md rounded-3xl p-2 bg-gradient-to-tr from-[#062B67] via-[#087BDF] to-[#00D5F5] shadow-2xl">
-              
-              {/* Border Beam Magic UI Component */}
               <BorderBeam
                 size={240}
                 duration={12}
@@ -184,7 +192,7 @@ export function SmartEdgeHero() {
               <div className="relative overflow-hidden rounded-[22px] bg-slate-950">
                 <Image
                   src="/smartedge-admission-flex.jpg"
-                  alt="SmartEdge Academy Admission Poster - AI Powered Career & Job Skills Academy"
+                  alt="SmartEdge Academy Bhiwandi Admission Poster - IT, AI and Computer Classes Starting from 5000 Rupees in Gauripada 421305"
                   width={600}
                   height={800}
                   priority
@@ -193,64 +201,61 @@ export function SmartEdgeHero() {
 
                 {/* Overlay Badge at Bottom of Image */}
                 <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#031B43] via-[#031B43]/90 to-transparent p-5 text-white">
-                  <div className="flex items-center justify-between">
+                  <div className="flex items-center justify-between gap-2">
                     <div>
                       <div className="text-[11px] font-bold uppercase tracking-widest text-[#FFD928]">
-                        Now Enrolling in Bhiwandi
+                        Starting ₹5,000/- • 1, 2 &amp; 3-Month Batches
                       </div>
                       <div className="text-sm font-black text-white">
-                        Classroom &amp; Lab Practical Training
+                        Offline AC Lab Training in Gauripada
                       </div>
                     </div>
                     <Link
                       href="/career-counselling"
-                      className="rounded-full bg-[#FFD928] text-[#031B43] px-3.5 py-1.5 text-xs font-black hover:bg-yellow-300 transition-colors"
+                      className="rounded-full bg-[#FFD928] text-[#031B43] px-3.5 py-1.5 text-xs font-black hover:bg-yellow-300 transition-colors shrink-0"
                     >
-                      Apply Now
+                      Book Demo
                     </Link>
                   </div>
                 </div>
               </div>
 
               {/* Floating Technology Badge - Top Left */}
-              <div className="absolute -top-4 -left-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-3 shadow-xl flex items-center gap-2.5 animate-bounce [animation-duration:4s]">
+              <div className="hidden sm:flex absolute -top-4 -left-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-3 shadow-xl items-center gap-2.5">
                 <div className="size-9 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-600 text-white flex items-center justify-center font-bold">
                   <BrainCircuit className="size-5" />
                 </div>
                 <div>
-                  <div className="text-[10px] font-bold uppercase text-slate-500">AI-Powered</div>
-                  <div className="text-xs font-black text-slate-900 dark:text-white">Practical Curriculum</div>
+                  <div className="text-[10px] font-bold uppercase text-slate-500">Fees From ₹5,000/-</div>
+                  <div className="text-xs font-black text-slate-900 dark:text-white">Practical AI &amp; IT Labs</div>
                 </div>
               </div>
 
               {/* Floating Job Badge - Bottom Right */}
-              <div className="absolute -bottom-4 -right-4 rounded-2xl bg-[#062B67] text-white border-2 border-[#FFD928] p-3 shadow-xl flex items-center gap-2.5">
+              <div className="hidden sm:flex absolute -bottom-4 -right-4 rounded-2xl bg-[#062B67] text-white border-2 border-[#FFD928] p-3 shadow-xl items-center gap-2.5">
                 <div className="size-9 rounded-xl bg-[#FFD928] text-[#062B67] flex items-center justify-center font-black">
                   <Award className="size-5" />
                 </div>
                 <div>
-                  <div className="text-[10px] font-bold uppercase text-[#FFD928]">Guaranteed Focus</div>
+                  <div className="text-[10px] font-bold uppercase text-[#FFD928]">Career Support</div>
                   <div className="text-xs font-black text-white">100% Job Assistance*</div>
                 </div>
               </div>
-
             </div>
 
             {/* Quick Contact Below Visual */}
-            <div className="mt-6 flex items-center gap-4 text-xs font-bold text-slate-600 dark:text-slate-400">
+            <div className="mt-6 flex flex-wrap items-center justify-center gap-3 text-xs font-bold text-slate-600 dark:text-slate-400">
               <a
                 href={siteConfig.links.phone}
                 className="flex items-center gap-1.5 hover:text-[#087BDF] transition-colors"
               >
                 <Phone className="size-3.5 text-[#087BDF]" />
-                <span>Call: {siteConfig.contact.phone}</span>
+                <span>Call: {siteConfig.contact.displayPhone}</span>
               </a>
               <span>•</span>
-              <span>1st Floor, Laxmi Ajit Complex, Bhiwandi</span>
+              <span>Gauripada, Bhiwandi (421305)</span>
             </div>
-
           </div>
-
         </div>
       </div>
     </section>

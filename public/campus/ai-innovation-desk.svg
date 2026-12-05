@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#062B67"/>
+      <stop offset="100%" stop-color="#087BDF"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="24" fill="url(#bg2)"/>
+  <circle cx="400" cy="240" r="170" fill="#00D5F5" fill-opacity="0.1"/>
+  <circle cx="400" cy="240" r="115" stroke="#00D5F5" stroke-opacity="0.4" stroke-dasharray="8 8" stroke-width="2"/>
+  <circle cx="400" cy="240" r="56" fill="#031B43" stroke="#FFD928" stroke-width="3"/>
+  <text x="400" y="236" fill="#FFD928" font-family="system-ui, sans-serif" font-size="16" font-weight="900" text-anchor="middle">AI LAB</text>
+  <text x="400" y="256" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Bhiwandi</text>
+  <!-- Orbit Cards -->
+  <rect x="90" y="95" width="180" height="58" rx="14" fill="#031B43" stroke="#00D5F5" stroke-opacity="0.6"/>
+  <text x="180" y="129" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="800" text-anchor="middle">ChatGPT &amp; Prompts</text>
+  <rect x="530" y="95" width="180" height="58" rx="14" fill="#031B43" stroke="#FFD928" stroke-opacity="0.7"/>
+  <text x="620" y="129" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="800" text-anchor="middle">Google Gemini AI</text>
+  <rect x="70" y="310" width="195" height="58" rx="14" fill="#031B43" stroke="#38BDF8" stroke-opacity="0.6"/>
+  <text x="167" y="344" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="800" text-anchor="middle">n8n Automation</text>
+  <rect x="535" y="310" width="195" height="58" rx="14" fill="#031B43" stroke="#00D5F5" stroke-opacity="0.6"/>
+  <text x="632" y="344" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="800" text-anchor="middle">Antigravity &amp; Flow</text>
+  <rect x="190" y="418" width="420" height="42" rx="21" fill="#FFFFFF"/>
+  <text x="400" y="444" fill="#062B67" font-family="system-ui, sans-serif" font-size="14" font-weight="900" text-anchor="middle">Hands-On AI, Digital Marketing &amp; Analytics Practice</text>
+</svg>

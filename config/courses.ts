@@ -13,8 +13,12 @@ export interface CourseItem {
   popular?: boolean
   featured?: boolean
   duration: string
+  durationOptions: string[]
+  startingFee: string
+  numericPrice: number
+  trackGroup: "1-2 Months Fast-Track" | "3 Months Job-Ready" | "3-6 Months Engineering"
   eligibility: string
-  level: "Beginner to Advanced" | "Intermediate to Advanced" | "All Levels"
+  level: "Beginner to Advanced" | "Beginner to Intermediate" | "Intermediate" | "Intermediate to Advanced" | "All Levels"
   shortDescription: string
   fullDescription: string
   skillsCovered: string[]
@@ -46,7 +50,11 @@ export const COURSES: CourseItem[] = [
     badge: "High Demand",
     popular: true,
     featured: true,
-    duration: "4 - 6 Months",
+    duration: "3 - 6 Months",
+    durationOptions: ["3 Months Fast-Track","4–6 Months Full Stack"],
+    startingFee: "From ₹5,000/-",
+    numericPrice: 5000,
+    trackGroup: "3-6 Months Engineering",
     eligibility: "12th Pass, BSc, BCA, BCom, Engineering or Any Graduate",
     level: "Beginner to Advanced",
     shortDescription:
@@ -146,7 +154,11 @@ export const COURSES: CourseItem[] = [
     badge: "Most Popular",
     popular: true,
     featured: true,
-    duration: "4 - 5 Months",
+    duration: "3 - 5 Months",
+    durationOptions: ["2 Months Core Python","3–5 Months Django & FastAPI"],
+    startingFee: "From ₹5,000/-",
+    numericPrice: 5000,
+    trackGroup: "3-6 Months Engineering",
     eligibility: "12th Pass, BSc, BCA, BCom, Engineering, Working Professionals",
     level: "Beginner to Advanced",
     shortDescription:
@@ -234,7 +246,11 @@ export const COURSES: CourseItem[] = [
     badge: "Trending Career",
     popular: true,
     featured: true,
-    duration: "5 - 6 Months",
+    duration: "4 - 6 Months",
+    durationOptions: ["3 Months Core ML","4–6 Months Full Data Science"],
+    startingFee: "From ₹5,000/-",
+    numericPrice: 5000,
+    trackGroup: "3-6 Months Engineering",
     eligibility: "BSc, BCA, BCom, Engineering, MCA or Graduates with Aptitude",
     level: "Beginner to Advanced",
     shortDescription:
@@ -297,12 +313,16 @@ export const COURSES: CourseItem[] = [
     id: "data-analyst",
     slug: "data-analyst",
     title: "Data Analyst",
-    subtitle: "SQL, Advanced Excel, Power BI & Business Intelligence",
+    subtitle: "Excel, SQL, Power BI & Python Analytics",
     category: "IT & Development",
     badge: "Non-IT Friendly",
     popular: true,
     featured: true,
-    duration: "3 - 4 Months",
+    duration: "3 Months",
+    durationOptions: ["2 Months Excel & SQL","3 Months Full Data Analyst"],
+    startingFee: "From ₹5,000/-",
+    numericPrice: 5000,
+    trackGroup: "3 Months Job-Ready",
     eligibility: "12th Pass, BCom, BAF, BMS, BSc, BCA or Any Graduate",
     level: "Beginner to Advanced",
     shortDescription:
@@ -369,7 +389,11 @@ export const COURSES: CourseItem[] = [
     badge: "Creative & Coding",
     popular: true,
     featured: false,
-    duration: "4 Months",
+    duration: "3 - 4 Months",
+    durationOptions: ["2 Months HTML/CSS/JS","3–4 Months React Frontend"],
+    startingFee: "From ₹5,000/-",
+    numericPrice: 5000,
+    trackGroup: "3-6 Months Engineering",
     eligibility: "12th Pass, Diploma, Any Graduate",
     level: "Beginner to Advanced",
     shortDescription:
@@ -430,12 +454,16 @@ export const COURSES: CourseItem[] = [
     id: "power-bi",
     slug: "power-bi",
     title: "Power BI",
-    subtitle: "Business Intelligence, Data Modeling & DAX",
+    subtitle: "Power BI, Advanced Excel, Data Modeling & DAX",
     category: "IT & Development",
     badge: "Fast Track",
     popular: false,
     featured: false,
     duration: "2 - 3 Months",
+    durationOptions: ["1 Month Core Power BI","2–3 Months Advanced Excel & DAX"],
+    startingFee: "From ₹5,000/-",
+    numericPrice: 5000,
+    trackGroup: "1-2 Months Fast-Track",
     eligibility: "Any Graduate, Working Professional, Accountant, Analyst",
     level: "All Levels",
     shortDescription:
@@ -493,6 +521,10 @@ export const COURSES: CourseItem[] = [
     popular: false,
     featured: false,
     duration: "2 - 3 Months",
+    durationOptions: ["1 Month Core SQL","2–3 Months Procedures & Tuning"],
+    startingFee: "From ₹5,000/-",
+    numericPrice: 5000,
+    trackGroup: "1-2 Months Fast-Track",
     eligibility: "12th Pass, Any Graduate or IT Student",
     level: "Beginner to Intermediate",
     shortDescription:
@@ -544,12 +576,16 @@ export const COURSES: CourseItem[] = [
     id: "graphic-designer",
     slug: "graphic-designer",
     title: "Graphic Designer",
-    subtitle: "Brand Identity, Photoshop, Illustrator, Figma & AI Design",
+    subtitle: "Graphic Designer with AI — Photoshop, Illustrator & Figma",
     category: "IT & Development",
     badge: "Creative Career",
     popular: false,
     featured: false,
-    duration: "3 - 4 Months",
+    duration: "3 Months",
+    durationOptions: ["2 Months Print & Social Media","3 Months Graphic Design with AI"],
+    startingFee: "From ₹5,000/-",
+    numericPrice: 5000,
+    trackGroup: "3 Months Job-Ready",
     eligibility: "10th, 12th Pass or Any Stream Student with Creative Interest",
     level: "Beginner to Advanced",
     shortDescription:
@@ -611,7 +647,11 @@ export const COURSES: CourseItem[] = [
     badge: "In Demand",
     popular: false,
     featured: false,
-    duration: "4 - 5 Months",
+    duration: "3 - 5 Months",
+    durationOptions: ["3 Months Core Mobile UI","4–5 Months React Native & Firebase"],
+    startingFee: "From ₹5,000/-",
+    numericPrice: 5000,
+    trackGroup: "3-6 Months Engineering",
     eligibility: "12th Pass, Diploma, IT / Computer Science Graduate or Coding Enthusiast",
     level: "Intermediate",
     shortDescription:
@@ -668,7 +708,11 @@ export const COURSES: CourseItem[] = [
     badge: "Specialized",
     popular: false,
     featured: false,
-    duration: "4 Months",
+    duration: "3 - 4 Months",
+    durationOptions: ["2 Months Python Automation","3–4 Months Full PPA & RPA"],
+    startingFee: "From ₹5,000/-",
+    numericPrice: 5000,
+    trackGroup: "3-6 Months Engineering",
     eligibility: "12th Pass, Any Graduate or Working Professional",
     level: "Beginner to Advanced",
     shortDescription:
@@ -719,12 +763,16 @@ export const COURSES: CourseItem[] = [
     id: "digital-marketing-ai",
     slug: "digital-marketing-ai",
     title: "Digital Marketing with AI",
-    subtitle: "SEO, Performance Ads, AI Content & Lead Generation",
+    subtitle: "SEO, Meta/Google Ads, AEO/GEO & AI Lead Funnels",
     category: "IT & Development",
     badge: "High Growth",
     popular: true,
     featured: true,
-    duration: "3 - 4 Months",
+    duration: "3 Months",
+    durationOptions: ["2 Months Core Marketing","3 Months SEO, Meta/Google Ads & AEO/GEO"],
+    startingFee: "From ₹5,000/-",
+    numericPrice: 5000,
+    trackGroup: "3 Months Job-Ready",
     eligibility: "12th Pass, BCom, BA, BMS, Any Graduate, Business Owners",
     level: "Beginner to Advanced",
     shortDescription:
@@ -787,6 +835,10 @@ export const COURSES: CourseItem[] = [
     popular: false,
     featured: false,
     duration: "2 - 3 Months",
+    durationOptions: ["1 Month CRM & Webhooks","2–3 Months n8n & Make Pipelines"],
+    startingFee: "From ₹5,000/-",
+    numericPrice: 5000,
+    trackGroup: "1-2 Months Fast-Track",
     eligibility: "Any Graduate, Business Owners, Operations Managers, IT Professionals",
     level: "All Levels",
     shortDescription:
@@ -843,7 +895,11 @@ export const COURSES: CourseItem[] = [
     badge: "Highest Paying",
     popular: true,
     featured: true,
-    duration: "5 - 6 Months",
+    duration: "3 - 6 Months",
+    durationOptions: ["3 Months AWS & Linux","5–6 Months Docker, Kubernetes & CI/CD"],
+    startingFee: "From ₹5,000/-",
+    numericPrice: 5000,
+    trackGroup: "3-6 Months Engineering",
     eligibility: "BSc IT, BCA, BTech, MCA or Tech Enthusiasts with Computer Knowledge",
     level: "Intermediate to Advanced",
     shortDescription:
@@ -905,7 +961,11 @@ export const COURSES: CourseItem[] = [
     badge: "Full Frontend",
     popular: true,
     featured: false,
-    duration: "4 - 5 Months",
+    duration: "3 - 5 Months",
+    durationOptions: ["2 Months React JS Web","3–5 Months React JS + React Native"],
+    startingFee: "From ₹5,000/-",
+    numericPrice: 5000,
+    trackGroup: "3-6 Months Engineering",
     eligibility: "12th Pass, Any Graduate with basic computer aptitude",
     level: "Beginner to Advanced",
     shortDescription:
@@ -962,7 +1022,11 @@ export const COURSES: CourseItem[] = [
     badge: "Industry Standard",
     popular: true,
     featured: true,
-    duration: "5 - 6 Months",
+    duration: "4 - 6 Months",
+    durationOptions: ["3 Months Frontend + Node API","4–6 Months Full MERN Stack"],
+    startingFee: "From ₹5,000/-",
+    numericPrice: 5000,
+    trackGroup: "3-6 Months Engineering",
     eligibility: "12th Pass, BSc, BCA, BCom, Engineering, Any Graduate",
     level: "Beginner to Advanced",
     shortDescription:
@@ -1032,6 +1096,10 @@ export const COURSES: CourseItem[] = [
     popular: true,
     featured: true,
     duration: "1 - 2 Months",
+    durationOptions: ["1 Month Fast-Track","2 Months Custom GPTs & APIs"],
+    startingFee: "From ₹5,000/-",
+    numericPrice: 5000,
+    trackGroup: "1-2 Months Fast-Track",
     eligibility: "Students, Graduates, Office Professionals, Content Creators",
     level: "All Levels",
     shortDescription:
@@ -1083,12 +1151,16 @@ export const COURSES: CourseItem[] = [
     id: "google-gemini",
     slug: "google-gemini",
     title: "Google Gemini",
-    subtitle: "Multimodal AI, Workspace Integration & Large Context",
+    subtitle: "Google Gemini & Workspace AI Integration",
     category: "AI & Automation",
     badge: "Next-Gen AI",
     popular: true,
     featured: false,
     duration: "1 - 2 Months",
+    durationOptions: ["1 Month Fast-Track","2 Months Workspace AI & Gemini API"],
+    startingFee: "From ₹5,000/-",
+    numericPrice: 5000,
+    trackGroup: "1-2 Months Fast-Track",
     eligibility: "Open to All Streams & Professionals",
     level: "All Levels",
     shortDescription:
@@ -1145,6 +1217,10 @@ export const COURSES: CourseItem[] = [
     popular: true,
     featured: true,
     duration: "2 Months",
+    durationOptions: ["1 Month Reels & Voice AI","2 Months Commercial Video Ads"],
+    startingFee: "From ₹5,000/-",
+    numericPrice: 5000,
+    trackGroup: "1-2 Months Fast-Track",
     eligibility: "Content Creators, Marketers, Students, Designers, Anyone",
     level: "All Levels",
     shortDescription:
@@ -1202,6 +1278,10 @@ export const COURSES: CourseItem[] = [
     popular: true,
     featured: true,
     duration: "3 Months",
+    durationOptions: ["2 Months Agentic Coding","3 Months Full AI-Powered Software Delivery"],
+    startingFee: "From ₹5,000/-",
+    numericPrice: 5000,
+    trackGroup: "3 Months Job-Ready",
     eligibility: "Programmers, Engineering Students, Coding Beginners & Career Switchers",
     level: "All Levels",
     shortDescription:
@@ -1259,6 +1339,10 @@ export const COURSES: CourseItem[] = [
     popular: true,
     featured: true,
     duration: "2 - 3 Months",
+    durationOptions: ["2 Months Core Workflows","3 Months Enterprise AI Agents"],
+    startingFee: "From ₹5,000/-",
+    numericPrice: 5000,
+    trackGroup: "1-2 Months Fast-Track",
     eligibility: "Any Graduate, IT Professional, Operations Lead, Developer",
     level: "Beginner to Advanced",
     shortDescription:
@@ -1316,6 +1400,10 @@ export const COURSES: CourseItem[] = [
     popular: false,
     featured: false,
     duration: "1 - 2 Months",
+    durationOptions: ["1 Month Fast-Track","2 Months Complete Office & Career AI"],
+    startingFee: "From ₹5,000/-",
+    numericPrice: 5000,
+    trackGroup: "1-2 Months Fast-Track",
     eligibility: "Students, Job Seekers, Working Professionals, Freelancers",
     level: "All Levels",
     shortDescription:
@@ -1365,6 +1453,71 @@ export const COURSES: CourseItem[] = [
   },
 ]
 
+// Dedicated Hyper-Local Bhiwandi SEO Landing Pages mapped to core tracks
+export const BHIWANDI_SEO_SLUGS: Record<string, { sourceId: string; title: string; subtitle: string; localFaqQuestion: string; localFaqAnswer: string }> = {
+  "digital-marketing-with-ai-bhiwandi": {
+    sourceId: "digital-marketing-ai",
+    title: "Digital Marketing with AI",
+    subtitle: "SEO, Meta/Google Ads, AEO/GEO & WhatsApp Lead Funnels in Bhiwandi",
+    localFaqQuestion: "Why learn Digital Marketing with AI in Bhiwandi instead of commuting to Mumbai?",
+    localFaqAnswer: "At our Gauripada (421305) AC lab, you practice live Meta/Google Ads, Local SEO, AEO/GEO, and WhatsApp automation on real Bhiwandi business campaigns starting from ₹5,000/- with 100% job assistance*.",
+  },
+  "ai-courses-bhiwandi": {
+    sourceId: "chatgpt-for-professionals",
+    title: "AI Courses & Automation",
+    subtitle: "ChatGPT, Google Gemini, Google Flow, Antigravity & n8n in Bhiwandi",
+    localFaqQuestion: "What AI courses are covered in 1 to 3-month batches in Bhiwandi?",
+    localFaqAnswer: "Our AI track covers ChatGPT prompt engineering, Google Gemini Workspace AI, Google Flow AI video, Antigravity AI coding, and n8n workflow automation with fees starting from ₹5,000/-.",
+  },
+  "software-development-bhiwandi": {
+    sourceId: "java-developer",
+    title: "Software Development",
+    subtitle: "Java, Python, MERN Stack & Real-World Engineering in Bhiwandi",
+    localFaqQuestion: "Can 12th pass or BSc/BCom/Engineering students join Software Development classes in Bhiwandi?",
+    localFaqAnswer: "Yes! Our Gauripada campus trains IT and non-IT students from basics to live GitHub deployments with 1-on-1 mock interviews and 100% job assistance*.",
+  },
+  "python-classes-bhiwandi": {
+    sourceId: "python-developer",
+    title: "Python Classes",
+    subtitle: "Practical Python, Django, FastAPI & Automation Training in Bhiwandi",
+    localFaqQuestion: "Are Python classes available in 2-month and 3-month fast-track batches in Bhiwandi?",
+    localFaqAnswer: "Yes. Core Python starts in flexible 2-month modules from ₹5,000/-, while the complete job-ready Django, FastAPI & Automation track takes 3–5 months with offline lab practice.",
+  },
+  "java-classes-bhiwandi": {
+    sourceId: "java-developer",
+    title: "Java Classes",
+    subtitle: "Core Java, Spring Boot, Hibernate & Microservices Classes in Bhiwandi",
+    localFaqQuestion: "How do Java classes in Gauripada Bhiwandi prepare me for IT interviews?",
+    localFaqAnswer: "You build live Spring Boot REST APIs and microservices in AC computer labs, get an ATS-ready resume, and attend 1-on-1 mock interviews with working software engineers.",
+  },
+  "full-stack-development-bhiwandi": {
+    sourceId: "mern-stack",
+    title: "Full Stack Development (MERN)",
+    subtitle: "MongoDB, Express.js, React.js & Node.js Bootcamp in Bhiwandi",
+    localFaqQuestion: "How easy is it to reach SmartEdge Academy from Dhamankar Naka (421302), Mankoli & Anjurphata?",
+    localFaqAnswer: "Our Laxmi Ajit Complex campus on Mubeen Master Rd, Gauripada (421305) is 5–15 minutes by shared auto from Dhamankar Naka, Mankoli, Anjurphata, Narpoli, Chavindra & Vanjarpatti.",
+  },
+  "data-analytics-power-bi-bhiwandi": {
+    sourceId: "data-analyst",
+    title: "Data Analytics & Power BI",
+    subtitle: "Advanced Excel, SQL, Power BI Dashboards & Python in Bhiwandi",
+    localFaqQuestion: "Is Data Analytics & Power BI good for BCom graduates and logistics professionals in Bhiwandi?",
+    localFaqAnswer: "Yes! BCom, BAF, and non-IT students excel in Data Analytics because it focuses on Excel, SQL, and Power BI dashboards—especially in high demand across Bhiwandi logistics hubs.",
+  },
+  "cloud-devops-bhiwandi": {
+    sourceId: "cloud-devops",
+    title: "Cloud & DevOps",
+    subtitle: "AWS, Linux, Docker, Kubernetes & CI/CD Pipelines in Bhiwandi",
+    localFaqQuestion: "Does SmartEdge Academy offer hands-on AWS & Docker labs in Bhiwandi?",
+    localFaqAnswer: "Yes, students practice live Linux administration, AWS cloud setups, Docker containers, and CI/CD deployments in our Gauripada computer labs with career guidance and placement support*.",
+  },
+}
+
+export const SEO_COURSE_SLUGS: string[] = [
+  ...COURSES.map((c) => c.slug),
+  ...Object.keys(BHIWANDI_SEO_SLUGS),
+]
+
 export const popularCourses = COURSES.map((c) => ({
   ...c,
   name: c.title,
@@ -1374,6 +1527,26 @@ export const popularCourses = COURSES.map((c) => ({
 }))
 
 export function getCourseBySlug(slug: string): CourseItem | undefined {
-  return COURSES.find((c) => c.slug === slug || c.id === slug)
-}
+  const direct = COURSES.find((c) => c.slug === slug || c.id === slug)
+  if (direct) return direct
 
+  const alias = BHIWANDI_SEO_SLUGS[slug]
+  if (!alias) return undefined
+
+  const base = COURSES.find((c) => c.id === alias.sourceId)
+  if (!base) return undefined
+
+  return {
+    ...base,
+    slug,
+    title: alias.title,
+    subtitle: alias.subtitle,
+    faqs: [
+      {
+        question: alias.localFaqQuestion,
+        answer: alias.localFaqAnswer,
+      },
+      ...base.faqs,
+    ],
+  }
+}

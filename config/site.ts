@@ -37,11 +37,31 @@ export const siteConfig = {
     googleMapsEmbedUrl:
       "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3765.8647898511746!2d73.05389!3d19.28827!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7bd05697a5555%3A0x7d6a5c179c55bdf7!2sLaxmi%20Ajit%20Complex%2C%20Mubeen%20Master%20Rd%2C%20Gauripada%2C%20Bhiwandi%2C%20Maharashtra%20421305!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin",
     googleMapsDirectionsUrl:
-      "https://maps.google.com/?q=1st+Floor,+Laxmi+Ajit+Complex,+Mubeen+Master+Rd,+near+Shiv+Mandir,+opp.+Curewell+Pharmacy,+Gauripada,+Bhiwandi,+Maharashtra+421305",
+      "https://maps.google.com/?cid=14699669681163004172",
     mapShareUrl:
-      "https://maps.google.com/?q=1st+Floor,+Laxmi+Ajit+Complex,+Mubeen+Master+Rd,+near+Shiv+Mandir,+opp.+Curewell+Pharmacy,+Gauripada,+Bhiwandi,+Maharashtra+421305",
+      "https://maps.google.com/?cid=14699669681163004172",
+    googleMapsCidUrl:
+      "https://maps.google.com/?cid=14699669681163004172",
     website: "https://academy.smartedgegroup.in",
   },
+  pricing: {
+    startingFee: "From ₹5,000/-",
+    priceRange: "₹5,000 - ₹35,000",
+    fastTrackDurations: "1, 2 & 3-Month Fast-Track & Career Programs",
+  },
+  areaServed: [
+    "Bhiwandi",
+    "421305",
+    "421302",
+    "Gauripada",
+    "Dhamankar Naka",
+    "Mankoli",
+    "Anjurphata",
+    "Narpoli",
+    "Chavindra",
+    "Vanjarpatti",
+    "Thane",
+  ],
   links: {
     whatsapp:
       "https://wa.me/919820624436?text=Hello%20SmartEdge%20Academy%2C%20I%20would%20like%20to%20enquire%20about%20your%20courses%20and%20book%20a%20Free%20Career%20Counselling%20session.",

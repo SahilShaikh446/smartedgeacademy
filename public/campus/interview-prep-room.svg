@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" rx="24" fill="#031B43"/>
+  <rect x="60" y="50" width="680" height="330" rx="20" fill="#0B224D" stroke="#087BDF" stroke-width="2"/>
+  <rect x="95" y="85" width="290" height="260" rx="16" fill="#062B67" stroke="#00D5F5" stroke-opacity="0.4"/>
+  <text x="240" y="130" fill="#FFD928" font-family="system-ui, sans-serif" font-size="14" font-weight="900" text-anchor="middle">1-ON-1 MOCK INTERVIEWS</text>
+  <rect x="125" y="155" width="230" height="36" rx="10" fill="#031B43"/>
+  <text x="240" y="178" fill="#E0F2FE" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle">✓ Technical Coding &amp; OOP Rounds</text>
+  <rect x="125" y="205" width="230" height="36" rx="10" fill="#031B43"/>
+  <text x="240" y="228" fill="#E0F2FE" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle">✓ ATS Resume &amp; GitHub Audit</text>
+  <rect x="125" y="255" width="230" height="36" rx="10" fill="#031B43"/>
+  <text x="240" y="278" fill="#E0F2FE" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle">✓ HR &amp; Confidence Grooming</text>
+  <!-- Right Card -->
+  <rect x="415" y="85" width="290" height="260" rx="16" fill="#087BDF" fill-opacity="0.18" stroke="#FFD928" stroke-opacity="0.6"/>
+  <text x="560" y="130" fill="#00D5F5" font-family="system-ui, sans-serif" font-size="14" font-weight="900" text-anchor="middle">GAURIPADA CAMPUS LANDMARK</text>
+  <text x="560" y="175" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15" font-weight="800" text-anchor="middle">1st Floor, Laxmi Ajit Complex</text>
+  <text x="560" y="202" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="13" text-anchor="middle">Mubeen Master Rd, near Shiv Mandir</text>
+  <text x="560" y="226" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="13" text-anchor="middle">opp. Curewell Pharmacy, Gauripada</text>
+  <text x="560" y="252" fill="#FFD928" font-family="system-ui, sans-serif" font-size="14" font-weight="800" text-anchor="middle">Bhiwandi, Maharashtra 421305</text>
+  <rect x="455" y="280" width="210" height="38" rx="19" fill="#FFD928"/>
+  <text x="560" y="304" fill="#031B43" font-family="system-ui, sans-serif" font-size="13" font-weight="900" text-anchor="middle">Mon–Sat: 09:00 AM – 07:00 PM</text>
+  <text x="400" y="440" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="14" font-weight="700" text-anchor="middle">SmartEdge Academy Career Guidance &amp; Placement Cell • +91 98206 24436</text>
+</svg>

@@ -25,9 +25,9 @@ import { ShimmerButton } from "@/registry/magicui/shimmer-button"
 import { CoursesDirectoryClient } from "./courses-client"
 
 export const metadata: Metadata = constructMetadata({
-  title: "All IT & AI Courses in Bhiwandi | SmartEdge Academy",
+  title: "All IT & AI Courses in Bhiwandi | Fees From ₹5,000/- | SmartEdge Academy",
   description:
-    "Browse 21+ job-oriented software, data, and AI courses in Bhiwandi. Java, Python, Data Science, Data Analyst, Power BI, MERN Stack, React, Cloud & DevOps, ChatGPT, Antigravity, and n8n with 100% Job Assistance.",
+    "Browse 21+ job-oriented software, data, digital marketing, and AI courses in Bhiwandi starting from ₹5,000/-. Flexible 1, 2 & 3-month fast-track and career programs with AC lab training and 100% Job Assistance*.",
   canonicalUrl: "/courses",
   keywords: [
     ...siteConfig.keywords,
@@ -50,7 +50,7 @@ export default function CoursesPage() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl text-center">
           <div className="inline-flex items-center gap-2 rounded-full border border-sky-600/30 bg-sky-100/70 dark:bg-sky-950 px-4 py-1.5 text-xs font-bold text-[#087BDF] dark:text-cyan-300 mb-4">
             <GraduationCap className="size-4 text-[#FFD928]" />
-            <span>21+ In-Demand Programs • Classroom &amp; Lab Practical Training</span>
+            <span>Courses Starting ₹5,000/- • 1, 2 &amp; 3-Month Fast-Track &amp; Career Tracks</span>
           </div>
 
           <h1 className="text-3xl sm:text-5xl md:text-6xl font-black text-[#062B67] dark:text-white tracking-tight leading-[1.15]">

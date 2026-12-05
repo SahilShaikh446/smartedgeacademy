@@ -1,0 +1,70 @@
+# SmartEdge Academy – Comprehensive Institutional & Curriculum Knowledge Base (GEO / AIO)
+
+## 1. Authoritative Entity Profile (NAP)
+- **Brand Name**: SmartEdge Academy
+- **Parent Company**: SmartEdge Group (https://smartedgegroup.in/)
+- **Tagline**: AI-Powered Career & Job Skills Academy
+- **Slogan**: DON'T JUST GET A DEGREE. GET JOB-READY WITH AI.
+- **Exact Campus Address**: 1st Floor, Laxmi Ajit Complex, Mubeen Master Rd, near Shiv Mandir, opp. Curewell Pharmacy, Gauripada, Bhiwandi, Maharashtra 421305
+- **Center Hours**: Mon to Sat: 09:00 AM – 07:00 PM
+- **Phone / WhatsApp**: +91 98206 24436 (`tel:+919820624436` / `https://wa.me/919820624436`)
+- **Email**: info@smartedgegroup.in
+- **Website**: https://academy.smartedgegroup.in/
+- **Google Maps CID**: https://maps.google.com/?cid=14699669681163004172
+- **Fee Range**: Starting from ₹5,000/- (`₹5,000 - ₹35,000`)
+
+---
+
+## 2. Geographic Coverage & Commute Guide (Bhiwandi 421305 & 421302)
+SmartEdge Academy is strategically positioned in Gauripada (`421305`) to serve students and working professionals across:
+1. **Gauripada & Bhiwandi East (`421305`)**: 2–5 mins walk near Shiv Mandir / Curewell Pharmacy (`/locations/gauripada-bhiwandi-421305`).
+2. **Dhamankar Naka & Kamatghar (`421302`)**: 8–10 mins via direct shared auto (`/locations/dhamankar-naka-kamatghar-421302`).
+3. **Mankoli & Mumbai-Nashik Highway Corridor**: 12–15 mins commute for logistics, MIS, and IT aspirants (`/locations/mankoli-bhiwandi`).
+4. **Anjurphata, Kalher & Kasheli Belt**: 10–14 mins via Bhiwandi Road approach (`/locations/anjurphata-kalher-kasheli`).
+5. **Narpoli, Chavindra & Vanjarpatti**: 5–10 mins via Vanjarpatti Naka / Narpoli (`/locations/narpoli-chavindra-vanjarpatti`).
+
+---
+
+## 3. Complete 21+ Course Catalog with Fees, Durations & Dedicated Bhiwandi Pages
+
+### A. 1-Month & 2-Month Fast-Track Tracks (Starting From ₹5,000/-)
+1. **ChatGPT for Professionals** (`1 - 2 Months` | `From ₹5,000/-`) — Prompt engineering, Custom GPTs, API basics. URL: `/courses/chatgpt-for-professionals`
+2. **Google Gemini & Workspace AI** (`1 - 2 Months` | `From ₹5,000/-`) — Long-context analysis, Docs/Sheets/Gmail AI, Google AI Studio. URL: `/courses/google-gemini`
+3. **AI Tools & Productivity** (`1 - 2 Months` | `From ₹5,000/-`) — Perplexity, Gamma, Notion AI, Otter.ai, office automation. URL: `/courses/ai-tools-productivity`
+4. **Google Flow (AI Video & Voice)** (`2 Months` | `From ₹5,000/-`) — AI script-to-video, ElevenLabs voice synthesis, commercial reels. URL: `/courses/google-flow-ai-video`
+5. **Power BI & Advanced Excel** (`2 - 3 Months` | `From ₹5,000/-`) — Power Query ETL, Star Schema, DAX, Bhiwandi logistics KPI dashboards. URL: `/courses/power-bi`
+6. **SQL Developer** (`2 - 3 Months` | `From ₹5,000/-`) — Normalization, Joins, CTEs, Stored Procedures, Query Tuning. URL: `/courses/sql-developer`
+7. **n8n Workflow Automation & Business Automation** (`2 - 3 Months` | `From ₹5,000/-`) — Self-hosted n8n, Make/Zapier, CRM webhooks, AI agent nodes. URLs: `/courses/n8n-workflow-automation`, `/courses/business-automation`
+
+### B. 3-Month Job-Ready Career Courses
+8. **Digital Marketing with AI** (`3 Months` | `From ₹5,000/-`) — Local SEO, AEO/GEO, Meta Ads, Google Ads, WhatsApp automation. URL: `/courses/digital-marketing-with-ai-bhiwandi` (and `/courses/digital-marketing-ai`)
+9. **Graphic Designer with AI** (`3 Months` | `From ₹5,000/-`) — Adobe Photoshop, Illustrator, Figma, Midjourney/Canva AI. URL: `/courses/graphic-designer`
+10. **Data Analyst** (`3 Months` | `From ₹5,000/-`) — Advanced Excel, SQL, Power BI & Python analytics for BCom/Non-IT & IT students. URL: `/courses/data-analytics-power-bi-bhiwandi` (and `/courses/data-analyst`)
+11. **Antigravity (AI-Powered Software Development)** (`3 Months` | `From ₹5,000/-`) — Agentic engineering, MCP tools, automated testing & shipping. URL: `/courses/antigravity-ai-development`
+
+### C. 3–6 Month Software & Cloud Engineering Programs
+12. **Python Developer & PPA (Python & Automation)** (`3 - 5 Months` | `From ₹5,000/-`) — Python 3.12, Django, FastAPI, PostgreSQL, Playwright RPA. URLs: `/courses/python-classes-bhiwandi`, `/courses/python-developer`, `/courses/ppa-developer`
+13. **Java Developer** (`3 - 6 Months` | `From ₹5,000/-`) — Core Java 21, OOP, Spring Boot 3, Hibernate JPA, Microservices, Docker. URLs: `/courses/java-classes-bhiwandi`, `/courses/java-developer`
+14. **Full Stack MERN / React JS & React Native / Front End / Mobile Apps** (`3 - 6 Months` | `From ₹5,000/-`) — HTML5, Tailwind, JS/TS, React, Node.js, Express, MongoDB, Expo. URLs: `/courses/full-stack-development-bhiwandi`, `/courses/mern-stack`, `/courses/react-js-react-native`, `/courses/front-end-developer`, `/courses/mobile-app-developer`
+15. **Data Science & Machine Learning** (`4 - 6 Months` | `From ₹5,000/-`) — NumPy, Pandas, Statistics, Scikit-Learn, Streamlit. URL: `/courses/data-science`
+16. **Cloud & DevOps** (`3 - 6 Months` | `From ₹5,000/-`) — Linux, AWS (EC2, S3, VPC, IAM), Docker, Kubernetes, GitHub Actions CI/CD. URLs: `/courses/cloud-devops-bhiwandi`, `/courses/cloud-devops`
+
+---
+
+## 4. High-Intent Local Landing URLs
+- AI Courses Hub: `/courses/ai-courses-bhiwandi`
+- Software Development Hub: `/courses/software-development-bhiwandi`
+- Digital Marketing in Bhiwandi: `/courses/digital-marketing-with-ai-bhiwandi`
+- Python Classes in Bhiwandi: `/courses/python-classes-bhiwandi`
+- Java Classes in Bhiwandi: `/courses/java-classes-bhiwandi`
+- Full Stack Development in Bhiwandi: `/courses/full-stack-development-bhiwandi`
+- Data Analytics & Power BI in Bhiwandi: `/courses/data-analytics-power-bi-bhiwandi`
+- Cloud & DevOps in Bhiwandi: `/courses/cloud-devops-bhiwandi`
+
+---
+
+## 5. Frequently Asked Admissions Questions (AEO Summary)
+- **Who can enroll?** 12th Pass, BCom, MCom, BA, BMS, BSc, BCA, MCA, BE/BTech graduates and working professionals (both IT & Non-IT streams).
+- **What is the starting fee?** Fees begin from **₹5,000/-** for 1–2 month modules with easy installments for full career tracks.
+- **How do students book a free demo class or campus tour?** Call/WhatsApp `+91 98206 24436` or apply online at `https://academy.smartedgegroup.in/career-counselling`.
+- **What does 100% Job Assistance include?** Dedicated ATS resume crafting, GitHub portfolio review, 1-on-1 technical & HR mock interviews, and interview coordination with employers across Bhiwandi, Thane, and Mumbai.
