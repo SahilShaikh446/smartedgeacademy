@@ -12,7 +12,7 @@ export function StructuredData() {
         name: siteConfig.name,
         legalName: siteConfig.legalName,
         url: siteConfig.url,
-        logo: `${siteConfig.url}/icon.svg`,
+        logo: `${siteConfig.url}/android-chrome-512x512.png`,
         image: `${siteConfig.url}/smartedge-admission-flex.jpg`,
         slogan: siteConfig.slogan,
         description: siteConfig.description,
