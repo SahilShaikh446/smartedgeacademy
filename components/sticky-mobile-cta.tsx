@@ -1,12 +1,25 @@
 "use client"
 
-import React from "react"
+import React, { useEffect, useState } from "react"
 import Link from "next/link"
 import { Phone, MessageCircle, Sparkles } from "lucide-react"
 
 import { siteConfig } from "@/config/site"
 
 export function StickyMobileCTA() {
+  const [visible, setVisible] = useState(false)
+
+  useEffect(() => {
+    const onScroll = () => {
+      setVisible(window.scrollY > 240)
+    }
+    onScroll()
+    window.addEventListener("scroll", onScroll, { passive: true })
+    return () => window.removeEventListener("scroll", onScroll)
+  }, [])
+
+  if (!visible) return null
+
   return (
     <div className="fixed bottom-0 left-0 right-0 z-40 block md:hidden border-t border-border bg-background/95 backdrop-blur-md px-3 py-2 shadow-lg">
       <div className="grid grid-cols-3 gap-2">

@@ -1453,69 +1453,242 @@ export const COURSES: CourseItem[] = [
   },
 ]
 
-// Dedicated Hyper-Local Bhiwandi SEO Landing Pages mapped to core tracks
-export const BHIWANDI_SEO_SLUGS: Record<string, { sourceId: string; title: string; subtitle: string; localFaqQuestion: string; localFaqAnswer: string }> = {
-  "digital-marketing-with-ai-bhiwandi": {
-    sourceId: "digital-marketing-ai",
-    title: "Digital Marketing with AI",
-    subtitle: "SEO, Meta/Google Ads, AEO/GEO & WhatsApp Lead Funnels in Bhiwandi",
-    localFaqQuestion: "Why learn Digital Marketing with AI in Bhiwandi instead of commuting to Mumbai?",
-    localFaqAnswer: "At our Gauripada (421305) AC lab, you practice live Meta/Google Ads, Local SEO, AEO/GEO, and WhatsApp automation on real Bhiwandi business campaigns starting from ₹5,000/- with 100% job assistance*.",
+export const COURSE_SEO_META: Record<
+  string,
+  { title: string; description: string }
+> = {
+  "java-developer": {
+    title: "Java Developer Course in Bhiwandi | SmartEdge Academy",
+    description:
+      "Learn Core Java, OOP, Spring Boot, Hibernate & REST APIs with live enterprise projects in 3–6 month Bhiwandi batches. Fees from ₹5,000.",
+  },
+  "python-developer": {
+    title: "Python Developer Course in Bhiwandi | SmartEdge Academy",
+    description:
+      "Master Python, Django, FastAPI, SQL databases & testing in 3–5 month offline lab batches in Gauripada, Bhiwandi. Fees from ₹5,000.",
+  },
+  "data-science": {
+    title: "Data Science Course in Bhiwandi | SmartEdge Academy",
+    description:
+      "Build machine learning models with Python, Pandas & Scikit-Learn in 4–6 month offline lab batches in Bhiwandi. Fees starting from ₹5,000.",
+  },
+  "data-analyst": {
+    title: "Data Analyst Course in Bhiwandi | SmartEdge Academy",
+    description:
+      "Train in Advanced Excel, SQL, Power BI dashboards & Python basics in 3-month Bhiwandi batches for IT & BCom graduates. Fees from ₹5,000.",
+  },
+  "power-bi": {
+    title: "Power BI Course in Bhiwandi | SmartEdge Academy",
+    description:
+      "Build interactive BI dashboards with Power Query, data modeling & DAX in 2–3 month offline Bhiwandi batches starting from ₹5,000.",
+  },
+  "sql-developer": {
+    title: "SQL Developer Course in Bhiwandi | SmartEdge",
+    description:
+      "Master relational databases, complex SQL joins, CTEs, stored procedures & tuning in 2–3 month Bhiwandi batches starting from ₹5,000.",
+  },
+  "front-end-developer": {
+    title: "Front End Developer Course Bhiwandi | SmartEdge",
+    description:
+      "Learn HTML, CSS, modern JavaScript, Tailwind CSS & React in 3–4 month offline Bhiwandi lab batches starting from ₹5,000 with projects.",
+  },
+  "mern-stack": {
+    title: "MERN Full Stack Course in Bhiwandi | SmartEdge Academy",
+    description:
+      "Build full-stack web apps with MongoDB, Express, React & Node.js in 4–6 month Bhiwandi lab batches starting from ₹5,000 with job assistance.",
+  },
+  "react-js-react-native": {
+    title: "React JS & React Native Course Bhiwandi | SmartEdge",
+    description:
+      "Build modern web apps with React JS and mobile apps with React Native in 3–5 month Bhiwandi lab batches starting from ₹5,000.",
+  },
+  "mobile-app-developer": {
+    title: "Mobile App Developer Course Bhiwandi | SmartEdge",
+    description:
+      "Build iOS & Android apps with React Native in 3–5 month offline AC lab batches in Gauripada, Bhiwandi starting from ₹5,000.",
+  },
+  "cloud-devops": {
+    title: "Cloud & DevOps Course in Bhiwandi | SmartEdge Academy",
+    description:
+      "Learn AWS, Linux, Docker, Kubernetes & CI/CD pipelines in 3–6 month offline lab batches in Gauripada, Bhiwandi. Fees from ₹5,000 with job assistance.",
+  },
+  "digital-marketing-ai": {
+    title: "Digital Marketing with AI Course Bhiwandi | SmartEdge",
+    description:
+      "Master SEO, Google Ads, Meta Ads, WhatsApp automation & AI content workflows in 3-month Bhiwandi lab batches starting ₹5,000 with job assistance.",
+  },
+  "graphic-designer": {
+    title: "Graphic Design Course in Bhiwandi | SmartEdge",
+    description:
+      "Learn branding, social creatives, print design & AI workflows in 3-month offline Bhiwandi lab batches starting from ₹5,000.",
+  },
+  "ppa-developer": {
+    title: "PPA Python & Automation Course Bhiwandi | SmartEdge",
+    description:
+      "Combine Python coding, RPA & API automation pipelines in 3–4 month offline lab batches in Gauripada, Bhiwandi starting from ₹5,000.",
+  },
+  "business-automation": {
+    title: "Business Automation Course Bhiwandi | SmartEdge",
+    description:
+      "Automate CRM workflows, WhatsApp leads, invoicing & operations in 2–3 month Bhiwandi offline lab batches starting from ₹5,000.",
+  },
+  "n8n-workflow-automation": {
+    title: "n8n Workflow Automation Course Bhiwandi | SmartEdge",
+    description:
+      "Build automated workflows, API webhooks & AI agent pipelines with n8n in 2–3 month Bhiwandi offline lab batches starting from ₹5,000.",
+  },
+  "chatgpt-for-professionals": {
+    title: "ChatGPT Course for Professionals Bhiwandi | SmartEdge",
+    description:
+      "Master prompt engineering, custom GPTs, document workflows & AI productivity in 1–2 month Bhiwandi lab batches starting from ₹5,000.",
+  },
+  "google-gemini": {
+    title: "Google Gemini AI Course in Bhiwandi | SmartEdge",
+    description:
+      "Master Google Gemini long-context analysis & Workspace automation in 1–2 month offline Bhiwandi lab batches starting from ₹5,000.",
+  },
+  "google-flow-ai-video": {
+    title: "Google Flow AI Video Course Bhiwandi | SmartEdge",
+    description:
+      "Create commercial AI videos, scripts & voiceovers in 2-month offline lab batches in Gauripada, Bhiwandi starting from ₹5,000.",
+  },
+  "antigravity-ai-development": {
+    title: "Antigravity AI Coding Course Bhiwandi | SmartEdge",
+    description:
+      "Build full-stack apps faster with Google Antigravity & AI coding agents in 3-month offline Bhiwandi batches starting from ₹5,000.",
+  },
+  "ai-tools-productivity": {
+    title: "AI Tools & Productivity Course Bhiwandi | SmartEdge",
+    description:
+      "Master 25+ AI tools for slides, research, Excel, writing & daily office work in 1–2 month Bhiwandi lab batches starting from ₹5,000.",
   },
   "ai-courses-bhiwandi": {
-    sourceId: "chatgpt-for-professionals",
-    title: "AI Courses & Automation",
-    subtitle: "ChatGPT, Google Gemini, Google Flow, Antigravity & n8n in Bhiwandi",
-    localFaqQuestion: "What AI courses are covered in 1 to 3-month batches in Bhiwandi?",
-    localFaqAnswer: "Our AI track covers ChatGPT prompt engineering, Google Gemini Workspace AI, Google Flow AI video, Antigravity AI coding, and n8n workflow automation with fees starting from ₹5,000/-.",
+    title: "AI Courses & Automation in Bhiwandi | SmartEdge",
+    description:
+      "Learn ChatGPT, Gemini, n8n & AI automation in 1–3 month offline Bhiwandi lab batches starting from ₹5,000 with practical projects.",
   },
-  "software-development-bhiwandi": {
-    sourceId: "java-developer",
-    title: "Software Development",
-    subtitle: "Java, Python, MERN Stack & Real-World Engineering in Bhiwandi",
-    localFaqQuestion: "Can 12th pass or BSc/BCom/Engineering students join Software Development classes in Bhiwandi?",
-    localFaqAnswer: "Yes! Our Gauripada campus trains IT and non-IT students from basics to live GitHub deployments with 1-on-1 mock interviews and 100% job assistance*.",
+}
+
+// Unique AI Courses & Automation Hub landing page (consolidated from duplicate -bhiwandi slugs)
+export const AI_COURSES_HUB_COURSE: CourseItem = {
+  id: "ai-courses-bhiwandi",
+  slug: "ai-courses-bhiwandi",
+  title: "AI Courses & Automation Hub",
+  subtitle: "ChatGPT, Google Gemini, Google Flow, Antigravity & n8n in Bhiwandi",
+  category: "AI & Automation",
+  badge: "AI Hub",
+  popular: true,
+  featured: true,
+  duration: "1 - 3 Months",
+  durationOptions: ["1 Month Fast-Track", "2–3 Months AI Automation"],
+  startingFee: "From ₹5,000/-",
+  numericPrice: 5000,
+  trackGroup: "1-2 Months Fast-Track",
+  eligibility: "12th Pass, BCom, BSc, BA, BCA, Engineering & Working Professionals",
+  level: "All Levels",
+  shortDescription:
+    "Learn ChatGPT prompt systems, Google Gemini Workspace automation, Google Flow AI video, Antigravity coding, and n8n workflows in Gauripada, Bhiwandi.",
+  fullDescription:
+    "Designed specifically for Bhiwandi students, office staff, business owners, and aspiring engineers, the AI Courses & Automation Hub lets you start with fast-track 1-month tool mastery from ₹5,000/- or stack multiple AI modules across 2–3 months to build complete autonomous business systems and AI-powered applications in our Gauripada AC computer labs.",
+  skillsCovered: [
+    "ChatGPT Custom GPTs & Prompt Systems",
+    "Google Gemini & Workspace AI",
+    "n8n Multi-Step Workflow Automation",
+    "WhatsApp & CRM Webhook Bots",
+    "Google Flow AI Video & Voiceovers",
+    "Antigravity AI-Assisted Coding",
+    "Excel, Docs & Slides AI Copilots",
+    "API Keys, JSON & Webhooks",
+  ],
+  whatYouWillBuild: [
+    {
+      title: "Automated WhatsApp & CRM Lead Pipeline",
+      description:
+        "An end-to-end n8n + AI workflow capturing enquiries, replying in seconds, and logging leads to Google Sheets/CRM automatically.",
+    },
+    {
+      title: "AI Document & Reporting Assistant",
+      description:
+        "A repeatable workspace assistant that summarizes 100-page PDFs, drafts client proposals, and prepares executive metrics.",
+    },
+    {
+      title: "AI Marketing Video & Portfolio App",
+      description:
+        "A commercial campaign reel generated with Google Flow paired with a responsive landing page built via Antigravity.",
+    },
+  ],
+  curriculum: [
+    {
+      title: "Module 1: ChatGPT, Prompt Architecture & Office AI (Month 1)",
+      topics: [
+        "Structured prompting frameworks (ROLE, CONTEXT, FORMAT, VERIFY)",
+        "Building domain-specific Custom GPTs for HR, sales & analysis",
+        "AI tools for automated spreadsheets, decks & executive summaries",
+      ],
+    },
+    {
+      title: "Module 2: Google Gemini, Workspace AI & Visual Media (Month 2)",
+      topics: [
+        "Long-context PDF, policy & supplier contract analysis in Gemini",
+        "Google Docs, Sheets, Gmail & Meet automation loops",
+        "Commercial product reels & voiceovers using Google Flow AI",
+      ],
+    },
+    {
+      title: "Module 3: n8n Workflow Automation & AI Coding Agents (Month 3)",
+      topics: [
+        "Connecting WhatsApp Cloud API, Google Sheets & CRM webhooks in n8n",
+        "Building autonomous lead-triage & automated billing alerts",
+        "Rapid full-stack web prototyping with Antigravity AI coding workflows",
+      ],
+    },
+  ],
+  careerOpportunities: {
+    roles: [
+      "AI Productivity & Operations Specialist",
+      "n8n Workflow Automation Builder",
+      "AI-Enabled Digital Marketer",
+      "Junior AI Workflow Developer",
+      "Business Automation Consultant",
+    ],
+    avgSalary: "₹3.0 LPA – ₹7.5 LPA",
+    hiringIndustries: [
+      "Digital Agencies & Startups",
+      "Bhiwandi Logistics & E-Commerce",
+      "IT Services & SaaS",
+      "Corporate Operations & Back-Office",
+    ],
   },
-  "python-classes-bhiwandi": {
-    sourceId: "python-developer",
-    title: "Python Classes",
-    subtitle: "Practical Python, Django, FastAPI & Automation Training in Bhiwandi",
-    localFaqQuestion: "Are Python classes available in 2-month and 3-month fast-track batches in Bhiwandi?",
-    localFaqAnswer: "Yes. Core Python starts in flexible 2-month modules from ₹5,000/-, while the complete job-ready Django, FastAPI & Automation track takes 3–5 months with offline lab practice.",
-  },
-  "java-classes-bhiwandi": {
-    sourceId: "java-developer",
-    title: "Java Classes",
-    subtitle: "Core Java, Spring Boot, Hibernate & Microservices Classes in Bhiwandi",
-    localFaqQuestion: "How do Java classes in Gauripada Bhiwandi prepare me for IT interviews?",
-    localFaqAnswer: "You build live Spring Boot REST APIs and microservices in AC computer labs, get an ATS-ready resume, and attend 1-on-1 mock interviews with working software engineers.",
-  },
-  "full-stack-development-bhiwandi": {
-    sourceId: "mern-stack",
-    title: "Full Stack Development (MERN)",
-    subtitle: "MongoDB, Express.js, React.js & Node.js Bootcamp in Bhiwandi",
-    localFaqQuestion: "How easy is it to reach SmartEdge Academy from Dhamankar Naka (421302), Mankoli & Anjurphata?",
-    localFaqAnswer: "Our Laxmi Ajit Complex campus on Mubeen Master Rd, Gauripada (421305) is 5–15 minutes by shared auto from Dhamankar Naka, Mankoli, Anjurphata, Narpoli, Chavindra & Vanjarpatti.",
-  },
-  "data-analytics-power-bi-bhiwandi": {
-    sourceId: "data-analyst",
-    title: "Data Analytics & Power BI",
-    subtitle: "Advanced Excel, SQL, Power BI Dashboards & Python in Bhiwandi",
-    localFaqQuestion: "Is Data Analytics & Power BI good for BCom graduates and logistics professionals in Bhiwandi?",
-    localFaqAnswer: "Yes! BCom, BAF, and non-IT students excel in Data Analytics because it focuses on Excel, SQL, and Power BI dashboards—especially in high demand across Bhiwandi logistics hubs.",
-  },
-  "cloud-devops-bhiwandi": {
-    sourceId: "cloud-devops",
-    title: "Cloud & DevOps",
-    subtitle: "AWS, Linux, Docker, Kubernetes & CI/CD Pipelines in Bhiwandi",
-    localFaqQuestion: "Does SmartEdge Academy offer hands-on AWS & Docker labs in Bhiwandi?",
-    localFaqAnswer: "Yes, students practice live Linux administration, AWS cloud setups, Docker containers, and CI/CD deployments in our Gauripada computer labs with career guidance and placement support*.",
-  },
+  faqs: [
+    {
+      question: "What AI courses are covered in 1 to 3-month batches in Bhiwandi?",
+      answer:
+        "Our AI track covers ChatGPT prompt engineering, Google Gemini Workspace AI, Google Flow AI video, Antigravity AI coding, and n8n workflow automation with modular fees starting from ₹5,000/-.",
+    },
+    {
+      question: "Do non-IT or BCom students need coding experience for AI tools & automation?",
+      answer:
+        "No prior coding background is required for our 1–2 month ChatGPT, Gemini, AI Tools, and n8n automation modules. Everything is taught step by step on live AC lab computers in Gauripada.",
+    },
+    {
+      question: "Can I combine individual 1-month modules into a 3-month career track?",
+      answer:
+        "Yes! Students can join a single 1-month module starting from ₹5,000/- or combine ChatGPT, Gemini, n8n, and Antigravity into a comprehensive 3-month practical portfolio track with job assistance*.",
+    },
+  ],
+  toolsAndTech: [
+    "ChatGPT",
+    "Google Gemini",
+    "Google Flow",
+    "Antigravity",
+    "n8n",
+    "Workspace AI",
+  ],
 }
 
 export const SEO_COURSE_SLUGS: string[] = [
   ...COURSES.map((c) => c.slug),
-  ...Object.keys(BHIWANDI_SEO_SLUGS),
+  AI_COURSES_HUB_COURSE.slug,
 ]
 
 export const popularCourses = COURSES.map((c) => ({
@@ -1527,26 +1700,8 @@ export const popularCourses = COURSES.map((c) => ({
 }))
 
 export function getCourseBySlug(slug: string): CourseItem | undefined {
-  const direct = COURSES.find((c) => c.slug === slug || c.id === slug)
-  if (direct) return direct
-
-  const alias = BHIWANDI_SEO_SLUGS[slug]
-  if (!alias) return undefined
-
-  const base = COURSES.find((c) => c.id === alias.sourceId)
-  if (!base) return undefined
-
-  return {
-    ...base,
-    slug,
-    title: alias.title,
-    subtitle: alias.subtitle,
-    faqs: [
-      {
-        question: alias.localFaqQuestion,
-        answer: alias.localFaqAnswer,
-      },
-      ...base.faqs,
-    ],
+  if (slug === AI_COURSES_HUB_COURSE.slug) {
+    return AI_COURSES_HUB_COURSE
   }
+  return COURSES.find((c) => c.slug === slug || c.id === slug)
 }

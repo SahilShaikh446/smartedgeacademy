@@ -23,9 +23,9 @@ import { ShimmerButton } from "@/registry/magicui/shimmer-button"
 import { BorderBeam } from "@/registry/magicui/border-beam"
 
 export const metadata: Metadata = constructMetadata({
-  title: "Projects & Practical Training | SmartEdge Academy Bhiwandi",
+  title: "Live Projects & Practical Labs | SmartEdge Academy",
   description:
-    "Don't just learn technology. Build with it. Explore SmartEdge Academy's practical project tracks in Full Stack Web Apps, BI Dashboards, AI Agents, and Workflow Automations.",
+    "Build portfolio-ready full-stack web apps, Power BI dashboards, AI agents & n8n automations in our Gauripada, Bhiwandi AC labs.",
   canonicalUrl: "/practical-training",
 })
 
@@ -115,8 +115,9 @@ export default function PracticalTrainingPage() {
           </p>
 
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
-            <Link href="/courses">
+            <Link href="/courses" className="inline-flex">
               <ShimmerButton
+                as="span"
                 shimmerColor="#FFD928"
                 background="linear-gradient(135deg, #062B67 0%, #087BDF 100%)"
                 className="px-8 py-3.5 text-sm font-bold text-white shadow-md"

@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
-import { notFound } from "next/navigation"
 import Link from "next/link"
+import Image from "next/image"
+import { notFound } from "next/navigation"
 import {
   MapPin,
   Clock,
@@ -19,6 +20,7 @@ import {
 import { siteConfig } from "@/config/site"
 import { LOCAL_AREAS, getLocationBySlug } from "@/config/locations"
 import { constructMetadata } from "@/lib/utils"
+import { FeeTransparencySection } from "@/components/sections/fee-transparency-section"
 import { ShimmerButton } from "@/registry/magicui/shimmer-button"
 
 interface LocationPageProps {
@@ -89,28 +91,11 @@ export default async function LocationAreaPage({ params }: LocationPageProps) {
     ],
   }
 
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: location.faqs.map((f) => ({
-      "@type": "Question",
-      name: f.question,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: f.answer,
-      },
-    })),
-  }
-
   return (
     <div className="bg-background text-foreground">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
 
       {/* Breadcrumb Bar */}
@@ -158,8 +143,9 @@ export default async function LocationAreaPage({ params }: LocationPageProps) {
             </p>
 
             <div className="mt-7 flex flex-wrap items-center gap-3.5">
-              <Link href="/career-counselling">
+              <Link href="/career-counselling" className="inline-flex">
                 <ShimmerButton
+                  as="span"
                   shimmerColor="#FFD928"
                   background="linear-gradient(135deg, #062B67 0%, #087BDF 100%)"
                   className="px-7 py-3.5 text-sm font-bold text-white shadow-md"
@@ -319,7 +305,68 @@ export default async function LocationAreaPage({ params }: LocationPageProps) {
             </div>
           </div>
         </div>
+
+        {/* Enriched Local Batch Flexibility, Career Relevance & Campus Lab Visuals */}
+        <div className="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div className="lg:col-span-6 rounded-3xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/40 p-6 sm:p-8 space-y-5">
+            <h2 className="text-xl font-black text-[#062B67] dark:text-white">
+              Flexible Batch Timings &amp; Career Focus for {location.shortLabel}
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              Learners commuting from {location.shortLabel} ({location.pinCode}) do not have to sacrifice college lectures or work shifts. Our Gauripada AC labs operate Monday to Saturday from 09:00 AM to 07:00 PM with structured Morning, Afternoon, Evening, and Saturday lab practice sessions—saving students 2+ hours of daily train fatigue to Thane or Mumbai.
+            </p>
+            <div className="grid grid-cols-2 gap-3 text-xs">
+              <div className="rounded-xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 p-3">
+                <div className="font-black text-[#062B67] dark:text-cyan-400">Morning &amp; Afternoon</div>
+                <div className="text-slate-500 mt-0.5">Ideal for degree college &amp; full-time job seekers</div>
+              </div>
+              <div className="rounded-xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 p-3">
+                <div className="font-black text-[#062B67] dark:text-cyan-400">Evening &amp; Saturday</div>
+                <div className="text-slate-500 mt-0.5">Built for working logistics, MIS &amp; office staff</div>
+              </div>
+            </div>
+            <ul className="space-y-2 text-xs text-slate-700 dark:text-slate-300">
+              <li className="flex items-start gap-2">
+                <CheckCircle2 className="size-4 text-emerald-600 shrink-0 mt-0.5" />
+                <span><strong>Local &amp; MMR Hiring Alignment:</strong> Train for logistics Power BI/MIS roles across Bhiwandi as well as software, cloud, and digital marketing careers in Thane &amp; Mumbai.</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle2 className="size-4 text-emerald-600 shrink-0 mt-0.5" />
+                <span><strong>100% Job Assistance*:</strong> Includes single-column ATS resume formatting, live GitHub portfolio projects, and 1-on-1 mock interviews before employer referrals.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div className="overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 shadow-xs">
+              <Image
+                src="/campus/ac-coding-lab.svg"
+                alt={`SmartEdge Academy air-conditioned coding lab in Gauripada serving ${location.shortLabel} students`}
+                width={480}
+                height={320}
+                className="w-full h-auto object-cover"
+              />
+              <div className="p-3 text-xs font-bold text-[#062B67] dark:text-slate-200">
+                AC Computer Coding Lab — Gauripada Campus
+              </div>
+            </div>
+            <div className="overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 shadow-xs">
+              <Image
+                src="/campus/ai-innovation-desk.svg"
+                alt={`Hands-on AI automation, Power BI and Digital Marketing training workstation near ${location.shortLabel}`}
+                width={480}
+                height={320}
+                className="w-full h-auto object-cover"
+              />
+              <div className="p-3 text-xs font-bold text-[#062B67] dark:text-slate-200">
+                AI Tools &amp; Analytics Practice Pods
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
+
+      <FeeTransparencySection />
     </div>
   )
 }

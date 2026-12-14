@@ -2,16 +2,14 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import { ShieldCheck, ArrowLeft } from "lucide-react"
 
-import { siteConfig } from "@/config/site"
+import { constructMetadata } from "@/lib/utils"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = constructMetadata({
   title: "Privacy Policy | SmartEdge Academy",
   description:
     "Privacy Policy for SmartEdge Academy. Learn how we handle student enquiry information, course enrollments, and communications securely.",
-  alternates: {
-    canonical: `${siteConfig.url}/privacy-policy`,
-  },
-}
+  canonicalUrl: "/privacy-policy",
+})
 
 export default function PrivacyPolicyPage() {
   return (

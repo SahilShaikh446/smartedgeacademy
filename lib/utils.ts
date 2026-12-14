@@ -92,9 +92,9 @@ export function absoluteUrl(path: string) {
 }
 
 export function constructMetadata({
-  title = "SmartEdge Academy | AI-Powered Career & Job Skills Academy in Bhiwandi",
-  description = "DON'T JUST GET A DEGREE. GET JOB-READY WITH AI. SmartEdge Academy in Bhiwandi provides practical IT & AI courses in Java, Python, Data Science, Power BI, React, Cloud DevOps, and 100% Job Assistance.",
-  image = absoluteUrl("/smartedge-admission-flex.jpg"),
+  title = "SmartEdge Academy Bhiwandi | IT, AI & Computer Courses",
+  description = "Offline IT, AI, Data Analytics, Digital Marketing & coding courses in Gauripada, Bhiwandi from ₹5,000. 1–6 month AC lab batches with job assistance.",
+  image = absoluteUrl("/og-image.jpg"),
   canonicalUrl,
   ...props
 }: {

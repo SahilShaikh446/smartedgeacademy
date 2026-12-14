@@ -12,64 +12,17 @@ import {
   Tag,
 } from "lucide-react"
 
-import { siteConfig } from "@/config/site"
+import { BLOG_ARTICLES } from "@/config/blog"
 import { constructMetadata } from "@/lib/utils"
 
 export const metadata: Metadata = constructMetadata({
-  title: "Career Resources & Tech Guides | SmartEdge Academy Bhiwandi",
+  title: "Tech Career Blog & Guides | SmartEdge Academy",
   description:
-    "Expert tech career guides, interview preparation strategies, and learning roadmaps for IT and non-IT graduates in Bhiwandi, Thane, and Mumbai.",
+    "Practical IT career roadmaps, Java vs Python comparisons, resume tips & non-IT transition guides for Bhiwandi, Thane & Mumbai learners.",
   canonicalUrl: "/blog",
 })
 
 export default function BlogPage() {
-  const articles = [
-    {
-      title: "How to Transition from Non-IT (BCom / Plain BSc) into a Data Analyst Career",
-      category: "Career Switch",
-      readTime: "6 min read",
-      date: "March 2026",
-      summary:
-        "Many commerce and science graduates believe you need a 4-year engineering degree to enter tech. Learn how mastering SQL, Power BI, and practical business dashboards allows you to bypass degree gatekeeping.",
-      tags: ["Data Analyst", "Non-IT to Tech", "Power BI", "SQL"],
-    },
-    {
-      title: "Java vs. Python in 2026: Which Language Offers Better Placement Opportunities?",
-      category: "Software Engineering",
-      readTime: "8 min read",
-      date: "March 2026",
-      summary:
-        "A pragmatic breakdown of enterprise Java Spring Boot backend roles versus Python data engineering and AI automation tracks in Mumbai Metropolitan Region (MMR).",
-      tags: ["Java Developer", "Python", "Backend Engineering"],
-    },
-    {
-      title: "Why AI Tools (ChatGPT, Gemini, Antigravity) Are Mandatory for Modern Developers",
-      category: "AI & Productivity",
-      readTime: "5 min read",
-      date: "February 2026",
-      summary:
-        "Recruiters expect junior developers to code with LLM copilots and workflow automations. Discover how AI transforms junior productivity into senior-level throughput.",
-      tags: ["ChatGPT", "Antigravity", "AI Productivity"],
-    },
-    {
-      title: "Top 7 Mistakes Students Make on Their Tech Resumes (And How to Fix Them)",
-      category: "Interview Prep",
-      readTime: "7 min read",
-      date: "February 2026",
-      summary:
-        "Why your resume gets rejected by ATS algorithms before a human recruiter even sees it. How to showcase live deployed GitHub projects and quantifiable business outcomes.",
-      tags: ["Resume Building", "Job Assistance", "ATS Optimization"],
-    },
-    {
-      title: "The Rise of Logistics & Supply Chain Tech Careers in Bhiwandi",
-      category: "Local Industry Trends",
-      readTime: "5 min read",
-      date: "January 2026",
-      summary:
-        "As India's logistics capital, Bhiwandi's warehouses are rapidly digitizing. Why local companies desperately need Data Analysts, MIS specialists, and n8n workflow developers.",
-      tags: ["Bhiwandi Tech", "Logistics", "Business Automation"],
-    },
-  ]
 
   const aeoFAQs = [
     {
@@ -113,9 +66,9 @@ export default function BlogPage() {
       <section className="py-16 md:py-20">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {articles.map((art, idx) => (
+            {BLOG_ARTICLES.map((art) => (
               <article
-                key={idx}
+                key={art.slug}
                 className="group rounded-3xl border border-slate-200 dark:border-slate-800 bg-card p-6 sm:p-7 shadow-xs hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between"
               >
                 <div>
@@ -130,7 +83,9 @@ export default function BlogPage() {
                   </div>
 
                   <h2 className="text-lg font-black text-slate-900 dark:text-white group-hover:text-[#087BDF] transition-colors leading-snug mb-3">
-                    {art.title}
+                    <Link href={`/blog/${art.slug}`} className="hover:underline">
+                      {art.title}
+                    </Link>
                   </h2>
 
                   <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-4">
@@ -150,12 +105,14 @@ export default function BlogPage() {
                 </div>
 
                 <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
-                  <span className="text-[11px] font-bold text-slate-400">{art.date}</span>
+                  <span className="text-[11px] font-bold text-slate-400">
+                    Updated {art.lastModified}
+                  </span>
                   <Link
-                    href="/career-counselling"
+                    href={`/blog/${art.slug}`}
                     className="inline-flex items-center gap-1 text-xs font-bold text-[#087BDF] dark:text-cyan-400 hover:underline"
                   >
-                    <span>Read Guide</span>
+                    <span>Read Complete Guide</span>
                     <ArrowRight className="size-3" />
                   </Link>
                 </div>

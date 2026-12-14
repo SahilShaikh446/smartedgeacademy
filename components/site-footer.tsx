@@ -164,7 +164,7 @@ export function SiteFooter() {
               ))}
               <li>
                 <Link
-                  href="/courses"
+                  href="/courses/ai-courses-bhiwandi"
                   className="text-[#FFD928] hover:underline font-bold inline-flex items-center gap-1 mt-1"
                 >
                   <span>View All AI Courses</span>

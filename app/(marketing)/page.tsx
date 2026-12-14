@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 
 import { constructMetadata } from "@/lib/utils"
+import { CoursesItemListSchema } from "@/components/structured-data"
 import { SmartEdgeHero } from "@/components/sections/smartedge-hero"
 import { SmartEdgeTrustPillars } from "@/components/sections/smartedge-trust-pillars"
 import { SmartEdgePopularCourses } from "@/components/sections/smartedge-popular-courses"
@@ -18,16 +19,16 @@ import { SmartEdgeLocationContact } from "@/components/sections/smartedge-locati
 import { SmartEdgeFinalCTA } from "@/components/sections/smartedge-final-cta"
 
 export const metadata: Metadata = constructMetadata({
-  title:
-    "SmartEdge Academy Bhiwandi (421305) | IT, AI & Computer Courses From ₹5,000/-",
+  title: "SmartEdge Academy Bhiwandi | IT, AI & Computer Courses",
   description:
-    "Best AI, Digital Marketing, Python, Java, Full Stack, Data Analytics & Cloud DevOps training institute in Gauripada, Bhiwandi (421305 & 421302). 1, 2 & 3-month fast-track & career courses from ₹5,000/- with offline AC labs and 100% Job Assistance*.",
+    "Offline IT, AI, Data Analytics, Digital Marketing & coding courses in Gauripada, Bhiwandi from ₹5,000. 1–6 month AC lab batches with job assistance.",
   canonicalUrl: "/",
 })
 
 export default function Home() {
   return (
     <>
+      <CoursesItemListSchema />
       {/* SECTION 1 – HERO & ABOVE-THE-FOLD SXO CONVERSION */}
       <SmartEdgeHero />
 

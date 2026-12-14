@@ -20,9 +20,9 @@ import { constructMetadata } from "@/lib/utils"
 import { SmartEdgeLocationContact } from "@/components/sections/smartedge-location-contact"
 
 export const metadata: Metadata = constructMetadata({
-  title: "Contact & Campus Location in Bhiwandi | SmartEdge Academy",
+  title: "Contact & Campus Map in Bhiwandi | SmartEdge Academy",
   description:
-    "Visit SmartEdge Academy at Laxmi Ajit Complex, Gauripada, Bhiwandi. Call +91 9820624436 or WhatsApp for admissions, batch schedules, fees, and campus tours.",
+    "Visit Laxmi Ajit Complex, Gauripada, Bhiwandi (Mon–Sat, 9 AM–7 PM). Call +91 9820624436 or message on WhatsApp for fees, batches & campus tours.",
   canonicalUrl: "/contact",
 })
 

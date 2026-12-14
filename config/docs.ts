@@ -55,27 +55,23 @@ export function getNeighboursFromConfig(currentUrl: string): {
 export const docsConfig: DocsConfig = {
   mainNav: [
     {
-      title: "All Courses",
+      title: "Courses",
       href: "/courses",
     },
     {
-      title: "Career Assistance",
+      title: "Career Prep",
       href: "/career-assistance",
     },
     {
-      title: "Practical Projects",
+      title: "Projects",
       href: "/practical-training",
     },
     {
-      title: "About Academy",
+      title: "About",
       href: "/about",
     },
     {
-      title: "Career Counselling",
-      href: "/career-counselling",
-    },
-    {
-      title: "Blog & Guides",
+      title: "Blog",
       href: "/blog",
     },
     {

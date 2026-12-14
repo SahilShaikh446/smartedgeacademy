@@ -10,10 +10,11 @@ export interface ShimmerButtonProps extends ComponentPropsWithoutRef<"button"> {
   background?: string
   className?: string
   children?: React.ReactNode
+  as?: "button" | "span"
 }
 
 export const ShimmerButton = React.forwardRef<
-  HTMLButtonElement,
+  HTMLElement,
   ShimmerButtonProps
 >(
   (
@@ -25,30 +26,29 @@ export const ShimmerButton = React.forwardRef<
       background = "rgba(0, 0, 0, 1)",
       className,
       children,
+      as = "button",
       ...props
     },
     ref
   ) => {
-    return (
-      <button
-        style={
-          {
-            "--spread": "90deg",
-            "--shimmer-color": shimmerColor,
-            "--radius": borderRadius,
-            "--speed": shimmerDuration,
-            "--cut": shimmerSize,
-            "--bg": background,
-          } as CSSProperties
-        }
-        className={cn(
-          "group relative z-0 flex cursor-pointer items-center justify-center overflow-hidden [border-radius:var(--radius)] border border-white/10 px-6 py-3 whitespace-nowrap text-white [background:var(--bg)]",
-          "transform-gpu transition-transform duration-300 ease-in-out active:translate-y-px",
-          className
-        )}
-        ref={ref}
-        {...props}
-      >
+    const sharedProps = {
+      style: {
+        "--spread": "90deg",
+        "--shimmer-color": shimmerColor,
+        "--radius": borderRadius,
+        "--speed": shimmerDuration,
+        "--cut": shimmerSize,
+        "--bg": background,
+      } as CSSProperties,
+      className: cn(
+        "group relative z-0 flex cursor-pointer items-center justify-center overflow-hidden [border-radius:var(--radius)] border border-white/10 px-6 py-3 whitespace-nowrap text-white [background:var(--bg)]",
+        "transform-gpu transition-transform duration-300 ease-in-out active:translate-y-px",
+        className
+      ),
+    }
+
+    const innerContent = (
+      <>
         {/* spark container */}
         <div
           className={cn(
@@ -88,6 +88,27 @@ export const ShimmerButton = React.forwardRef<
             "absolute inset-(--cut) -z-20 [border-radius:var(--radius)] [background:var(--bg)]"
           )}
         />
+      </>
+    )
+
+    if (as === "span") {
+      return (
+        <span
+          ref={ref as React.Ref<HTMLSpanElement>}
+          {...sharedProps}
+        >
+          {innerContent}
+        </span>
+      )
+    }
+
+    return (
+      <button
+        ref={ref as React.Ref<HTMLButtonElement>}
+        {...sharedProps}
+        {...props}
+      >
+        {innerContent}
       </button>
     )
   }

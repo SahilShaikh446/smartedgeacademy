@@ -32,7 +32,7 @@ export function SmartEdgeHero() {
   return (
     <section
       id="hero"
-      className="relative overflow-hidden pt-8 pb-16 md:pt-14 md:pb-24 border-b border-border/50 bg-gradient-to-b from-[#062B67]/5 via-background to-background dark:from-[#031B43] dark:via-background dark:to-background"
+      className="relative overflow-hidden pt-5 pb-12 sm:pt-8 sm:pb-16 md:pt-14 md:pb-24 border-b border-border/50 bg-gradient-to-b from-[#062B67]/5 via-background to-background dark:from-[#031B43] dark:via-background dark:to-background"
     >
       {/* Background Animated Particles */}
       <Particles
@@ -68,9 +68,9 @@ export function SmartEdgeHero() {
             </h1>
 
             {/* Rotating Words */}
-            <div className="mt-3 flex flex-wrap items-center gap-2 text-lg sm:text-2xl font-black text-slate-800 dark:text-slate-200">
+            <div className="mt-2.5 sm:mt-3 flex flex-wrap items-center gap-2 text-lg sm:text-2xl font-black text-slate-800 dark:text-slate-200">
               <span>SmartEdge Academy helps you:</span>
-              <div className="overflow-hidden py-1">
+              <div className="py-0.5">
                 <WordRotate
                   words={["Learn.", "Build.", "Innovate.", "Get Hired."]}
                   className="font-black text-[#087BDF] dark:text-[#00D5F5] underline decoration-[#FFD928] decoration-4 underline-offset-4"
@@ -79,29 +79,29 @@ export function SmartEdgeHero() {
             </div>
 
             {/* Above-the-Fold 4 SXO Highlights */}
-            <div className="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-2.5 w-full">
-              <div className="flex items-center gap-2.5 rounded-xl border border-[#FFD928]/70 bg-[#FFD928]/15 dark:bg-[#FFD928]/10 px-3.5 py-2.5">
+            <div className="mt-3.5 sm:mt-5 grid grid-cols-1 sm:grid-cols-2 gap-2 w-full">
+              <div className="flex items-center gap-2 rounded-xl border border-[#FFD928]/70 bg-[#FFD928]/15 dark:bg-[#FFD928]/10 px-3 py-2 sm:px-3.5 sm:py-2.5">
                 <IndianRupee className="size-4 text-[#062B67] dark:text-[#FFD928] shrink-0" />
                 <span className="text-xs sm:text-sm font-black text-[#062B67] dark:text-[#FFD928]">
                   Courses Starting from ₹5,000/-
                 </span>
               </div>
 
-              <div className="flex items-center gap-2.5 rounded-xl border border-[#087BDF]/30 bg-sky-50/90 dark:bg-sky-950/50 px-3.5 py-2.5">
+              <div className="flex items-center gap-2 rounded-xl border border-[#087BDF]/30 bg-sky-50/90 dark:bg-sky-950/50 px-3 py-2 sm:px-3.5 sm:py-2.5">
                 <Clock className="size-4 text-[#087BDF] dark:text-cyan-400 shrink-0" />
                 <span className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white">
                   1, 2 &amp; 3-Month Fast-Track &amp; Career Programs
                 </span>
               </div>
 
-              <div className="flex items-center gap-2.5 rounded-xl border border-emerald-500/30 bg-emerald-50/80 dark:bg-emerald-950/40 px-3.5 py-2.5">
+              <div className="flex items-center gap-2 rounded-xl border border-emerald-500/30 bg-emerald-50/80 dark:bg-emerald-950/40 px-3 py-2 sm:px-3.5 sm:py-2.5">
                 <Sparkles className="size-4 text-emerald-600 dark:text-emerald-400 shrink-0" />
                 <span className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white">
                   100% Job Assistance After Course Completion*
                 </span>
               </div>
 
-              <div className="flex items-center gap-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-3.5 py-2.5">
+              <div className="flex items-center gap-2 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-3 py-2 sm:px-3.5 sm:py-2.5">
                 <Laptop className="size-4 text-[#087BDF] shrink-0" />
                 <span className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white">
                   Offline Practical Lab Training in Bhiwandi (Gauripada)
@@ -110,7 +110,7 @@ export function SmartEdgeHero() {
             </div>
 
             {/* Stream Eligibility Callout */}
-            <div className="mt-4 flex items-center gap-2.5 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-300 bg-sky-100/60 dark:bg-sky-950/40 rounded-xl px-4 py-2 border border-sky-200 dark:border-sky-800 w-full">
+            <div className="mt-3 sm:mt-4 flex items-center gap-2 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-300 bg-sky-100/60 dark:bg-sky-950/40 rounded-xl px-3.5 py-2 border border-sky-200 dark:border-sky-800 w-full">
               <GraduationCap className="size-4 text-[#087BDF] shrink-0" />
               <span>
                 <strong>Open to IT &amp; Non-IT Students:</strong> 12th Pass, BSc, BCA, BCom, MCom, Engineering or Any Stream.
@@ -118,9 +118,10 @@ export function SmartEdgeHero() {
             </div>
 
             {/* Primary Action Buttons */}
-            <div className="mt-6 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto">
-              <Link href="/courses">
+            <div className="mt-4 sm:mt-6 flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-3 w-full sm:w-auto">
+              <Link href="/courses" className="inline-flex w-full sm:w-auto">
                 <ShimmerButton
+                  as="span"
                   shimmerColor="#FFD928"
                   background="linear-gradient(135deg, #062B67 0%, #087BDF 100%)"
                   className="px-7 py-3.5 text-sm sm:text-base font-bold text-white shadow-lg shadow-[#062B67]/25 w-full sm:w-auto"
@@ -189,21 +190,23 @@ export function SmartEdgeHero() {
                 colorTo="#00D5F5"
               />
 
-              <div className="relative overflow-hidden rounded-[22px] bg-slate-950">
+              <div className="relative overflow-hidden rounded-[22px] bg-[#031B43]">
                 <Image
                   src="/smartedge-admission-flex.jpg"
                   alt="SmartEdge Academy Bhiwandi Admission Poster - IT, AI and Computer Classes Starting from 5000 Rupees in Gauripada 421305"
                   width={600}
                   height={800}
                   priority
+                  fetchPriority="high"
+                  sizes="(max-width: 768px) 100vw, 448px"
                   className="w-full h-auto object-cover object-top hover:scale-[1.02] transition-transform duration-500"
                 />
 
-                {/* Overlay Badge at Bottom of Image */}
-                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#031B43] via-[#031B43]/90 to-transparent p-5 text-white">
-                  <div className="flex items-center justify-between gap-2">
-                    <div>
-                      <div className="text-[11px] font-bold uppercase tracking-widest text-[#FFD928]">
+                {/* Non-overlapping Footer Strip inside Poster Card */}
+                <div className="bg-[#031B43] p-4 sm:p-5 text-white border-t border-white/10">
+                  <div className="flex items-center justify-between gap-3">
+                    <div className="min-w-0">
+                      <div className="text-[11px] font-bold uppercase tracking-wider text-[#FFD928]">
                         Starting ₹5,000/- • 1, 2 &amp; 3-Month Batches
                       </div>
                       <div className="text-sm font-black text-white">
@@ -212,35 +215,39 @@ export function SmartEdgeHero() {
                     </div>
                     <Link
                       href="/career-counselling"
-                      className="rounded-full bg-[#FFD928] text-[#031B43] px-3.5 py-1.5 text-xs font-black hover:bg-yellow-300 transition-colors shrink-0"
+                      className="rounded-full bg-[#FFD928] text-[#031B43] px-3.5 py-2 text-xs font-black hover:bg-yellow-300 transition-colors shrink-0 whitespace-nowrap"
                     >
                       Book Demo
                     </Link>
                   </div>
                 </div>
               </div>
+            </div>
 
-              {/* Floating Technology Badge - Top Left */}
-              <div className="hidden sm:flex absolute -top-4 -left-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-3 shadow-xl items-center gap-2.5">
-                <div className="size-9 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-600 text-white flex items-center justify-center font-bold">
-                  <BrainCircuit className="size-5" />
+            {/* Dedicated Non-Overlapping Trust Badges Below Poster Card */}
+            <div className="mt-4 w-full max-w-md grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 px-3.5 py-2.5 shadow-sm flex items-center gap-2.5">
+                <div className="size-8 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-600 text-white flex items-center justify-center font-bold shrink-0">
+                  <BrainCircuit className="size-4" />
                 </div>
-                <div>
+                <div className="min-w-0">
                   <div className="text-[10px] font-bold uppercase text-slate-500">Fees From ₹5,000/-</div>
-                  <div className="text-xs font-black text-slate-900 dark:text-white">Practical AI &amp; IT Labs</div>
+                  <div className="text-xs font-black text-slate-900 dark:text-white truncate">Practical AI &amp; IT Labs</div>
                 </div>
               </div>
 
-              {/* Floating Job Badge - Bottom Right */}
-              <div className="hidden sm:flex absolute -bottom-4 -right-4 rounded-2xl bg-[#062B67] text-white border-2 border-[#FFD928] p-3 shadow-xl items-center gap-2.5">
-                <div className="size-9 rounded-xl bg-[#FFD928] text-[#062B67] flex items-center justify-center font-black">
-                  <Award className="size-5" />
+              <Link
+                href="/career-assistance"
+                className="rounded-2xl bg-[#062B67] text-white border border-[#FFD928]/60 px-3.5 py-2.5 shadow-md flex items-center gap-2.5 hover:bg-[#087BDF] transition-colors"
+              >
+                <div className="size-8 rounded-xl bg-[#FFD928] text-[#062B67] flex items-center justify-center font-black shrink-0">
+                  <Award className="size-4" />
                 </div>
-                <div>
+                <div className="min-w-0">
                   <div className="text-[10px] font-bold uppercase text-[#FFD928]">Career Support</div>
-                  <div className="text-xs font-black text-white">100% Job Assistance*</div>
+                  <div className="text-xs font-black text-white truncate">100% Job Assistance*</div>
                 </div>
-              </div>
+              </Link>
             </div>
 
             {/* Quick Contact Below Visual */}

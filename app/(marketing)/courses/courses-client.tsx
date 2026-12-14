@@ -73,9 +73,10 @@ export function CoursesDirectoryClient({ courses }: CoursesDirectoryClientProps)
 
           {/* Search Input */}
           <div className="relative w-full lg:w-80">
-            <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 size-4 text-slate-400" />
+            <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 size-4 text-slate-400" aria-hidden="true" />
             <input
               type="text"
+              aria-label="Search course, skill, fee, or tool"
               placeholder="Search course, skill, fee, tool..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}

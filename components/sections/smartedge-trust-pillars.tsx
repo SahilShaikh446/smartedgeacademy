@@ -130,7 +130,7 @@ export function SmartEdgeTrustPillars() {
                     href="/career-assistance"
                     className="inline-flex items-center gap-1 text-xs font-bold text-[#087BDF] dark:text-cyan-400 group-hover:underline"
                   >
-                    <span>Learn more</span>
+                    <span>Explore {pillar.title}</span>
                     <ArrowRight className="size-3 transition-transform group-hover:translate-x-1" />
                   </Link>
                 </div>

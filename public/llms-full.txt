@@ -37,29 +37,27 @@ SmartEdge Academy is strategically positioned in Gauripada (`421305`) to serve s
 7. **n8n Workflow Automation & Business Automation** (`2 - 3 Months` | `From ₹5,000/-`) — Self-hosted n8n, Make/Zapier, CRM webhooks, AI agent nodes. URLs: `/courses/n8n-workflow-automation`, `/courses/business-automation`
 
 ### B. 3-Month Job-Ready Career Courses
-8. **Digital Marketing with AI** (`3 Months` | `From ₹5,000/-`) — Local SEO, AEO/GEO, Meta Ads, Google Ads, WhatsApp automation. URL: `/courses/digital-marketing-with-ai-bhiwandi` (and `/courses/digital-marketing-ai`)
+8. **Digital Marketing with AI** (`3 Months` | `From ₹5,000/-`) — Local SEO, AEO/GEO, Meta Ads, Google Ads, WhatsApp automation. URL: `/courses/digital-marketing-ai`
 9. **Graphic Designer with AI** (`3 Months` | `From ₹5,000/-`) — Adobe Photoshop, Illustrator, Figma, Midjourney/Canva AI. URL: `/courses/graphic-designer`
-10. **Data Analyst** (`3 Months` | `From ₹5,000/-`) — Advanced Excel, SQL, Power BI & Python analytics for BCom/Non-IT & IT students. URL: `/courses/data-analytics-power-bi-bhiwandi` (and `/courses/data-analyst`)
+10. **Data Analyst** (`3 Months` | `From ₹5,000/-`) — Advanced Excel, SQL, Power BI & Python analytics for BCom/Non-IT & IT students. URL: `/courses/data-analyst`
 11. **Antigravity (AI-Powered Software Development)** (`3 Months` | `From ₹5,000/-`) — Agentic engineering, MCP tools, automated testing & shipping. URL: `/courses/antigravity-ai-development`
 
 ### C. 3–6 Month Software & Cloud Engineering Programs
-12. **Python Developer & PPA (Python & Automation)** (`3 - 5 Months` | `From ₹5,000/-`) — Python 3.12, Django, FastAPI, PostgreSQL, Playwright RPA. URLs: `/courses/python-classes-bhiwandi`, `/courses/python-developer`, `/courses/ppa-developer`
-13. **Java Developer** (`3 - 6 Months` | `From ₹5,000/-`) — Core Java 21, OOP, Spring Boot 3, Hibernate JPA, Microservices, Docker. URLs: `/courses/java-classes-bhiwandi`, `/courses/java-developer`
-14. **Full Stack MERN / React JS & React Native / Front End / Mobile Apps** (`3 - 6 Months` | `From ₹5,000/-`) — HTML5, Tailwind, JS/TS, React, Node.js, Express, MongoDB, Expo. URLs: `/courses/full-stack-development-bhiwandi`, `/courses/mern-stack`, `/courses/react-js-react-native`, `/courses/front-end-developer`, `/courses/mobile-app-developer`
+12. **Python Developer & PPA (Python & Automation)** (`3 - 5 Months` | `From ₹5,000/-`) — Python 3.12, Django, FastAPI, PostgreSQL, Playwright RPA. URLs: `/courses/python-developer`, `/courses/ppa-developer`
+13. **Java Developer** (`3 - 6 Months` | `From ₹5,000/-`) — Core Java 21, OOP, Spring Boot 3, Hibernate JPA, Microservices, Docker. URL: `/courses/java-developer`
+14. **Full Stack MERN / React JS & React Native / Front End / Mobile Apps** (`3 - 6 Months` | `From ₹5,000/-`) — HTML5, Tailwind, JS/TS, React, Node.js, Express, MongoDB, Expo. URLs: `/courses/mern-stack`, `/courses/react-js-react-native`, `/courses/front-end-developer`, `/courses/mobile-app-developer`
 15. **Data Science & Machine Learning** (`4 - 6 Months` | `From ₹5,000/-`) — NumPy, Pandas, Statistics, Scikit-Learn, Streamlit. URL: `/courses/data-science`
-16. **Cloud & DevOps** (`3 - 6 Months` | `From ₹5,000/-`) — Linux, AWS (EC2, S3, VPC, IAM), Docker, Kubernetes, GitHub Actions CI/CD. URLs: `/courses/cloud-devops-bhiwandi`, `/courses/cloud-devops`
+16. **Cloud & DevOps** (`3 - 6 Months` | `From ₹5,000/-`) — Linux, AWS (EC2, S3, VPC, IAM), Docker, Kubernetes, GitHub Actions CI/CD. URL: `/courses/cloud-devops`
 
 ---
 
-## 4. High-Intent Local Landing URLs
+## 4. Canonical AI Hub & Career Blog Guides
 - AI Courses Hub: `/courses/ai-courses-bhiwandi`
-- Software Development Hub: `/courses/software-development-bhiwandi`
-- Digital Marketing in Bhiwandi: `/courses/digital-marketing-with-ai-bhiwandi`
-- Python Classes in Bhiwandi: `/courses/python-classes-bhiwandi`
-- Java Classes in Bhiwandi: `/courses/java-classes-bhiwandi`
-- Full Stack Development in Bhiwandi: `/courses/full-stack-development-bhiwandi`
-- Data Analytics & Power BI in Bhiwandi: `/courses/data-analytics-power-bi-bhiwandi`
-- Cloud & DevOps in Bhiwandi: `/courses/cloud-devops-bhiwandi`
+- Non-IT to Data Analyst Roadmap: `/blog/non-it-bcom-bsc-to-data-analyst-roadmap`
+- Java vs Python 2026 Placement Guide: `/blog/java-vs-python-2026-placement-guide`
+- AI Tools (ChatGPT, Gemini, Antigravity) Guide: `/blog/ai-tools-chatgpt-gemini-antigravity-developers`
+- Top 7 Tech Resume Mistakes Freshers Make: `/blog/top-7-tech-resume-mistakes-freshers`
+- Logistics & Supply Chain Tech Careers in Bhiwandi: `/blog/logistics-supply-chain-tech-careers-bhiwandi`
 
 ---
 

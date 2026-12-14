@@ -1,9 +1,12 @@
 import { siteConfig } from "@/config/site"
 import { COURSES } from "@/config/courses"
-import { HOME_FAQS } from "@/config/faqs"
 
+/**
+ * Global JSON-LD emitted in app/layout.tsx:
+ * ONLY EducationalOrganization + LocalBusiness and WebSite.
+ */
 export function StructuredData() {
-  const knowledgeGraph = {
+  const globalGraph = {
     "@context": "https://schema.org",
     "@graph": [
       {
@@ -13,7 +16,7 @@ export function StructuredData() {
         legalName: siteConfig.legalName,
         url: siteConfig.url,
         logo: `${siteConfig.url}/android-chrome-512x512.png`,
-        image: `${siteConfig.url}/smartedge-admission-flex.jpg`,
+        image: `${siteConfig.url}/og-image.jpg`,
         slogan: siteConfig.slogan,
         description: siteConfig.description,
         telephone: siteConfig.contact.phone,
@@ -23,7 +26,7 @@ export function StructuredData() {
         parentOrganization: {
           "@type": "Organization",
           name: siteConfig.parentCompany,
-          url: "https://smartedgegroup.in",
+          url: "https://www.smartedgegroup.in/",
         },
         address: {
           "@type": "PostalAddress",
@@ -40,8 +43,18 @@ export function StructuredData() {
         },
         areaServed: [
           { "@type": "City", name: "Bhiwandi" },
-          { "@type": "PostalAddress", postalCode: "421305", addressLocality: "Gauripada, Bhiwandi", addressCountry: "IN" },
-          { "@type": "PostalAddress", postalCode: "421302", addressLocality: "Dhamankar Naka, Bhiwandi", addressCountry: "IN" },
+          {
+            "@type": "PostalAddress",
+            postalCode: "421305",
+            addressLocality: "Gauripada, Bhiwandi",
+            addressCountry: "IN",
+          },
+          {
+            "@type": "PostalAddress",
+            postalCode: "421302",
+            addressLocality: "Dhamankar Naka, Bhiwandi",
+            addressCountry: "IN",
+          },
           { "@type": "Place", name: "Gauripada, Bhiwandi" },
           { "@type": "Place", name: "Dhamankar Naka, Bhiwandi" },
           { "@type": "Place", name: "Mankoli, Bhiwandi" },
@@ -82,8 +95,6 @@ export function StructuredData() {
           siteConfig.links.facebook,
           siteConfig.links.linkedin,
           siteConfig.links.twitter,
-          siteConfig.links.whatsapp,
-          siteConfig.url,
         ],
       },
       {
@@ -97,64 +108,70 @@ export function StructuredData() {
         },
         inLanguage: "en-IN",
       },
-      {
-        "@type": "ItemList",
-        "@id": `${siteConfig.url}/#courses`,
-        name: "SmartEdge Academy IT, AI & Digital Marketing Courses in Bhiwandi",
-        numberOfItems: COURSES.length,
-        itemListElement: COURSES.map((course, index) => ({
-          "@type": "ListItem",
-          position: index + 1,
-          item: {
-            "@type": "Course",
-            "@id": `${siteConfig.url}/courses/${course.slug}#course`,
-            name: course.title,
-            description: course.shortDescription,
-            url: `${siteConfig.url}/courses/${course.slug}`,
-            provider: {
-              "@id": `${siteConfig.url}/#organization`,
-            },
-            educationalCredentialAwarded:
-              "SmartEdge Academy Certificate of Completion",
-            timeRequired: course.duration,
-            offers: {
-              "@type": "Offer",
-              price: String(course.numericPrice),
-              priceCurrency: "INR",
-              availability: "https://schema.org/InStock",
-              url: `${siteConfig.url}/courses/${course.slug}`,
-            },
-            hasCourseInstance: {
-              "@type": "CourseInstance",
-              courseMode: ["Onsite", "Blended"],
-              location: {
-                "@type": "Place",
-                name: "SmartEdge Academy Bhiwandi Campus",
-                address: siteConfig.contact.fullAddress,
-              },
-            },
-          },
-        })),
-      },
-      {
-        "@type": "FAQPage",
-        "@id": `${siteConfig.url}/#faq`,
-        mainEntity: HOME_FAQS.map((faq) => ({
-          "@type": "Question",
-          name: faq.question,
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: faq.answer,
-          },
-        })),
-      },
     ],
   }
 
   return (
     <script
       type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(knowledgeGraph) }}
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(globalGraph) }}
+    />
+  )
+}
+
+/**
+ * Route-scoped 21-course ItemList emitted ONLY on `/` and `/courses`.
+ */
+export function CoursesItemListSchema() {
+  const itemListSchema = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "@id": `${siteConfig.url}/#courses`,
+    name: "SmartEdge Academy IT, AI & Digital Marketing Courses in Bhiwandi",
+    numberOfItems: COURSES.length,
+    itemListElement: COURSES.map((course, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      item: {
+        "@type": "Course",
+        "@id": `${siteConfig.url}/courses/${course.slug}#course`,
+        name: course.title,
+        description: course.shortDescription,
+        url: `${siteConfig.url}/courses/${course.slug}`,
+        provider: {
+          "@id": `${siteConfig.url}/#organization`,
+        },
+        educationalCredentialAwarded:
+          "SmartEdge Academy Certificate of Completion",
+        timeRequired: course.duration,
+        offers: {
+          "@type": "Offer",
+          url: `${siteConfig.url}/courses/${course.slug}`,
+          availability: "https://schema.org/InStock",
+          priceSpecification: {
+            "@type": "PriceSpecification",
+            minPrice: course.numericPrice,
+            maxPrice: 35000,
+            priceCurrency: "INR",
+          },
+        },
+        hasCourseInstance: {
+          "@type": "CourseInstance",
+          courseMode: ["Onsite", "Blended"],
+          location: {
+            "@type": "Place",
+            name: "SmartEdge Academy Bhiwandi Campus",
+            address: siteConfig.contact.fullAddress,
+          },
+        },
+      },
+    })),
+  }
+
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }}
     />
   )
 }

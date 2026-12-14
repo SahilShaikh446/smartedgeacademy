@@ -1,99 +1,70 @@
 import type { MetadataRoute } from "next"
+import { headers } from "next/headers"
 
 import { siteConfig } from "@/config/site"
 import { SEO_COURSE_SLUGS } from "@/config/courses"
 import { LOCAL_AREAS } from "@/config/locations"
+import { BLOG_ARTICLES } from "@/config/blog"
 
-export const dynamic = "force-static"
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const headersList = await headers()
+  const domain = headersList.get("host")
+  const protocol =
+    process.env.NODE_ENV === "development" && domain?.includes("localhost")
+      ? "http"
+      : "https"
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  const domain = siteConfig.url
-  const currentDate = new Date().toISOString().split("T")[0]
+  const baseUrl = domain ? `${protocol}://${domain}` : siteConfig.url
 
-  const staticPages: MetadataRoute.Sitemap = [
-    {
-      url: domain,
-      lastModified: currentDate,
-      changeFrequency: "weekly",
-      priority: 1.0,
-    },
-    {
-      url: `${domain}/courses`,
-      lastModified: currentDate,
-      changeFrequency: "weekly",
-      priority: 0.95,
-    },
-    {
-      url: `${domain}/career-counselling`,
-      lastModified: currentDate,
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${domain}/career-assistance`,
-      lastModified: currentDate,
-      changeFrequency: "monthly",
-      priority: 0.85,
-    },
-    {
-      url: `${domain}/practical-training`,
-      lastModified: currentDate,
-      changeFrequency: "monthly",
-      priority: 0.85,
-    },
-    {
-      url: `${domain}/about`,
-      lastModified: currentDate,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${domain}/blog`,
-      lastModified: currentDate,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${domain}/contact`,
-      lastModified: currentDate,
-      changeFrequency: "monthly",
-      priority: 0.85,
-    },
-    {
-      url: `${domain}/llms.txt`,
-      lastModified: currentDate,
-      changeFrequency: "weekly",
-      priority: 0.7,
-    },
-    {
-      url: `${domain}/privacy-policy`,
-      lastModified: currentDate,
-      changeFrequency: "yearly",
-      priority: 0.4,
-    },
-    {
-      url: `${domain}/terms`,
-      lastModified: currentDate,
-      changeFrequency: "yearly",
-      priority: 0.4,
-    },
+  const coreRoutes: {
+    route: string
+    priority: number
+    freq: "daily" | "weekly" | "monthly" | "yearly"
+    lastModified: string
+  }[] = [
+    { route: "", priority: 1.0, freq: "weekly", lastModified: "2026-12-14" },
+    { route: "/courses", priority: 0.95, freq: "weekly", lastModified: "2026-12-14" },
+    { route: "/career-counselling", priority: 0.9, freq: "weekly", lastModified: "2026-12-09" },
+    { route: "/career-assistance", priority: 0.85, freq: "monthly", lastModified: "2026-12-12" },
+    { route: "/practical-training", priority: 0.85, freq: "monthly", lastModified: "2026-12-05" },
+    { route: "/about", priority: 0.8, freq: "monthly", lastModified: "2026-12-12" },
+    { route: "/blog", priority: 0.8, freq: "weekly", lastModified: "2026-12-14" },
+    { route: "/contact", priority: 0.85, freq: "monthly", lastModified: "2026-12-01" },
+    { route: "/privacy-policy", priority: 0.3, freq: "yearly", lastModified: "2026-11-15" },
+    { route: "/terms", priority: 0.3, freq: "yearly", lastModified: "2026-11-15" },
   ]
 
-  // Dynamic & Bhiwandi-Targeted SEO Course Pages
-  const coursePages: MetadataRoute.Sitemap = SEO_COURSE_SLUGS.map((slug) => ({
-    url: `${domain}/courses/${slug}`,
-    lastModified: currentDate,
+  const staticPages: MetadataRoute.Sitemap = coreRoutes.map((item) => ({
+    url: `${baseUrl}${item.route}`,
+    lastModified: new Date(item.lastModified),
+    changeFrequency: item.freq,
+    priority: item.priority,
+  }))
+
+  const coursePages: MetadataRoute.Sitemap = SEO_COURSE_SLUGS.map((slug, idx) => ({
+    url: `${baseUrl}/courses/${slug}`,
+    lastModified: new Date(
+      idx % 2 === 0 ? "2026-12-10" : "2026-12-06"
+    ),
     changeFrequency: "weekly",
-    priority: 0.9,
+    priority: slug === "ai-courses-bhiwandi" ? 0.92 : 0.85,
   }))
 
-  // Hyper-Local Bhiwandi Area & Commute Pages
-  const locationPages: MetadataRoute.Sitemap = LOCAL_AREAS.map((area) => ({
-    url: `${domain}/locations/${area.slug}`,
-    lastModified: currentDate,
+  const locationPages: MetadataRoute.Sitemap = LOCAL_AREAS.map((area, idx) => ({
+    url: `${baseUrl}/locations/${area.slug}`,
+    lastModified: new Date(
+      idx === 0 ? "2026-12-11" : "2026-12-08"
+    ),
     changeFrequency: "monthly",
-    priority: 0.85,
+    priority: 0.82,
   }))
 
-  return [...staticPages, ...coursePages, ...locationPages]
+  const blogPages: MetadataRoute.Sitemap = BLOG_ARTICLES.map((article) => ({
+    url: `${baseUrl}/blog/${article.slug}`,
+    lastModified: new Date(article.lastModified),
+    changeFrequency: "monthly",
+    priority: 0.78,
+  }))
+
+  return [...staticPages, ...coursePages, ...locationPages, ...blogPages]
 }

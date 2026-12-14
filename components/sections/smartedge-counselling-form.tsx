@@ -1,6 +1,6 @@
 "use client"
 
-import React, { useState } from "react"
+import React, { useState, useEffect, useId } from "react"
 import {
   Sparkles,
   Phone,
@@ -19,17 +19,26 @@ import {
 
 import { siteConfig } from "@/config/site"
 import { COURSES } from "@/config/courses"
+import { consumeSelectedCourse } from "@/lib/counselling-selection"
 
 export function SmartEdgeCounsellingForm() {
+  const formUid = useId()
   const [formData, setFormData] = useState({
     fullName: "",
     mobileNumber: "",
     email: "",
-    qualification: "12th Pass",
+    qualification: "12th Pass (Any Stream)",
     interestedCourse: "Java Developer",
-    preferredMode: "Classroom Training (Bhiwandi Campus)",
+    preferredMode: "Classroom Training (Bhiwandi Campus - Mon to Sat Batches)",
     message: "",
   })
+
+  useEffect(() => {
+    const preselected = consumeSelectedCourse()
+    if (preselected) {
+      setFormData((prev) => ({ ...prev, interestedCourse: preselected }))
+    }
+  }, [])
 
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle")
   const [errorMessage, setErrorMessage] = useState("")
@@ -231,12 +240,13 @@ export function SmartEdgeCounsellingForm() {
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label className="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">
+                      <label htmlFor={`${formUid}-fullName`} className="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">
                         Full Name *
                       </label>
                       <div className="relative">
-                        <User className="size-4 text-slate-400 absolute left-3 top-3" />
+                        <User className="size-4 text-slate-400 absolute left-3 top-3" aria-hidden="true" />
                         <input
+                          id={`${formUid}-fullName`}
                           type="text"
                           required
                           name="fullName"
@@ -249,12 +259,13 @@ export function SmartEdgeCounsellingForm() {
                     </div>
 
                     <div>
-                      <label className="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">
+                      <label htmlFor={`${formUid}-mobileNumber`} className="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">
                         Mobile Number *
                       </label>
                       <div className="relative">
-                        <Phone className="size-4 text-slate-400 absolute left-3 top-3" />
+                        <Phone className="size-4 text-slate-400 absolute left-3 top-3" aria-hidden="true" />
                         <input
+                          id={`${formUid}-mobileNumber`}
                           type="tel"
                           required
                           name="mobileNumber"
@@ -269,12 +280,13 @@ export function SmartEdgeCounsellingForm() {
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label className="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">
+                      <label htmlFor={`${formUid}-email`} className="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">
                         Email Address
                       </label>
                       <div className="relative">
-                        <Mail className="size-4 text-slate-400 absolute left-3 top-3" />
+                        <Mail className="size-4 text-slate-400 absolute left-3 top-3" aria-hidden="true" />
                         <input
+                          id={`${formUid}-email`}
                           type="email"
                           name="email"
                           value={formData.email}
@@ -286,12 +298,13 @@ export function SmartEdgeCounsellingForm() {
                     </div>
 
                     <div>
-                      <label className="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">
+                      <label htmlFor={`${formUid}-qualification`} className="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">
                         Current Qualification *
                       </label>
                       <div className="relative">
-                        <GraduationCap className="size-4 text-slate-400 absolute left-3 top-3" />
+                        <GraduationCap className="size-4 text-slate-400 absolute left-3 top-3" aria-hidden="true" />
                         <select
+                          id={`${formUid}-qualification`}
                           name="qualification"
                           value={formData.qualification}
                           onChange={handleChange}
@@ -309,12 +322,13 @@ export function SmartEdgeCounsellingForm() {
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label className="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">
+                      <label htmlFor={`${formUid}-interestedCourse`} className="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">
                         Interested Course *
                       </label>
                       <div className="relative">
-                        <BookOpen className="size-4 text-slate-400 absolute left-3 top-3" />
+                        <BookOpen className="size-4 text-slate-400 absolute left-3 top-3" aria-hidden="true" />
                         <select
+                          id={`${formUid}-interestedCourse`}
                           name="interestedCourse"
                           value={formData.interestedCourse}
                           onChange={handleChange}
@@ -325,18 +339,20 @@ export function SmartEdgeCounsellingForm() {
                               {c.title} ({c.category})
                             </option>
                           ))}
+                          <option value="AI Courses & Automation Hub">AI Courses &amp; Automation Hub (1–3 Months)</option>
                           <option value="Not Sure / Need Guidance">Not Sure / Need Guidance</option>
                         </select>
                       </div>
                     </div>
 
                     <div>
-                      <label className="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">
+                      <label htmlFor={`${formUid}-preferredMode`} className="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">
                         Preferred Batch / Learning Mode
                       </label>
                       <div className="relative">
-                        <Clock className="size-4 text-slate-400 absolute left-3 top-3" />
+                        <Clock className="size-4 text-slate-400 absolute left-3 top-3" aria-hidden="true" />
                         <select
+                          id={`${formUid}-preferredMode`}
                           name="preferredMode"
                           value={formData.preferredMode}
                           onChange={handleChange}
@@ -353,10 +369,11 @@ export function SmartEdgeCounsellingForm() {
                   </div>
 
                   <div>
-                    <label className="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">
+                    <label htmlFor={`${formUid}-message`} className="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">
                       Any Questions / Career Goals? (Optional)
                     </label>
                     <textarea
+                      id={`${formUid}-message`}
                       name="message"
                       rows={2}
                       value={formData.message}

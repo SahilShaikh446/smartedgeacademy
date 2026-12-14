@@ -32,9 +32,9 @@ export const LOCAL_AREAS: LocalAreaConfig[] = [
     pinCode: "421305",
     headline: "Best IT, AI & Computer Classes in Gauripada, Bhiwandi 421305",
     seoTitle:
-      "Computer & AI Classes in Gauripada Bhiwandi 421305 | SmartEdge Academy",
+      "IT & AI Classes in Gauripada Bhiwandi (421305) | SmartEdge",
     seoDescription:
-      "Join SmartEdge Academy right in Gauripada, Bhiwandi 421305 (Laxmi Ajit Complex, Mubeen Master Rd). Practical 1, 2 & 3-month IT, Python, Java, Digital Marketing & AI courses from ₹5,000/- with 100% Job Assistance*.",
+      "Walking-distance AC computer labs at Laxmi Ajit Complex, Gauripada (421305). Practical IT, Python, Java, Digital Marketing & AI batches from ₹5,000.",
     travelTime: "2–5 Mins Walk",
     distance: "0.2 km (Campus Located Here)",
     commuteMode: "Walkable from Shiv Mandir, Curewell Pharmacy & Samad Nagar",
@@ -52,10 +52,11 @@ export const LOCAL_AREAS: LocalAreaConfig[] = [
     localDemandSummary:
       "Students and graduates living in Gauripada, Samad Nagar, and Bhiwandi East (421305) have immediate walking access to SmartEdge Academy's AC computer labs for 1, 2 & 3-month fast-track AI and software engineering batches.",
     topCourses: [
-      { slug: "python-classes-bhiwandi", title: "Python Developer", duration: "3–5 Months", fee: "From ₹5,000/-" },
-      { slug: "digital-marketing-with-ai-bhiwandi", title: "Digital Marketing with AI", duration: "3 Months", fee: "From ₹5,000/-" },
-      { slug: "data-analytics-power-bi-bhiwandi", title: "Data Analyst & Power BI", duration: "2–3 Months", fee: "From ₹5,000/-" },
+      { slug: "python-developer", title: "Python Developer", duration: "3–5 Months", fee: "From ₹5,000/-" },
+      { slug: "digital-marketing-ai", title: "Digital Marketing with AI", duration: "3 Months", fee: "From ₹5,000/-" },
+      { slug: "data-analyst", title: "Data Analyst & Power BI", duration: "2–3 Months", fee: "From ₹5,000/-" },
       { slug: "chatgpt-for-professionals", title: "ChatGPT for Professionals", duration: "1–2 Months", fee: "From ₹5,000/-" },
+      { slug: "java-developer", title: "Java Developer", duration: "3–6 Months", fee: "From ₹5,000/-" },
     ],
     faqs: [
       {
@@ -78,9 +79,9 @@ export const LOCAL_AREAS: LocalAreaConfig[] = [
     headline:
       "IT Training & Computer Classes Near Dhamankar Naka & Kamatghar (421302)",
     seoTitle:
-      "IT & AI Courses Near Dhamankar Naka Bhiwandi 421302 | SmartEdge Academy",
+      "IT & AI Classes Near Dhamankar Naka (421302) | SmartEdge",
     seoDescription:
-      "Looking for computer classes or AI & Software courses near Dhamankar Naka, Kamatghar (421302)? SmartEdge Academy Gauripada is just 8 mins away. Fees starting ₹5,000/- with 100% Job Assistance*.",
+      "8–10 min auto commute from Dhamankar Naka & Kamatghar (421302) to offline IT, Python, Data Analytics & AI labs in Gauripada. Fees from ₹5,000.",
     travelTime: "8–10 Mins by Auto",
     distance: "2.4 km",
     commuteMode: "Frequent shared autos from Dhamankar Naka Circle towards Gauripada",
@@ -98,10 +99,11 @@ export const LOCAL_AREAS: LocalAreaConfig[] = [
     localDemandSummary:
       "Students from Dhamankar Naka, Kamatghar, Padma Nagar, and 421302 commute in under 10 minutes to access practical lab-driven training in Java, Full Stack MERN, Power BI, and Digital Marketing with AI.",
     topCourses: [
-      { slug: "java-classes-bhiwandi", title: "Java Developer", duration: "3–6 Months", fee: "From ₹5,000/-" },
-      { slug: "full-stack-development-bhiwandi", title: "MERN Full Stack", duration: "4–6 Months", fee: "From ₹5,000/-" },
-      { slug: "digital-marketing-with-ai-bhiwandi", title: "Digital Marketing with AI", duration: "3 Months", fee: "From ₹5,000/-" },
-      { slug: "ai-courses-bhiwandi", title: "AI Tools & Gemini", duration: "1–2 Months", fee: "From ₹5,000/-" },
+      { slug: "java-developer", title: "Java Developer", duration: "3–6 Months", fee: "From ₹5,000/-" },
+      { slug: "mern-stack", title: "MERN Full Stack", duration: "4–6 Months", fee: "From ₹5,000/-" },
+      { slug: "digital-marketing-ai", title: "Digital Marketing with AI", duration: "3 Months", fee: "From ₹5,000/-" },
+      { slug: "ai-courses-bhiwandi", title: "AI Courses & Automation", duration: "1–3 Months", fee: "From ₹5,000/-" },
+      { slug: "data-analyst", title: "Data Analyst & Power BI", duration: "3 Months", fee: "From ₹5,000/-" },
     ],
     faqs: [
       {
@@ -124,9 +126,9 @@ export const LOCAL_AREAS: LocalAreaConfig[] = [
     headline:
       "AI, Data Analytics & IT Courses Near Mankoli Naka, Bhiwandi",
     seoTitle:
-      "Computer & AI Training Institute Near Mankoli Bhiwandi | SmartEdge Academy",
+      "IT & AI Training Near Mankoli Naka Bhiwandi | SmartEdge",
     seoDescription:
-      "Top practical IT, Power BI, SQL & AI Automation classes accessible from Mankoli Naka & Mumbai-Nashik Highway. Build real warehouse & enterprise projects from ₹5,000/- at SmartEdge Academy.",
+      "12–15 min commute from Mankoli Naka & Mumbai-Nashik Highway to practical Power BI, SQL, coding & AI automation classes from ₹5,000.",
     travelTime: "12–15 Mins by Bus / Auto",
     distance: "4.5 km",
     commuteMode: "Direct shared autos & TMT/ST buses via Mankoli–Narpoli–Gauripada",
@@ -144,10 +146,11 @@ export const LOCAL_AREAS: LocalAreaConfig[] = [
     localDemandSummary:
       "Because Mankoli sits at the heart of Bhiwandi's logistics and warehousing hub, local employers actively hire skilled Data Analysts, Power BI developers, MIS executives, and n8n Business Automation specialists.",
     topCourses: [
-      { slug: "data-analytics-power-bi-bhiwandi", title: "Data Analyst & Power BI", duration: "2–3 Months", fee: "From ₹5,000/-" },
+      { slug: "data-analyst", title: "Data Analyst & Power BI", duration: "2–3 Months", fee: "From ₹5,000/-" },
       { slug: "n8n-workflow-automation", title: "n8n Workflow Automation", duration: "2–3 Months", fee: "From ₹5,000/-" },
       { slug: "sql-developer", title: "SQL Developer", duration: "2–3 Months", fee: "From ₹5,000/-" },
-      { slug: "python-classes-bhiwandi", title: "Python & PPA Automation", duration: "3–5 Months", fee: "From ₹5,000/-" },
+      { slug: "python-developer", title: "Python & PPA Automation", duration: "3–5 Months", fee: "From ₹5,000/-" },
+      { slug: "power-bi", title: "Power BI & Advanced Excel", duration: "2–3 Months", fee: "From ₹5,000/-" },
     ],
     faqs: [
       {
@@ -170,9 +173,9 @@ export const LOCAL_AREAS: LocalAreaConfig[] = [
     headline:
       "Best Software, AI & Digital Marketing Institute Near Anjurphata & Kalher",
     seoTitle:
-      "Software & AI Courses Near Anjurphata Bhiwandi | SmartEdge Academy",
+      "IT & AI Courses Near Anjurphata & Kalher | SmartEdge",
     seoDescription:
-      "Students from Anjurphata, Kalher, and Kasheli: master React, MERN Stack, Java, Python, Digital Marketing & AI in 1–3 month practical batches starting ₹5,000/- at SmartEdge Academy Gauripada.",
+      "10–14 min commute from Anjurphata, Kalher & Kasheli to offline React, MERN, Java, Python, Digital Marketing & AI batches from ₹5,000.",
     travelTime: "10–14 Mins by Auto / Bus",
     distance: "3.8 km",
     commuteMode: "Direct autos along Anjurphata–Dhamankar Naka–Gauripada route",
@@ -190,10 +193,11 @@ export const LOCAL_AREAS: LocalAreaConfig[] = [
     localDemandSummary:
       "Conveniently connected to Bhiwandi Road Railway Station and Anjurphata, our Gauripada labs serve engineering, BSc IT, BCA, and BCom students traveling from Kalher, Kasheli, and Anjurphata without spending hours commuting to Thane or Mumbai.",
     topCourses: [
-      { slug: "software-development-bhiwandi", title: "Software Engineering", duration: "3–6 Months", fee: "From ₹5,000/-" },
-      { slug: "cloud-devops-bhiwandi", title: "Cloud & DevOps", duration: "3–6 Months", fee: "From ₹5,000/-" },
-      { slug: "digital-marketing-with-ai-bhiwandi", title: "Digital Marketing with AI", duration: "3 Months", fee: "From ₹5,000/-" },
+      { slug: "mern-stack", title: "MERN Full Stack", duration: "4–6 Months", fee: "From ₹5,000/-" },
+      { slug: "cloud-devops", title: "Cloud & DevOps", duration: "3–6 Months", fee: "From ₹5,000/-" },
+      { slug: "digital-marketing-ai", title: "Digital Marketing with AI", duration: "3 Months", fee: "From ₹5,000/-" },
       { slug: "antigravity-ai-development", title: "Antigravity AI Dev", duration: "3 Months", fee: "From ₹5,000/-" },
+      { slug: "java-developer", title: "Java Developer", duration: "3–6 Months", fee: "From ₹5,000/-" },
     ],
     faqs: [
       {
@@ -216,9 +220,9 @@ export const LOCAL_AREAS: LocalAreaConfig[] = [
     headline:
       "Job-Oriented Computer, AI & Coding Classes Near Narpoli, Chavindra & Vanjarpatti",
     seoTitle:
-      "Computer Classes Near Narpoli, Chavindra & Vanjarpatti Bhiwandi | SmartEdge Academy",
+      "IT Classes Near Narpoli & Vanjarpatti | SmartEdge Academy",
     seoDescription:
-      "Easy 5–10 minute commute from Narpoli, Chavindra, and Vanjarpatti Naka to SmartEdge Academy Gauripada (421305). 1, 2 & 3-month IT & AI courses starting ₹5,000/- with 100% Job Assistance*.",
+      "5–10 min commute from Narpoli, Chavindra & Vanjarpatti Naka to practical 1–3 month IT, coding & AI computer classes starting from ₹5,000.",
     travelTime: "5–10 Mins by Auto",
     distance: "1.8 – 3.0 km",
     commuteMode: "Quick auto ride via Vanjarpatti Naka / Narpoli to Mubeen Master Rd",
@@ -236,10 +240,11 @@ export const LOCAL_AREAS: LocalAreaConfig[] = [
     localDemandSummary:
       "Just minutes away from Vanjarpatti, Chavindra, and Narpoli, SmartEdge Academy empowers local graduates and business families to master Digital Marketing with AI, Graphic Designing, Frontend Web Dev, and Python Automation.",
     topCourses: [
-      { slug: "digital-marketing-with-ai-bhiwandi", title: "Digital Marketing with AI", duration: "3 Months", fee: "From ₹5,000/-" },
+      { slug: "digital-marketing-ai", title: "Digital Marketing with AI", duration: "3 Months", fee: "From ₹5,000/-" },
       { slug: "graphic-designer", title: "Graphic Designer with AI", duration: "3 Months", fee: "From ₹5,000/-" },
       { slug: "front-end-developer", title: "Front End Developer", duration: "3–4 Months", fee: "From ₹5,000/-" },
       { slug: "ai-tools-productivity", title: "AI Tools & Productivity", duration: "1–2 Months", fee: "From ₹5,000/-" },
+      { slug: "python-developer", title: "Python Developer", duration: "3–5 Months", fee: "From ₹5,000/-" },
     ],
     faqs: [
       {

@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import Link from "next/link"
+import Image from "next/image"
 import {
   Briefcase,
   Sparkles,
@@ -22,9 +23,9 @@ import { ShimmerButton } from "@/registry/magicui/shimmer-button"
 import { BorderBeam } from "@/registry/magicui/border-beam"
 
 export const metadata: Metadata = constructMetadata({
-  title: "100% Job Assistance & Career Support | SmartEdge Academy Bhiwandi",
+  title: "Job Assistance & Placement Prep | SmartEdge Academy Bhiwandi",
   description:
-    "Learn how SmartEdge Academy's 100% Job Assistance program prepares students with ATS resumes, mock technical interviews, GitHub project portfolios, and direct hiring referrals.",
+    "Get ATS resume reviews, GitHub portfolio coaching, mock technical interviews, and placement assistance for IT & AI roles in Bhiwandi, Thane & Mumbai.",
   canonicalUrl: "/career-assistance",
 })
 
@@ -90,8 +91,9 @@ export default function CareerAssistancePage() {
           </p>
 
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
-            <Link href="/career-counselling">
+            <Link href="/career-counselling" className="inline-flex">
               <ShimmerButton
+                as="span"
                 shimmerColor="#FFD928"
                 background="linear-gradient(135deg, #062B67 0%, #087BDF 100%)"
                 className="px-8 py-3.5 text-sm font-bold text-white shadow-md"
@@ -160,6 +162,74 @@ export default function CareerAssistancePage() {
                 </p>
               </div>
             ))}
+          </div>
+
+          {/* Verifiable Deliverables & Interview Prep Room */}
+          <div className="mt-14 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center rounded-3xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/40 p-6 sm:p-10">
+            <div className="lg:col-span-5 overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 shadow-sm">
+              <Image
+                src="/campus/interview-prep-room.svg"
+                alt="SmartEdge Academy Bhiwandi 1-on-1 mock interview and ATS resume review room in Gauripada"
+                width={520}
+                height={340}
+                className="w-full h-auto object-cover"
+              />
+              <div className="p-3.5 text-xs font-bold text-[#062B67] dark:text-slate-200">
+                Dedicated 1-on-1 Mock Interview &amp; Portfolio Review Desk — Gauripada
+              </div>
+            </div>
+
+            <div className="lg:col-span-7 space-y-4">
+              <h2 className="text-2xl sm:text-3xl font-black text-[#062B67] dark:text-white">
+                What Every Student Completes Before Hiring Referrals Begin
+              </h2>
+              <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                Instead of forwarding unprepared resumes, our career assistance workflow verifies three concrete artifacts for every learner—whether you live in Gauripada, Dhamankar Naka, Mankoli, Anjurphata, or Narpoli:
+              </p>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-4">
+                  <div className="text-xs font-black text-[#087BDF] uppercase mb-1">
+                    1. ATS-Verified CV
+                  </div>
+                  <p className="text-xs text-slate-600 dark:text-slate-300">
+                    Single-column technical resume highlighting quantifiable project metrics instead of generic objectives.
+                  </p>
+                </div>
+                <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-4">
+                  <div className="text-xs font-black text-[#087BDF] uppercase mb-1">
+                    2. GitHub &amp; Live Proof
+                  </div>
+                  <p className="text-xs text-slate-600 dark:text-slate-300">
+                    Pinned code repositories, BI dashboard screenshots, and clear architecture README documentation.
+                  </p>
+                </div>
+                <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-4">
+                  <div className="text-xs font-black text-[#087BDF] uppercase mb-1">
+                    3. Mock Round Sign-Off
+                  </div>
+                  <p className="text-xs text-slate-600 dark:text-slate-300">
+                    Structured HR + technical evaluation covering live SQL, coding logic, and project defense.
+                  </p>
+                </div>
+              </div>
+              <div className="pt-2 flex flex-wrap gap-3">
+                <Link
+                  href="/blog/top-7-tech-resume-mistakes-freshers"
+                  className="inline-flex items-center gap-1.5 text-xs font-bold text-[#087BDF] hover:underline"
+                >
+                  <span>Read: Top 7 Tech Resume Mistakes &amp; Fixes</span>
+                  <ArrowRight className="size-3.5" />
+                </Link>
+                <span className="text-slate-300 dark:text-slate-700">|</span>
+                <Link
+                  href="/practical-training"
+                  className="inline-flex items-center gap-1.5 text-xs font-bold text-[#087BDF] hover:underline"
+                >
+                  <span>Explore Capstone Project Tracks</span>
+                  <ArrowRight className="size-3.5" />
+                </Link>
+              </div>
+            </div>
           </div>
         </div>
       </section>

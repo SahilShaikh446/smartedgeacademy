@@ -1,63 +1,47 @@
-# SmartEdge Academy – AI-Powered Career & Job Skills Academy (Bhiwandi)
+# SmartEdge Academy Bhiwandi — IT, AI & Computer Courses
 
-> DON'T JUST GET A DEGREE. GET JOB-READY WITH AI.
-> Official Website: https://academy.smartedgegroup.in/
-> Admissions Phone & WhatsApp: +91 98206 24436 | Email: info@smartedgegroup.in
-> Campus Address: 1st Floor, Laxmi Ajit Complex, Mubeen Master Rd, near Shiv Mandir, opp. Curewell Pharmacy, Gauripada, Bhiwandi, Maharashtra 421305
-> Center Hours: Mon to Sat: 09:00 AM – 07:00 PM
-> Google Maps Verified CID: https://maps.google.com/?cid=14699669681163004172
-> Parent Company: SmartEdge Group (https://smartedgegroup.in/)
-> Brand Promise: Skills | Knowledge | Opportunities | A Brighter You
+> Practical IT, AI, Data Analytics, Digital Marketing, and Software Development training institute in Gauripada, Bhiwandi (421305 & 421302). 1, 2 & 3-month fast-track and career programs starting from ₹5,000/- with offline AC computer labs and job assistance.
 
-## 1. Brand Overview
-SmartEdge Academy is the premier AI, Software Development, Data Analytics, Cloud DevOps, and Digital Marketing training institute in Bhiwandi (`421305` & `421302`), Maharashtra. Students learn inside air-conditioned offline practical computer labs with a 1-student = 1-workstation setup, real GitHub portfolio projects, 1-on-1 mock interviews, and 100% Job Assistance after course completion*.
+Campus: 1st Floor, Laxmi Ajit Complex, Mubeen Master Rd, near Shiv Mandir, opp. Curewell Pharmacy, Gauripada, Bhiwandi, Maharashtra 421305. Hours: Mon–Sat 09:00–19:00. Phone / WhatsApp: +91 9820624436. Email: info@smartedgegroup.in.
 
-## 2. Served Localities & Pin Codes
-We actively serve students and job seekers across Bhiwandi (`421305`, `421302`) and neighboring corridors:
-- **Gauripada & Bhiwandi East (421305)** — Walking distance to campus (`/locations/gauripada-bhiwandi-421305`)
-- **Dhamankar Naka & Kamatghar (421302)** — 8–10 mins by auto (`/locations/dhamankar-naka-kamatghar-421302`)
-- **Mankoli & Mumbai-Nashik Highway Corridor** — 12–15 mins (`/locations/mankoli-bhiwandi`)
-- **Anjurphata, Kalher & Kasheli Belt** — 10–14 mins (`/locations/anjurphata-kalher-kasheli`)
-- **Narpoli, Chavindra & Vanjarpatti** — 5–10 mins (`/locations/narpoli-chavindra-vanjarpatti`)
-- **Thane District & MMR Region**
+## Core Pages
 
-## 3. Starting Fee Structure & Durations
-- **Starting Fees**: Courses start from **₹5,000/-** (fast-track AI & foundational modules), with flexible installment options for 3 to 6-month job-ready tracks.
-- **Price Range**: ₹5,000 – ₹35,000 depending on course depth and track duration.
+- [SmartEdge Academy Home](https://academy.smartedgegroup.in/): Overview, course categories, fees from ₹5,000/-, and campus details
+- [All IT & AI Courses](https://academy.smartedgegroup.in/courses): Complete catalog of 21+ career and fast-track programs
+- [Career Assistance](https://academy.smartedgegroup.in/career-assistance): ATS resume building, mock interviews, and placement support
+- [Practical Training & Projects](https://academy.smartedgegroup.in/practical-training): Capstone project tracks in web apps, BI dashboards, and automation
+- [Free Career Counselling](https://academy.smartedgegroup.in/career-counselling): Book a free counselling session or campus demo class
+- [About SmartEdge Academy](https://academy.smartedgegroup.in/about): Institute overview, methodology, and eligibility for IT & non-IT learners
+- [Contact & Campus Location](https://academy.smartedgegroup.in/contact): Address, phone, WhatsApp, and directions in Gauripada, Bhiwandi
 
-### 1-Month & 2-Month Fast-Track Courses (From ₹5,000/-)
-- **ChatGPT for Professionals** (1–2 Months | From ₹5,000/-)
-- **Google Gemini & Workspace AI** (1–2 Months | From ₹5,000/-)
-- **AI Tools & Productivity** (1–2 Months | From ₹5,000/-)
-- **Google Flow (AI Video & Voice)** (2 Months | From ₹5,000/-)
-- **Power BI & Advanced Excel** (2–3 Months | From ₹5,000/-)
-- **SQL Developer** (2–3 Months | From ₹5,000/-)
-- **n8n Workflow Automation & Business Automation** (2–3 Months | From ₹5,000/-)
+## Flagship Course Pages
 
-### 3-Month Job-Ready Career Courses
-- **Digital Marketing with AI (SEO, Meta/Google Ads, AEO/GEO)** (3 Months | From ₹5,000/-)
-- **Graphic Designer with AI** (3 Months | From ₹5,000/-)
-- **Antigravity (AI-Powered Software Development)** (3 Months | From ₹5,000/-)
-- **Data Analyst (Excel, SQL, Power BI, Python)** (3 Months | From ₹5,000/-)
+- [Java Developer](https://academy.smartedgegroup.in/courses/java-developer): Core Java, Spring Boot, Hibernate, Microservices (3–6 months)
+- [Python Developer](https://academy.smartedgegroup.in/courses/python-developer): Python, Django, FastAPI, REST APIs (3–5 months)
+- [Data Science](https://academy.smartedgegroup.in/courses/data-science): Python, Pandas, Scikit-Learn, Machine Learning (4–6 months)
+- [Data Analyst](https://academy.smartedgegroup.in/courses/data-analyst): Advanced Excel, SQL, Power BI, Python basics (3 months)
+- [Power BI](https://academy.smartedgegroup.in/courses/power-bi): Power Query, Star Schema, DAX, executive dashboards (2–3 months)
+- [SQL Developer](https://academy.smartedgegroup.in/courses/sql-developer): Joins, CTEs, stored procedures, query tuning (2–3 months)
+- [MERN Stack](https://academy.smartedgegroup.in/courses/mern-stack): MongoDB, Express, React, Node.js full stack (4–6 months)
+- [Front End Developer](https://academy.smartedgegroup.in/courses/front-end-developer): Modern JavaScript, Tailwind CSS, React (3–4 months)
+- [Cloud & DevOps](https://academy.smartedgegroup.in/courses/cloud-devops): AWS, Linux, Docker, Kubernetes, CI/CD (3–6 months)
+- [Digital Marketing with AI](https://academy.smartedgegroup.in/courses/digital-marketing-ai): SEO, Google Ads, Meta Ads, WhatsApp automation (3 months)
+- [n8n Workflow Automation](https://academy.smartedgegroup.in/courses/n8n-workflow-automation): Self-hosted n8n, AI agent chains, CRM integrations (2–3 months)
+- [ChatGPT for Professionals](https://academy.smartedgegroup.in/courses/chatgpt-for-professionals): Prompt engineering, custom GPTs, workplace workflows (1–2 months)
+- [Google Gemini](https://academy.smartedgegroup.in/courses/google-gemini): Long-context analysis and Google Workspace automation (1–2 months)
+- [Antigravity AI Development](https://academy.smartedgegroup.in/courses/antigravity-ai-development): Autonomous coding agents and AI pair-programming (3 months)
 
-### 3–6 Month Software & Cloud Engineering Tracks
-- **Python Developer & PPA (Python & Automation)** (3–5 Months | From ₹5,000/-)
-- **Java Developer (Spring Boot & Microservices)** (3–6 Months | From ₹5,000/-)
-- **MERN Stack / React JS & React Native / Front End / Mobile App Developer** (3–6 Months | From ₹5,000/-)
-- **Data Science & Machine Learning** (4–6 Months | From ₹5,000/-)
-- **Cloud & DevOps (AWS, Linux, Docker, Kubernetes)** (3–6 Months | From ₹5,000/-)
+## Bhiwandi Location Guides
 
-## 4. 100% Job Assistance Process
-1. **Practical Coding & Live GitHub Projects**: 70% lab time building deployable apps, dashboards, and AI pipelines.
-2. **ATS Resume Engineering**: Structuring single-page resumes tailored to technical recruiters.
-3. **1-on-1 Mock Interviews**: Simulated coding, SQL, marketing, and HR rounds with senior mentors.
-4. **Employer Referrals**: Active interview scheduling across Bhiwandi (logistics/MIS), Thane, Navi Mumbai, and Mumbai.
+- [Gauripada Bhiwandi (421305)](https://academy.smartedgegroup.in/locations/gauripada-bhiwandi-421305): Walking-distance campus near Shiv Mandir and Curewell Pharmacy
+- [Dhamankar Naka & Kamatghar (421302)](https://academy.smartedgegroup.in/locations/dhamankar-naka-kamatghar-421302): Commute guide for 421302 students
+- [Mankoli Bhiwandi](https://academy.smartedgegroup.in/locations/mankoli-bhiwandi): Logistics, MIS, and IT batches near Mankoli Naka
+- [Anjurphata, Kalher & Kasheli](https://academy.smartedgegroup.in/locations/anjurphata-kalher-kasheli): IT and AI classes along Bhiwandi Road
+- [Narpoli, Chavindra & Vanjarpatti](https://academy.smartedgegroup.in/locations/narpoli-chavindra-vanjarpatti): 5–10 minute commute routes to campus
 
-## 5. Key Links & Social Profiles
-- **Full AI Knowledge Base**: https://academy.smartedgegroup.in/llms-full.txt
-- **Course Catalog**: https://academy.smartedgegroup.in/courses
-- **Free Demo Class & Counselling**: https://academy.smartedgegroup.in/career-counselling
-- **Instagram**: https://www.instagram.com/smartedgeacademy.in/
-- **Facebook**: https://www.facebook.com/people/SmartEdge-Academy/61594725958295/
-- **LinkedIn**: https://www.linkedin.com/company/smartedge-academy/
-- **X (Twitter)**: https://x.com/smartedgeacadem
+## Optional
+
+- [Full Knowledge Base (llms-full.txt)](https://academy.smartedgegroup.in/llms-full.txt): Extended institutional profile, commute guide, and curriculum summary
+- [SmartEdge Group Parent Site](https://www.smartedgegroup.in/): Parent business solutions organization
+- [Privacy Policy](https://academy.smartedgegroup.in/privacy-policy): Enquiry and student data handling policy
+- [Terms & Conditions](https://academy.smartedgegroup.in/terms): Enrollment and job assistance guidelines

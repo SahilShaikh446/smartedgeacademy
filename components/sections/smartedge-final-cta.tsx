@@ -57,8 +57,9 @@ export function SmartEdgeFinalCTA() {
 
         {/* Action Buttons */}
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto">
-          <Link href="/career-counselling">
+          <Link href="/career-counselling" className="inline-flex">
             <ShimmerButton
+              as="span"
               background="#FFD928"
               shimmerColor="#ffffff"
               shimmerDuration="2s"

@@ -84,7 +84,7 @@ export function SmartEdgeFeeComparisonTable() {
       jobAssistance: "100% Job Assistance*",
     },
     {
-      slug: "digital-marketing-with-ai-bhiwandi",
+      slug: "digital-marketing-ai",
       name: "Digital Marketing with AI (SEO, Ads, AEO/GEO)",
       track: "career",
       duration: "3 Months",
@@ -102,7 +102,7 @@ export function SmartEdgeFeeComparisonTable() {
       jobAssistance: "100% Job Assistance*",
     },
     {
-      slug: "data-analytics-power-bi-bhiwandi",
+      slug: "data-analyst",
       name: "Data Analyst (Excel, SQL, Power BI, Python)",
       track: "career",
       duration: "3 Months",
@@ -120,7 +120,7 @@ export function SmartEdgeFeeComparisonTable() {
       jobAssistance: "100% Job Assistance*",
     },
     {
-      slug: "python-classes-bhiwandi",
+      slug: "python-developer",
       name: "Python Developer & PPA Automation",
       track: "career",
       duration: "3 – 5 Months",
@@ -129,7 +129,7 @@ export function SmartEdgeFeeComparisonTable() {
       jobAssistance: "100% Job Assistance*",
     },
     {
-      slug: "java-classes-bhiwandi",
+      slug: "java-developer",
       name: "Java Developer (Spring Boot & Microservices)",
       track: "career",
       duration: "3 – 6 Months",
@@ -138,7 +138,7 @@ export function SmartEdgeFeeComparisonTable() {
       jobAssistance: "100% Job Assistance*",
     },
     {
-      slug: "full-stack-development-bhiwandi",
+      slug: "mern-stack",
       name: "MERN Stack / React & React Native",
       track: "career",
       duration: "4 – 6 Months",
@@ -147,7 +147,7 @@ export function SmartEdgeFeeComparisonTable() {
       jobAssistance: "100% Job Assistance*",
     },
     {
-      slug: "cloud-devops-bhiwandi",
+      slug: "cloud-devops",
       name: "Cloud & DevOps (AWS, Linux, Docker, K8s)",
       track: "career",
       duration: "3 – 6 Months",

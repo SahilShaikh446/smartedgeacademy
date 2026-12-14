@@ -6,7 +6,7 @@ import { siteConfig } from "@/config/site"
 
 export function FloatingWhatsApp() {
   return (
-    <aside aria-label="Quick WhatsApp enquiry" className="fixed bottom-20 sm:bottom-6 right-5 z-50 flex items-center">
+    <aside aria-label="Quick WhatsApp enquiry" className="hidden md:flex fixed bottom-6 right-5 z-50 items-center">
       <a
         href={siteConfig.links.whatsapp}
         target="_blank"

@@ -25,9 +25,9 @@ import { NumberTicker } from "@/registry/magicui/number-ticker"
 import { BorderBeam } from "@/registry/magicui/border-beam"
 
 export const metadata: Metadata = constructMetadata({
-  title: "About SmartEdge Academy | AI-Powered Tech Training Institute in Bhiwandi",
+  title: "About SmartEdge Academy Bhiwandi | Practical IT Institute",
   description:
-    "Learn about SmartEdge Academy (SmartEdge Group), Bhiwandi's dedicated AI-powered IT skills institute helping degree holders and 12th pass students become job-ready software developers and data analysts.",
+    "Meet SmartEdge Academy in Gauripada, Bhiwandi. Practical AC lab training in software, data & AI for 12th pass students and graduates from any stream.",
   canonicalUrl: "/about",
 })
 
@@ -103,8 +103,9 @@ export default function AboutPage() {
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3">
-              <Link href="/courses">
+              <Link href="/courses" className="inline-flex">
                 <ShimmerButton
+                  as="span"
                   shimmerColor="#FFD928"
                   background="linear-gradient(135deg, #062B67 0%, #087BDF 100%)"
                   className="px-7 py-3 text-sm font-bold text-white shadow-md"
@@ -226,6 +227,7 @@ export default function AboutPage() {
             </p>
           </div>
 
+          {/* Educational Values Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {values.map((v, i) => {
               const Icon = v.icon
@@ -246,6 +248,78 @@ export default function AboutPage() {
                 </div>
               )
             })}
+          </div>
+
+          {/* Academic Mentorship & Campus Lab Proof (E-E-A-T) */}
+          <div className="mt-16 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center rounded-3xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/40 p-6 sm:p-10">
+            <div className="lg:col-span-6 space-y-4">
+              <div className="inline-flex items-center gap-2 rounded-full bg-sky-100 dark:bg-sky-950 px-3.5 py-1 text-xs font-bold text-[#087BDF] dark:text-cyan-300">
+                <Award className="size-3.5" />
+                <span>Mentorship Standards &amp; Campus Infrastructure</span>
+              </div>
+              <h2 className="text-2xl sm:text-3xl font-black text-[#062B67] dark:text-white">
+                How Our Trainers &amp; AC Labs Build Job-Ready Portfolios
+              </h2>
+              <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                Operated under SmartEdge Group in Gauripada, Bhiwandi (421305), our instruction tracks separate coding engineering, BI analytics, digital marketing, and AI automation into practitioner-led lab cohorts. Rather than reading slides, mentors conduct live code walkthroughs, SQL debugging drills, and GitHub pull-request reviews directly inside our air-conditioned computer labs.
+              </p>
+              <ul className="space-y-2.5 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
+                <li className="flex items-start gap-2">
+                  <CheckCircle2 className="size-4 text-emerald-600 shrink-0 mt-0.5" />
+                  <span><strong>70% Lab Practice Policy:</strong> Every classroom explanation transitions directly into guided lab exercises on dedicated student workstations.</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <CheckCircle2 className="size-4 text-emerald-600 shrink-0 mt-0.5" />
+                  <span><strong>GitHub &amp; Deployed Capstone Reviews:</strong> Software, data, and AI tracks conclude with live hosted URLs, Power BI dashboards, or documented automation workflows—verified by instructors before mock interviews.</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <CheckCircle2 className="size-4 text-emerald-600 shrink-0 mt-0.5" />
+                  <span><strong>Transparent Batch Scheduling:</strong> Campus operates Mon–Sat 09:00 AM – 07:00 PM with small-group doubt resolution and free pre-admission demo sessions.</span>
+                </li>
+              </ul>
+              <div className="pt-2 flex flex-wrap gap-3">
+                <Link
+                  href="/career-counselling"
+                  className="inline-flex items-center gap-2 rounded-full bg-[#062B67] hover:bg-[#087BDF] text-white px-5 py-2.5 text-xs font-bold transition-colors"
+                >
+                  <span>Meet Mentors at Free Demo Class</span>
+                  <ArrowRight className="size-3.5" />
+                </Link>
+                <Link
+                  href="/practical-training"
+                  className="inline-flex items-center gap-2 rounded-full border border-[#062B67] dark:border-cyan-400 text-[#062B67] dark:text-white px-5 py-2.5 text-xs font-bold hover:bg-white/70 dark:hover:bg-slate-900 transition-colors"
+                >
+                  <span>Explore Student Project Tracks</span>
+                </Link>
+              </div>
+            </div>
+
+            <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div className="overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 shadow-xs">
+                <Image
+                  src="/campus/ac-coding-lab.svg"
+                  alt="SmartEdge Academy Gauripada AC computer coding lab workstations for Java, Python, and MERN training"
+                  width={480}
+                  height={320}
+                  className="w-full h-auto object-cover"
+                />
+                <div className="p-3 text-xs font-bold text-[#062B67] dark:text-slate-200">
+                  AC Software &amp; Full Stack Coding Lab
+                </div>
+              </div>
+              <div className="overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 shadow-xs">
+                <Image
+                  src="/campus/ai-innovation-desk.svg"
+                  alt="SmartEdge Academy Bhiwandi AI and Data Analytics practical lab desk for ChatGPT, Gemini, n8n, and Power BI"
+                  width={480}
+                  height={320}
+                  className="w-full h-auto object-cover"
+                />
+                <div className="p-3 text-xs font-bold text-[#062B67] dark:text-slate-200">
+                  AI Automation &amp; BI Analytics Studio
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>

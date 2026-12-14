@@ -16,9 +16,9 @@ export function WordRotate({
   words,
   duration = 2500,
   motionProps = {
-    initial: { opacity: 0, y: -50 },
+    initial: { opacity: 0, y: -10 },
     animate: { opacity: 1, y: 0 },
-    exit: { opacity: 0, y: 50 },
+    exit: { opacity: 0, y: 10 },
     transition: { duration: 0.25, ease: "easeOut" },
   },
   className,
@@ -30,21 +30,21 @@ export function WordRotate({
       setIndex((prevIndex) => (prevIndex + 1) % words.length)
     }, duration)
 
-    // Clean up interval on unmount
     return () => clearInterval(interval)
   }, [words, duration])
 
   return (
-    <div className="overflow-hidden py-2">
+    <span className="inline-block py-1.5 align-bottom leading-normal">
       <AnimatePresence mode="wait">
-        <motion.h1
+        <motion.span
           key={words[index]}
-          className={cn(className)}
+          aria-live="polite"
+          className={cn("inline-block leading-normal", className)}
           {...motionProps}
         >
           {words[index]}
-        </motion.h1>
+        </motion.span>
       </AnimatePresence>
-    </div>
+    </span>
   )
 }

@@ -20,8 +20,14 @@ import {
 } from "lucide-react"
 
 import { siteConfig } from "@/config/site"
-import { SEO_COURSE_SLUGS, getCourseBySlug } from "@/config/courses"
+import {
+  COURSE_SEO_META,
+  SEO_COURSE_SLUGS,
+  getCourseBySlug,
+} from "@/config/courses"
 import { constructMetadata } from "@/lib/utils"
+import { CounsellingCourseLink } from "@/lib/counselling-selection"
+import { FeeTransparencySection } from "@/components/sections/fee-transparency-section"
 import { ShimmerButton } from "@/registry/magicui/shimmer-button"
 import { BorderBeam } from "@/registry/magicui/border-beam"
 
@@ -49,9 +55,14 @@ export async function generateMetadata({
     }
   }
 
+  const seoMeta = COURSE_SEO_META[course.slug]
+
   return constructMetadata({
-    title: `${course.title} in Bhiwandi | Fees From ₹5,000/- | SmartEdge Academy`,
-    description: `Join ${course.title} classes in Gauripada, Bhiwandi (421305). ${course.shortDescription} Flexible ${course.duration} batches starting from ₹5,000/- with AC lab training and 100% Job Assistance*.`,
+    title:
+      seoMeta?.title || `${course.title} Course in Bhiwandi | SmartEdge Academy`,
+    description:
+      seoMeta?.description ||
+      `Learn ${course.title} in ${course.duration} offline AC lab batches in Gauripada, Bhiwandi starting from ₹5,000 with projects & job assistance.`,
     canonicalUrl: `/courses/${course.slug}`,
     keywords: [
       `${course.title} in Bhiwandi`,
@@ -87,93 +98,78 @@ export default async function CourseDetailPage({ params }: CoursePageProps) {
     },
   ]
 
-  // Course JSON-LD schema with Offer
-  const courseSchema = {
+  // Single unified Course + BreadcrumbList JSON-LD graph referencing global #organization
+  const courseGraphSchema = {
     "@context": "https://schema.org",
-    "@type": "Course",
-    "@id": `${siteConfig.url}/courses/${course.slug}#course`,
-    name: `${course.title} in Bhiwandi`,
-    description: course.shortDescription,
-    provider: {
-      "@type": "EducationalOrganization",
-      name: siteConfig.name,
-      sameAs: siteConfig.url,
-    },
-    educationalCredentialAwarded: "SmartEdge Academy Certificate of Completion",
-    timeRequired: course.duration,
-    occupationalCredentialAwarded: course.careerOpportunities.roles.join(", "),
-    offers: {
-      "@type": "Offer",
-      category: "Paid",
-      price: String(course.numericPrice),
-      priceCurrency: "INR",
-      availability: "https://schema.org/InStock",
-      url: `${siteConfig.url}/courses/${course.slug}`,
-    },
-    hasCourseInstance: {
-      "@type": "CourseInstance",
-      courseMode: ["Onsite", "Blended"],
-      location: {
-        "@type": "Place",
-        name: "SmartEdge Academy Bhiwandi Campus",
-        address: siteConfig.contact.fullAddress,
-      },
-    },
-  }
-
-  // BreadcrumbList JSON-LD schema
-  const breadcrumbSchema = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
+    "@graph": [
       {
-        "@type": "ListItem",
-        position: 1,
-        name: "Home",
-        item: siteConfig.url,
-      },
-      {
-        "@type": "ListItem",
-        position: 2,
-        name: "All Courses",
-        item: `${siteConfig.url}/courses`,
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
+        "@type": "Course",
+        "@id": `${siteConfig.url}/courses/${course.slug}#course`,
         name: `${course.title} in Bhiwandi`,
-        item: `${siteConfig.url}/courses/${course.slug}`,
+        description: course.shortDescription,
+        provider: {
+          "@id": `${siteConfig.url}/#organization`,
+        },
+        educationalCredentialAwarded:
+          "SmartEdge Academy Certificate of Completion",
+        timeRequired: course.duration,
+        occupationalCredentialAwarded:
+          course.careerOpportunities.roles.join(", "),
+        offers: {
+          "@type": "Offer",
+          category: "Paid",
+          priceCurrency: "INR",
+          priceSpecification: {
+            "@type": "PriceSpecification",
+            minPrice: course.numericPrice,
+            maxPrice: 35000,
+            priceCurrency: "INR",
+          },
+          availability: "https://schema.org/InStock",
+          url: `${siteConfig.url}/courses/${course.slug}`,
+        },
+        hasCourseInstance: {
+          "@type": "CourseInstance",
+          courseMode: ["Onsite", "Blended"],
+          location: {
+            "@type": "Place",
+            name: "SmartEdge Academy Bhiwandi Campus",
+            address: siteConfig.contact.fullAddress,
+          },
+        },
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${siteConfig.url}/courses/${course.slug}#breadcrumb`,
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Home",
+            item: siteConfig.url,
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "All Courses",
+            item: `${siteConfig.url}/courses`,
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: `${course.title} in Bhiwandi`,
+            item: `${siteConfig.url}/courses/${course.slug}`,
+          },
+        ],
       },
     ],
-  }
-
-  // Course FAQPage JSON-LD schema
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: localFaqs.map((faq) => ({
-      "@type": "Question",
-      name: faq.question,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: faq.answer,
-      },
-    })),
   }
 
   return (
     <div className="bg-background text-foreground">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(courseSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(courseGraphSchema) }}
       />
 
       {/* Breadcrumb Header */}
@@ -253,8 +249,9 @@ export default async function CourseDetailPage({ params }: CoursePageProps) {
 
               {/* Action Buttons */}
               <div className="mt-7 flex flex-wrap items-center gap-3.5">
-                <Link href={`/career-counselling?course=${encodeURIComponent(course.title)}`}>
+                <CounsellingCourseLink courseTitle={course.title} className="inline-flex">
                   <ShimmerButton
+                    as="span"
                     shimmerColor="#FFD928"
                     background="linear-gradient(135deg, #062B67 0%, #087BDF 100%)"
                     className="px-7 py-3 text-sm font-bold text-white shadow-md"
@@ -262,7 +259,7 @@ export default async function CourseDetailPage({ params }: CoursePageProps) {
                     <span>Book Free Demo Class</span>
                     <ArrowRight className="size-4 ml-2" />
                   </ShimmerButton>
-                </Link>
+                </CounsellingCourseLink>
 
                 <a
                   href={syllabusWhatsAppUrl}
@@ -537,13 +534,13 @@ export default async function CourseDetailPage({ params }: CoursePageProps) {
                 Visit our Gauripada campus or schedule a 1-on-1 counseling session to get batch timings &amp; fees starting from ₹5,000/-.
               </p>
 
-              <Link
-                href={`/career-counselling?course=${encodeURIComponent(course.title)}`}
+              <CounsellingCourseLink
+                courseTitle={course.title}
                 className="mt-5 w-full inline-flex items-center justify-center gap-2 rounded-full bg-[#FFD928] text-[#062B67] font-black text-xs py-3 hover:bg-yellow-300 transition-colors shadow-md"
               >
                 <span>Book Free Counselling</span>
                 <ArrowRight className="size-4" />
-              </Link>
+              </CounsellingCourseLink>
 
               <a
                 href={syllabusWhatsAppUrl}
@@ -568,6 +565,8 @@ export default async function CourseDetailPage({ params }: CoursePageProps) {
           </div>
         </div>
       </div>
+
+      <FeeTransparencySection defaultCourse={course.title} />
     </div>
   )
 }

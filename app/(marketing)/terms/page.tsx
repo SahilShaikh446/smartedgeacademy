@@ -2,16 +2,14 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import { ShieldCheck, ArrowLeft } from "lucide-react"
 
-import { siteConfig } from "@/config/site"
+import { constructMetadata } from "@/lib/utils"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = constructMetadata({
   title: "Terms & Conditions | SmartEdge Academy",
   description:
     "Terms & Conditions for SmartEdge Academy students and admissions. Transparent guidelines on enrollment, course conduct, and job assistance support services.",
-  alternates: {
-    canonical: `${siteConfig.url}/terms`,
-  },
-}
+  canonicalUrl: "/terms",
+})
 
 export default function TermsPage() {
   return (

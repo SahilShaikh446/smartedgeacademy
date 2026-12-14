@@ -8,7 +8,7 @@ export const siteConfig = {
   subSlogan:
     "Completed your degree but still struggling to get a job? Want to switch your career? Upgrade your skills, build real-world projects, prepare for interviews, and become industry-ready with SmartEdge Academy.",
   url: "https://academy.smartedgegroup.in",
-  ogImage: "https://academy.smartedgegroup.in/smartedge-admission-flex.jpg",
+  ogImage: "https://academy.smartedgegroup.in/og-image.jpg",
   description:
     "SmartEdge Academy is Bhiwandi's premier AI-powered career and job skills institute. Practical IT & AI courses in Java, Python, Data Science, Power BI, React, MERN, Cloud & DevOps, ChatGPT, Antigravity, and n8n with 100% Job Assistance*.",
   founder: {

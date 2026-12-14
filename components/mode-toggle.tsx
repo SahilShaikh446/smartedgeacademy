@@ -22,9 +22,10 @@ export function ModeToggle() {
     <Button
       variant="ghost"
       size="icon"
-      className="group/toggle extend-touch-target size-8"
+      className="group/toggle extend-touch-target size-8 shrink-0"
       onClick={toggleTheme}
       title="Toggle theme"
+      aria-label="Toggle color theme"
     >
       <svg
         xmlns="http://www.w3.org/2000/svg"

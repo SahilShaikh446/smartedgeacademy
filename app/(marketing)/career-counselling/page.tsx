@@ -17,9 +17,9 @@ import { constructMetadata } from "@/lib/utils"
 import { SmartEdgeCounsellingForm } from "@/components/sections/smartedge-counselling-form"
 
 export const metadata: Metadata = constructMetadata({
-  title: "Free Career Counselling | SmartEdge Academy Bhiwandi",
+  title: "Free IT Career Counselling | SmartEdge Academy Bhiwandi",
   description:
-    "Not sure which IT or AI course fits your background? Book a 100% free career counselling session with senior software engineers and placement advisors at SmartEdge Academy Bhiwandi.",
+    "Not sure which IT or AI course fits your background? Book a free 1-on-1 career counselling session and demo class at our Gauripada campus.",
   canonicalUrl: "/career-counselling",
 })
 

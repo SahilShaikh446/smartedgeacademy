@@ -162,7 +162,7 @@ export function SmartEdgeAIEcosystem() {
 
             <div className="pt-2">
               <Link
-                href="/courses#ai-courses"
+                href="/courses/ai-courses-bhiwandi"
                 className="inline-flex items-center gap-2 rounded-full bg-[#062B67] hover:bg-[#087BDF] text-white px-6 py-2.5 text-xs font-bold transition-all shadow-sm"
               >
                 <span>Explore All AI &amp; Automation Syllabi</span>

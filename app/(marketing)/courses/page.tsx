@@ -20,14 +20,14 @@ import {
 import { siteConfig } from "@/config/site"
 import { COURSES } from "@/config/courses"
 import { constructMetadata } from "@/lib/utils"
-import { BorderBeam } from "@/registry/magicui/border-beam"
-import { ShimmerButton } from "@/registry/magicui/shimmer-button"
+import { CoursesItemListSchema } from "@/components/structured-data"
+import { FeeTransparencySection } from "@/components/sections/fee-transparency-section"
 import { CoursesDirectoryClient } from "./courses-client"
 
 export const metadata: Metadata = constructMetadata({
-  title: "All IT & AI Courses in Bhiwandi | Fees From ₹5,000/- | SmartEdge Academy",
+  title: "IT, AI & Computer Courses in Bhiwandi | SmartEdge Academy",
   description:
-    "Browse 21+ job-oriented software, data, digital marketing, and AI courses in Bhiwandi starting from ₹5,000/-. Flexible 1, 2 & 3-month fast-track and career programs with AC lab training and 100% Job Assistance*.",
+    "Explore 21 practical IT, AI, Data Analytics, Digital Marketing & coding courses in Bhiwandi from ₹5,000. Flexible 1–6 month offline lab batches.",
   canonicalUrl: "/courses",
   keywords: [
     ...siteConfig.keywords,
@@ -45,6 +45,7 @@ export default function CoursesPage() {
 
   return (
     <div className="bg-background text-foreground">
+      <CoursesItemListSchema />
       {/* Hero Header */}
       <section className="relative overflow-hidden py-14 md:py-20 bg-gradient-to-b from-[#062B67]/10 via-background to-background dark:from-[#031B43] dark:via-background dark:to-background border-b border-border/50">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl text-center">
@@ -83,6 +84,9 @@ export default function CoursesPage() {
 
       {/* Interactive Courses Directory (Client Component with Search & Filters) */}
       <CoursesDirectoryClient courses={COURSES} />
+
+      {/* 3-Track Fee & Batch Transparency Table + Quick Demo Lead Form */}
+      <FeeTransparencySection />
     </div>
   )
 }

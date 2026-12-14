@@ -282,6 +282,7 @@ export function CourseCard({ course, highlightFeatured = true }: CourseCardProps
             className="inline-flex items-center gap-1 text-xs font-bold text-[#062B67] dark:text-slate-200 hover:text-[#087BDF] transition-colors"
           >
             <span>Details</span>
+            <span className="sr-only"> for {course.title}</span>
             <ArrowRight className="size-3" />
           </Link>
         </div>
